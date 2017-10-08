@@ -1,0 +1,77 @@
+When creating a map, it should follow these constraints:
+
+## Map Layers
+
+Each map should have these 12 map layers:
+
+* BackgroundMusic
+* RegionDescriptions
+* Spawners
+* NPCs
+* Interactables
+* OpaqueDecor
+* DenseDecor
+* Decor
+* Walls
+* Foliage
+* Fluids
+* Floors
+* Terrain
+
+## Optional Properties
+
+Maps have optional properties that can be set:
+
+* `maxCreatures` (Controls the maximum number of creatures on the map. When set to 0, spawners will only spawn their minimal number. default: 0)
+* `maxSkill` (Controls the max skill you can gain skill points at for this map. default: 1)
+* `region` (Controls the region this map belongs to. Affects banks, lockers, regional drop tables)
+* `itemExpirationHours` (Controls how many hours it takes for items to decay on this map. default: 6)
+* `itemGarbageCollection` (Controls how many minutes it takes for item garbage collection checks to occur. default: 60)
+
+## Additional Objects
+For some specific objects, there is additional configuration required:
+
+### Lockers
+* `name` needs to be set to the locker name. 
+* `type` needs to be set to Locker.
+* `lockerId` needs to be set to a unique id (or non-unique, to share a locker with a previous area)
+
+### Stairs
+* `type` should be set to StairsUp or StairsDown
+* `teleportMap` should be set to the map to teleport to
+* `teleportX` should be set to the x position on the map to teleport to
+* `teleportY` should be set to the y position on the map to teleport to
+
+### Spawners
+* `randomWalkRadius` is the number of tiles in any direction from the spawner the creature will naturally walk (default: 10)
+* `leashRadius` is the number of tiles in any direction from the spawner the creature will chase a hostile target (default: 20)
+* `respawnRate` is the number of ticks (half-seconds) it takes for a creature to spawn from this spawner (default: 240)
+* `initialSpawn` is the number of creatures spawned immediately when the 
+* `script` set to the script for the spawner. For lairs, it should be set to `global/lair`.
+* `lairName` set to the name of the lair creature to spawn (optional: for lairs only)
+
+### Alchemist
+* `script` should be set to `global/alchemist`
+* `alchCost` is the cost to combine ounces of a potion
+* `alchOz` is the maximum number of ounces the alchemist will combine to
+
+### Smith
+* `script` should be set to `global/smith`
+* `costPerThousand` is the cost per thousand of condition (avg=20000) to repair an item (default: 1)
+* `repairsUpToCondition` is the max condition the smith will repair to (default: 20000)
+
+### Tanner
+* `script` should be set to `global/tanner`
+
+### Peddler
+* `script` should be set to `global/peddler`
+* `peddleCost` should be set to a cost in gold to buy an item
+* `peddleItem` should be set to an item name
+
+### Banker
+* `script` should be set to `global/banker`
+* `bankId` should be set to the region the bank is in
+* `branchId` should be set to the branch the bank is (flavor text, usually set to the town name)
+
+### Other NPCs
+* `script` should be set to their script.
