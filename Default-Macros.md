@@ -61,6 +61,18 @@ Macro | Syntax | Description
 `backstab`  | `backstab <target` | Attempt to backstab the target (charge + attack). Exercises thief skill.
 `mug`       | `mug <target>` | Attempt to mug the target (charge + steal + attack). Exercises thief skill.
 
+## Party Macros
+
+Party macros are used when interacting with a party.
+
+Macro | Syntax | Description
+----- | ------ | -----------
+`party create`      | `party create <partyname>` | Create a party with the name partyname.
+`party join`        | `party join <partyname>`   | Join a party named partyname (requires leader to be visible).
+`party leave`       | | Leave your party.
+`party kick`        | `party kick <target>`      | Kick target from the party. Must be leader.
+`party give`        | `party give <target>`      | Give the party leadership to target. Must be the leader.
+
 ## UI Interaction Macros
 
 UI interaction macros come in a lot of forms, mostly they're for moving things around, like belt to sack, equipment to ground, etc. There are a lot of them.
