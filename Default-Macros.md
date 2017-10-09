@@ -14,7 +14,7 @@ Macro | Syntax | Description
 `climb down`           | | Climb down at the current location.
 `up`                  | | Use the stairs at the current location.
 `down`                | | Use the stairs at the current location.
-`look at`             | `look_at <target>` | Get a description of the target.
+`look at`             | `look at <target>` | Get a description of the target.
 `open`                | `open <dir>` | Open the door either N, S, E, or W from you.
 `close`               | `close <dir>` | Close the door either N, S, E, or W from you.
 `write`               | `write <message>` | While holding an ink pot and an empty scroll, you can add your own message to the scroll.
