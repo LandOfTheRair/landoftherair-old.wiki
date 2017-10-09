@@ -10,16 +10,16 @@ These are macros built into the game, some added to your default hotbar.
 
 Macro | Syntax | Description
 ----- | ------ | -----------
-`climbup`             | | Climb up at the current location.
-`climbdown`           | | Climb down at the current location.
+`climb up`             | | Climb up at the current location.
+`climb down`           | | Climb down at the current location.
 `up`                  | | Use the stairs at the current location.
 `down`                | | Use the stairs at the current location.
-`look_at`             | `look_at <target>` | Get a description of the target.
+`look at`             | `look_at <target>` | Get a description of the target.
 `open`                | `open <dir>` | Open the door either N, S, E, or W from you.
 `close`               | `close <dir>` | Close the door either N, S, E, or W from you.
 `write`               | `write <message>` | While holding an ink pot and an empty scroll, you can add your own message to the scroll.
-`show_stats`          | | Get a listing of all of your stats.
-`show_skills`         | | Get a listing of all of your skills.
+`show stats`          | | Get a listing of all of your stats.
+`show skills`         | | Get a listing of all of your skills.
 `restore`             | | Revive yourself when you're dead.
 
 ## Emotes
