@@ -58,7 +58,7 @@ Macro | Syntax | Description
 ----- | ------ | -----------
 `hide`      | | Hide in a nearby shadow. Exercises thief skill.
 `steal`     | `steal <target>` | Attempt to steal from the target. Exercises thief skill. 
-`backstab`  | `backstab <target` | Attempt to backstab the target (charge + attack). Exercises thief skill.
+`backstab`  | `backstab <target>` | Attempt to backstab the target (charge + attack). Exercises thief skill.
 `mug`       | `mug <target>` | Attempt to mug the target (charge + steal + attack). Exercises thief skill.
 
 ## Party Macros
