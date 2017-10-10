@@ -36,11 +36,18 @@ For some specific objects, there is additional configuration required:
 * `type` needs to be set to Locker.
 * `lockerId` needs to be set to a unique id (or non-unique, to share a locker with a previous area)
 
-### Stairs
-* `type` should be set to StairsUp or StairsDown
+### Stairs, Holes, Teleport Tiles
+* `type` should be set to StairsUp or StairsDown or Teleport or ClimbUp or ClimbDown
 * `teleportMap` should be set to the map to teleport to
 * `teleportX` should be set to the x position on the map to teleport to
 * `teleportY` should be set to the y position on the map to teleport to
+* `requireHeld` can be set to an item name if it's needed to get through.
+
+### Doors
+* `type` should be set to Door
+* `requireHeld` can be set to an item name if it's needed to get through.
+* `requireLockpick` can be set to true or false if the door can optionally be picked (required if no requireHeld is set)
+* `skillRequired` can be set to the thief skill required to be able to use the lockpick (Thieves only)
 
 ### Spawners
 * `randomWalkRadius` is the number of tiles in any direction from the spawner the creature will naturally walk (default: 10)
