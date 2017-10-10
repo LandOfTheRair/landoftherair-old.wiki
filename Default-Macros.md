@@ -21,6 +21,7 @@ Macro | Syntax | Description
 `show stats`          | | Get a listing of all of your stats.
 `show skills`         | | Get a listing of all of your skills.
 `restore`             | | Revive yourself when you're dead.
+`.`                   | | Repeat the last command.
 
 ## Emotes
 
