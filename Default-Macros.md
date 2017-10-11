@@ -61,6 +61,8 @@ Macro | Syntax | Description
 `steal`     | `steal <target>` | Attempt to steal from the target. Exercises thief skill. 
 `backstab`  | `backstab <target>` | Attempt to backstab the target (charge + attack). Exercises thief skill.
 `mug`       | `mug <target>` | Attempt to mug the target (charge + steal + attack). Exercises thief skill.
+`set`       | `set <dir>`    | Set the trap you're holding in your right hand. Exercises thief skill.
+`disarm`    | `disarm <dir>` | Attempt to disarm a trap. Exercises thief skill.
 
 ## Party Macros
 
