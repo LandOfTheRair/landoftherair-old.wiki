@@ -10,8 +10,9 @@ These are macros built into the game, some added to your default hotbar.
 
 Macro | Syntax | Description
 ----- | ------ | -----------
-`climb up`             | | Climb up at the current location.
-`climb down`           | | Climb down at the current location.
+`chase`               | `chase <target>` | Move towards the target.
+`climb up`            | | Climb up at the current location.
+`climb down`          | | Climb down at the current location.
 `up`                  | | Use the stairs at the current location.
 `down`                | | Use the stairs at the current location.
 `look at`             | `look at <target>` | Get a description of the target.
