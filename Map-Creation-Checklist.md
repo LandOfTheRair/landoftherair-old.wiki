@@ -42,6 +42,9 @@ For some specific objects, there is additional configuration required:
 * `teleportX` should be set to the x position on the map to teleport to
 * `teleportY` should be set to the y position on the map to teleport to
 * `requireHeld` can be set to an item name if it's needed to get through.
+* `requireQuest` can be set to require a quest be started for a player (always true if the quest is completed)
+* `requireQuestProgress` can be set to require a key in the quest data be true (always true if the quest is completed)
+* `requireQuestComplete` can be set to require a quest be complete for a player
 
 ### Doors
 * `type` should be set to Door
