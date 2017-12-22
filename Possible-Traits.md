@@ -1,0 +1,43 @@
+This page lists possible traits that might appear for a class in the future. Some traits might be applied with a health consideration bonus of, say, >85% or <30%. Some traits are probably intended for a certain specialty or playstyle as well.
+
+# Mage
+
+* More elemental damage (fire, ice, energy)
+* Roll better damage [battlemage]
+* Counter attacks when hit (with magic) [battlemage]
+* Better bar spells 
+* Party magic regen boost
+* Chance of going invisible when attacking
+* Do less AoE damage to allies
+
+# Thief
+
+* Leech HP on backstab
+* Roll better damage
+* Bigger backstab multiplier
+* Chance of backstab being an AoE
+* Transmute = more gold
+* Chance of plain physical attacks being backstabs
+* Chance of throw being an AoE
+
+# Warrior
+
+* Leech hp/mp on normal hit
+* Roll better damage
+* Counter attacks when hit (with physical)
+* Eat magic damage [barbarian]
+* Reflect magic damage (auto psimirror) [barbarian]
+* Weak attacks don’t hit (weak = min damage roll) [barbarian]
+* Party offense boost [paladin]
+* Party defense boost [paladin]
+* Better chance of stunning on melee hit [monk]
+* Chance of AoE stunning on melee hit [monk]
+* Better to-hit and better overcome-ac rolls [monk]
+* Chance of countering with punch when hit [monk]
+* Fist damage increase [monk]
+
+# Healer
+* Chance of healing someone as they die automatically
+* Healing boost
+* Chance of healing someone as they get hit automatically
+* Party health regen boost
