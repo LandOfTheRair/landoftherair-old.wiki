@@ -1,0 +1,39 @@
+This page lists spells that may or may not get added to the game. The class(es) they're assigned to my vary based on what they do.
+
+- powerheal (heal all party members)
+- powerstun (stun all enemies)
+- powerpoison (poison all enemies)
+- powerdisease (disease all enemies)
+- powerafflict (afflict all enemes)
+- autoheal (heal when hp < certain %)
+- eagleeye [perception boost, see items on floor/forest/etc, other small combat boosts]
+- strength
+- agility
+- dexterity
+- blind
+- panacea [cure all afflictions on target]
+- barstun
+
+- thief “shadow meld” to hide in plain sight
+
+- push
+- summon
+- magicshield
+- magicmirror [reflect magic]
+- barall [magicresist boost]
+- invisibility
+- deplete
+- teleport
+- massteleport
+- osmosis
+- leech
+- acidsplash [armor damage]
+- haste [add new actionspeed stat, take that many actions at a time from the queue]
+- reraise
+- regen (HoT)
+
+# Notes
+
+There currently is no mechanism by which spells could be channeled (this should probably be added).
+
+There could be spells which are "stances" (like a parry stance for warriors, an offense stance for warriors, etc). This is not added yet, but should be.
