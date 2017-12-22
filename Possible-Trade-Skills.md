@@ -8,4 +8,4 @@ This page lists the possible trade skills that could be added to the game in the
 * Bonecrafting [necromancer class only]
 * Taming [antanian only; get pets in combat]
 * Harvesting [drain lifeforce from opponents - magical classes only]
-* Survival (cooking, farming, tanning, fishing, hunting) [antanian get a higher spec/cap/etc?] [would require harvesting nodes in the world]
+* Survival (fishing, hunting, gathering) [antanian get a higher spec/cap/etc?] [would require harvesting nodes in the world]
