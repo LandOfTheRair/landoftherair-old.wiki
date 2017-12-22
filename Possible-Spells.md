@@ -13,6 +13,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - blind
 - panacea [cure all afflictions on target]
 - barstun
+- augury <name> [tells you if something matching that name exists in your map. possibly gives you vague directions too]
 
 - thief “shadow meld” to hide in plain sight
 
