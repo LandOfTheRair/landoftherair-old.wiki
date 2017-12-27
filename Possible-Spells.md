@@ -33,6 +33,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - reraise
 - regen (HoT)
 - telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
+- taunt (aoe, agro monsters)
 
 # Notes
 
