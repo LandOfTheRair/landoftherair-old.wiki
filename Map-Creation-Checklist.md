@@ -31,6 +31,9 @@ Maps have optional properties that can be set:
 ## Additional Objects
 For some specific objects, there is additional configuration required:
 
+### Secret Walls
+These must be on the "OpaqueDecor" layer, and must have the type "SecretWall".
+
 ### Lockers
 * `name` needs to be set to the locker name. 
 * `type` needs to be set to Locker.
