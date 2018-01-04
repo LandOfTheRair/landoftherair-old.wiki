@@ -36,6 +36,20 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - taunt (aoe, agro monsters)
 - retaliation stance (reflect some physical damage)
 - restorative stance (channel self healing)
+
+possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active
+- blessing of the titan (hp regen boost, hp boost)
+- blessing of fury (AC, damage absorption)
+- blessing of the X (+stats, +otherstat)
+
+- raw damage spells that do a lot of damage but have a cooldown
+- spells that increase the number of attacks you get per round (and general offensive capabilities like accuracy, offense)
+- spells that increase defense, damage reflect, damage absorption, ac
+- party wide buffs
+- spells that straight up do X attacks at once, possibly to an area
+- powerful, self-only buff spells
+- spells that augment physical attacks, possibly party wide (ie, bonus fire damage on physical hit)
+
 # Notes
 
 There currently is no mechanism by which spells could be channeled (this should probably be added).
