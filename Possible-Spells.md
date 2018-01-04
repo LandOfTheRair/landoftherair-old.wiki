@@ -34,7 +34,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - regen (HoT)
 - telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
 - taunt (aoe, agro monsters)
-
+- retaliation stance
 # Notes
 
 There currently is no mechanism by which spells could be channeled (this should probably be added).
