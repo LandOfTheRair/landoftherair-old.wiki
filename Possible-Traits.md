@@ -45,3 +45,4 @@ This page lists possible traits that might appear for a class in the future. Som
 * Critical necrotic
 * Critical DoT
 * DoT damage boost
+* Trigger autoheal at a higher percent, make it take less charges
