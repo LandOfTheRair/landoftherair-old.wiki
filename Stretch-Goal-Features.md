@@ -5,3 +5,4 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Procedural Dungeons (dungeons that are generated anew each time they're entered)
 - Autoscaled Dungeons (when the party leader enters a dungeon, the party is locked, and the dungeon will scale in difficulty based on the number of players in the party - an average of 4 is assumed, so it scales down with 2, scales up with 6 - perhaps +- 12.5% stats per person gained or lost)
 - Quest Log (_maybe_.)
+- Set Bonuses - items that work well in a set give a further bonus
