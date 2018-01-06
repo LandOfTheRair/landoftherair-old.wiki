@@ -7,3 +7,4 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Quest Log (_maybe_.)
 - Set Bonuses - items that work well in a set give a further bonus
 - Conversational dialog boxes for NPC chat
+- An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
