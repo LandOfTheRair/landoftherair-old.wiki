@@ -8,3 +8,4 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Set Bonuses - items that work well in a set give a further bonus
 - Conversational dialog boxes for NPC chat
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
+- Global trading post for buying and selling items. Specific details tbd.
