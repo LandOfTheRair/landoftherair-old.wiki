@@ -10,3 +10,5 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - Global trading post for buying and selling items. Specific details tbd.
 - Boss rush dungeon. Requires you to have killed each of those bosses already. Each zone can have all bosses at once.
+- Player Housing
+- Guilds
