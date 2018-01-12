@@ -14,6 +14,7 @@
 
 ### Thief
 
+* Can appraise items
 * Hide 1.5x better
 * Disease/Poison are 1.5x stronger
 * Darkness is 1x1 instead of 3x3
