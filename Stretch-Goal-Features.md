@@ -12,3 +12,4 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Boss rush dungeon. Requires you to have killed each of those bosses already. Each zone can have all bosses at once.
 - Player Housing
 - Guilds
+- a possible gem compressor which lets gems exist as a stack 
