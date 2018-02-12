@@ -31,6 +31,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - cleave stance (or, augment attack stance to cleave)
 - lightning ball moving aoe
 - prismatic bolt (low damage, but uses multiple elements per hit, maybe a magic missile upgrade)
+- elemental stances (fire, ice) [battlemage]
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active
 - blessing of the titan (hp regen boost, hp boost)
@@ -48,5 +49,3 @@ possible "advanced" spells (obtained from prestige classes) - some should overwr
 # Notes
 
 There currently is no mechanism by which spells could be channeled (this should probably be added).
-
-There could be spells which are "stances" (like a parry stance for warriors, an offense stance for warriors, etc). This is not added yet, but should be.
