@@ -47,7 +47,3 @@ possible "advanced" spells (obtained from prestige classes) - some should overwr
 - spells that augment physical attacks, possibly party wide (ie, bonus fire damage on physical hit)
 
 - add actual AI to summons (follow, aggressive, defensive)
-
-# Notes
-
-There currently is no mechanism by which spells could be channeled (this should probably be added).
