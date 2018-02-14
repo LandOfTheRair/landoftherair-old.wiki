@@ -32,6 +32,20 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - lightning ball moving aoe
 - prismatic bolt (low damage, but uses multiple elements per hit, maybe a magic missile upgrade)
 - elemental stances (fire, ice) [battlemage]
+- sweep (attack X creatures on tile, uses boots for damage)
+- shield (absorb magic and physical damage)
+- pool (add bonus, overmax hp [the hp is gone when it is depleted, this may not be possible due to how numbers are handled])
+- rapidpunch
+- jumpkick (punch and kick attack, acts like charge)
+- kick (uses boots for damage)
+- multistrike (same as sweep)
+- boost (str/agi/dex/move + X)
+- defend <x> (tether yourself to x, while on the same tile, they take less damage [you take some of it]. stepping off means they take same damage again)
+- armorstrike (deal damage to armor)
+- thruststrike (better version of charge)
+- powerstrike (better version of attack)
+- healingtouch (heal self on attack, cure some debuffs)
+- piercestrike (pierce armor)
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active
 - blessing of the titan (hp regen boost, hp boost)
