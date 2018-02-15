@@ -3,6 +3,7 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - A "premium report" (api call, probably?) that shows what people are buying with silver.
 - Automated discord role updating via the bot for subscribers.
 - Birthday gifts for characters on their birthdays.
+- Actual NPC schedules (maybe a day/night cycle to go along with this?)
 - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
 - Dungeon Tiers (dungeons get scaled up based on the "tier" you want it to be - double, triple, etc the difficulty, more mechanics, etc)
 - Procedural Dungeons (dungeons that are generated anew each time they're entered)
