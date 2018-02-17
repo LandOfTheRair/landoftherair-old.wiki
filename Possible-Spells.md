@@ -26,6 +26,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - reraise
 - telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
 - taunt (aoe, agro monsters)
+- disarm (debuff for disarmed, item is belted or stored on the debuff until it's over)
 - retaliation stance (reflect some physical damage)
 - restorative stance (channel self healing)
 - cleave stance (or, augment attack stance to cleave)
