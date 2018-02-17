@@ -47,6 +47,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - powerstrike (better version of attack)
 - healingtouch (heal self on attack, cure some debuffs)
 - piercestrike (pierce armor)
+- summon clones
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active
 - blessing of the titan (hp regen boost, hp boost)
