@@ -17,5 +17,5 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Player Housing
 - Guilds
 - a possible gem compressor which lets gems exist as a stack  (for storage, used in encrusting)
-- Key ring (pouch just for keys)
-- succor pouch (pouch just for succor)
+- Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically)
+- succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place)
