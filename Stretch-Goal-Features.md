@@ -1,6 +1,7 @@
 This page lists some ideas that might be fun or interesting, but are backburnered until sufficient interest comes along for one of them.
 
 - A "premium report" (api call, probably?) that shows what people are buying with silver.
+- Some form of offline progress, crafting, etc.
 - Automated discord role updating via the bot for subscribers.
 - Birthday gifts for characters on their birthdays.
 - Actual NPC schedules (maybe a day/night cycle to go along with this?)
