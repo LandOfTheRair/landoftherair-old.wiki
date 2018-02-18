@@ -13,7 +13,6 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - panacea [cure all afflictions on target]
 - barstun
 
-- summon
 - magicmirror [reflect magic]
 - invisibility
 - deplete
