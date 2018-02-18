@@ -2,6 +2,7 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 
 - A "premium report" (api call, probably?) that shows what people are buying with silver.
 - Some form of offline progress, crafting, etc.
+- A global player viewer that would let you view lockers, loadout (belt, pouch, sack, equipment) as well as vital stats about the character. Logging in could let you do things like move gear around lockers, etc?
 - Automated discord role updating via the bot for subscribers.
 - Birthday gifts for characters on their birthdays.
 - Actual NPC schedules (maybe a day/night cycle to go along with this?)
