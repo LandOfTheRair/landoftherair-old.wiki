@@ -14,7 +14,7 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Conversational dialog boxes for NPC chat
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - Global trading post for buying and selling items. Specific details tbd.
-- Boss rush dungeon. Requires you to have killed each of those bosses already. Each zone can have all bosses at once.
+- Boss rush dungeon. Requires you to have killed each of those bosses already. Each zone can have all bosses at once. Needs a cooldown. Possibly should house stronger bosses with random stats on gear drop. Maybe have it be next to boss.
 - Player Housing
 - Guilds
 - Apply party abilities to whole party
@@ -22,3 +22,4 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically)
 - succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place)
 - prestige classes
+- silver shop, cosmetic, add color filter to your gear items
