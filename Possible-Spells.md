@@ -6,6 +6,8 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - powerdisease (disease all enemies)
 - powerafflict (afflict all enemes)
 - powerpush (push all enemies)
+- infusebody (+str/dex/agi)
+- infusemind (+int/wis/wil)
 - strength
 - agility
 - dexterity
