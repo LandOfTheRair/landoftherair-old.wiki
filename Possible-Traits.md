@@ -22,6 +22,8 @@ This page lists possible traits that might appear for a class in the future. Som
 
 * stance enhancers
 * taunt enhancers
+* weapon specialty boosts (bladed, blunt?)
+* generic combat boosters?
 * Leech hp/mp on normal hit
 * Roll better damage
 * Counter attacks when hit (with physical)
