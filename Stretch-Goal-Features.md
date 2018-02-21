@@ -1,6 +1,7 @@
 This page lists some ideas that might be fun or interesting, but are backburnered until sufficient interest comes along for one of them.
 
 - Some form of offline progress, crafting, etc.
+- Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
 - A global player viewer that would let you view lockers, loadout (belt, pouch, sack, equipment) as well as vital stats about the character. Logging in could let you do things like move gear around lockers, etc? Possibly incorporate dungeon leaderboards in here.
 - Automated discord role updating via the bot for subscribers.
 - Birthday gifts for characters on their birthdays.
@@ -16,7 +17,7 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Global trading post for buying and selling items. Specific details tbd.
 - Boss rush dungeon. Requires you to have killed each of those bosses already. Each zone can have all bosses at once. Needs a cooldown. Possibly should house stronger bosses with random stats on gear drop. Maybe have it be next to boss.
 - Player Housing
-- Guilds
+- Guilds. Possibly, auto-create discord channels for each guild (as well as roles) and assign a guild role (and unassign) when a user is tagged or untagged to a guild. Guild lockers could be shared across all guild members. Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance).
 - Apply party abilities to whole party
 - a possible gem compressor which lets gems exist as a stack  (for storage, used in encrusting)
 - Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically)
