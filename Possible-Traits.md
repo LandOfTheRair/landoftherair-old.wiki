@@ -21,6 +21,8 @@ This page lists possible traits that might appear for a class in the future. Som
 
 # Warrior
 
+* stance enhancers
+* taunt enhancers
 * Leech hp/mp on normal hit
 * Roll better damage
 * Counter attacks when hit (with physical)
