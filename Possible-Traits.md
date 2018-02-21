@@ -16,7 +16,6 @@ This page lists possible traits that might appear for a class in the future. Som
 * Roll better damage
 * Bigger backstab multiplier
 * Chance of backstab being an AoE
-* Transmute = more gold
 * Chance of plain physical attacks being backstabs
 * Chance of throw being an AoE
 
