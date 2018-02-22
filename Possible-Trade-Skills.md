@@ -12,5 +12,5 @@ This page lists the possible trade skills that could be added to the game in the
 
 Decided, so far:
 
-* Trickmaking
+* Trickmaking - thief only - make grenades, traps, and have expanded alchemical knowledge for poison, venom, disease crafting
 * Metalworking
