@@ -9,3 +9,8 @@ This page lists the possible trade skills that could be added to the game in the
 * Taming [antanian only; get pets in combat]
 * Harvesting [drain lifeforce from opponents - magical classes only]
 * Survival (fishing, hunting, gathering) [antanian get a higher spec/cap/etc?] [would require harvesting nodes in the world]
+
+Decided, so far:
+
+* Trickmaking
+* Metalworking
