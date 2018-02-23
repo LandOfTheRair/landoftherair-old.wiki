@@ -1,7 +1,7 @@
 This page lists some ideas that might be fun or interesting, but are backburnered until sufficient interest comes along for one of them.
 
 - Some form of offline progress, crafting, etc.
-- analytics for in game events. this would track: specific item drops, specific boss kills, different skills used. [possible setup](https://twitter.com/kiniamaro/status/966832500537511939)
+- analytics for in game events. this would track: specific item drops, specific boss kills, different skills used, items bought, npcs used (tradeskills, repair, alchemist, etc). [possible setup](https://twitter.com/kiniamaro/status/966832500537511939)
 - Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
 - A global player viewer that would let you view lockers, loadout (belt, pouch, sack, equipment) as well as vital stats about the character. Logging in could let you do things like move gear around lockers, etc? Possibly incorporate dungeon leaderboards in here.
 - Birthday gifts for characters on their birthdays.
