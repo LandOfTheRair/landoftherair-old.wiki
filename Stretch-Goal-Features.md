@@ -1,6 +1,7 @@
 This page lists some ideas that might be fun or interesting, but are backburnered until sufficient interest comes along for one of them.
 
 - Some form of offline progress, crafting, etc.
+- better browser support for edge
 - Premium perks: portable tradeskill utilities? buy them for home instance?
 - analytics for in game events. this would track: specific item drops, specific boss kills, different skills used, items bought, npcs used (tradeskills, repair, alchemist, etc). [possible setup](https://twitter.com/kiniamaro/status/966832500537511939)
 - Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
