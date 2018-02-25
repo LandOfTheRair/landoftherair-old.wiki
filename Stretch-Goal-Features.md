@@ -6,7 +6,7 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Premium perks: portable tradeskill utilities? buy them for home instance?
 - analytics for in game events. this would track: specific item drops, specific boss kills, different skills used, items bought, npcs used (tradeskills, repair, alchemist, etc). [possible setup](https://twitter.com/kiniamaro/status/966832500537511939)
 - Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
-- A global player viewer that would let you view lockers, loadout (belt, pouch, sack, equipment) as well as vital stats about the character. Logging in could let you do things like move gear around lockers, etc? Possibly incorporate dungeon leaderboards in here.
+- A global player viewer that would let you view lockers, loadout (belt, pouch, sack, equipment) as well as vital stats about the character. Logging in could let you do things like move gear around lockers, etc? Possibly incorporate dungeon leaderboards in here. You should also be able to see the trade skill containers and their values for each char (ore, dust, etc)
 - Birthday gifts for characters on their birthdays.
 - Actual NPC schedules (maybe a day/night cycle to go along with this?)
 - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
