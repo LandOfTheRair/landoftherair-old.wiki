@@ -1,5 +1,6 @@
 This page lists some ideas that might be fun or interesting, but are backburnered until sufficient interest comes along for one of them.
 
+- item locks. you should be able to use a command to lock or unlock an item. if it's locked, people cannot enchant it, forge it, or alchemize (or any trade skill) without it being unlocked (unless they own the item).
 - Some form of offline progress, crafting, etc.
 - better browser support for edge
 - Premium perks: portable tradeskill utilities? buy them for home instance?
