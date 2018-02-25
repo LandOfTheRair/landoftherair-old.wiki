@@ -18,7 +18,6 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Conversational dialog boxes for NPC chat
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - Global trading post for buying and selling items. Specific details tbd. Possibly called "market board" where the npc looks like an actual market board (sprite 4-7 in decor)
-- Boss rush dungeon. Requires you to have killed each of those bosses already. Each zone can have all bosses at once. Needs a cooldown. Possibly should house stronger bosses with random stats on gear drop. Maybe have it be next to boss.
 - Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc.
 - Guilds. Possibly, auto-create discord channels for each guild (as well as roles) and assign a guild role (and unassign) when a user is tagged or untagged to a guild. Guild lockers could be shared across all guild members. Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance).
 - Apply party abilities to whole party
