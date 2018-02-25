@@ -26,3 +26,4 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place)
 - prestige classes (+ possibly new equipment slots per)
 - silver shop, cosmetic, add color filter to your gear items
+- silver shop, consumables to summon temporary alchemist, zarn, shop, etc
