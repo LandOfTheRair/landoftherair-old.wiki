@@ -52,6 +52,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - buff steal (steal X buffs from target)
 - buff corrupt (change X buffs into Y debuffs of the same duration)
 - buff purify (change X debuffs into Y buffs of the same duration)
+- frostfire (fire+ice, weak damage, quick bursts)
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active
 - blessing of the titan (hp regen boost, hp boost)
