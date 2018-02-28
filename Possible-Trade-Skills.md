@@ -9,5 +9,5 @@ This page lists the possible trade skills that could be added to the game in the
 
 Decided, so far:
 
-* Trickmaking - thief only - make grenades, traps, and have expanded alchemical knowledge for poison, venom, disease crafting
+* Trickmaking - thief only - make grenades, traps, and have expanded alchemical knowledge for poison, venom, disease crafting. Make grenades with potions. Make traps with a potion, a reagent, and an empty or existing trap. If existing trap, the spell will be buffed if your potion matches. Can only be improved if your potion is greater level than the trap. Can add darts for damage, arrows for something, a bundle of arrows (new sprite) makes the trap fire multiple times, silver arrow for x, grenade makes it AOE. Can add any effect including regen, healing, etc.
 * Metalworking
