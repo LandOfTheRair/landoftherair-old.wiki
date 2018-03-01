@@ -10,6 +10,6 @@ This page exists to outline the possibly wacky lair mechanics that could exist.
 
 - Crazed Tonwin: Every 25%, Tonwin will spawn a handful of minions. Each one of them will buff Tonwin in a specific way: one will give him haste, one will give him a strong energyshield/absorption, and one will give him a physical attribute buff (+str/agi/dex). Tonwin will get an invulnerable buff, and you will have to kill all of his minions in the mean time.
 
-- Crazed Ranata: Every 5%, he will spawn 5 crazed. When he's below 66%, he will spawn 5 insane. At 33%, he will spawn sedgwick. Every 10%, he will reset agro and target a random person (with a message), giving them a high agro score. He will constantly cast acid on himself while you kill his minions, and he will stand still. 
+- Crazed Ranata: Every 5%, he will spawn 5 crazed. When he's below 66%, he will spawn 5 insane. At 33%, he will spawn sedgwick. Every 10%, he will reset agro and target a random person (with a message), giving them a high agro score. 
 
 - GW2 bosses have fun mechanics that can be twisted around a bit.
