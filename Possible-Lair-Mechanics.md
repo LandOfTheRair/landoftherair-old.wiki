@@ -6,7 +6,7 @@ This page exists to outline the possibly wacky lair mechanics that could exist.
 
 - Unknown: You must have X people standing on different tiles to "dispel" some effect on the enemy. Further iterations of this mechanic could make it so you have to move around periodically or die. Possibly, it could involve a rotating cast of fire and if you are on the same tile as the fire, you get scorched.
 
-- Hydra(?): You must kill the first one within X minutes. After X minutes is up (or the creature dies) a second one spawns, with the same stipulation. This goes until the 5th one dies. Once the 5th one spawns, it will have a similar debuff with a warning - a 6th hydra will spawn at the end which is twice as strong as the previous 5. Falling behind means death.
+- Hydra(?): You must kill the first one within X minutes. After X minutes is up (or the creature dies) a second one spawns, with the same stipulation. This goes until the 5th one dies. Once the 5th one spawns, it will have a similar debuff with a warning - a 6th hydra will spawn at the end which is twice as strong as the previous 5. Falling behind means death. Each hydra does a different elemental damage attack which solely composes their damage. Ice will be accompanied by chill, fire by burn. Energy and necrotic do not have a buildup and physical would be first (or last). The final Hydra can do any of these attacks per round.
 
 - Crazed Tonwin: Every 25%, Tonwin will spawn a handful of minions. Each one of them will buff Tonwin in a specific way: one will give him haste, one will give him a strong energyshield/absorption, and one will give him a physical attribute buff (+str/agi/dex).
 
