@@ -4,7 +4,7 @@ This page exists to outline the possibly wacky lair mechanics that could exist.
 
 - Unknown: Protect NPCs during the fight. X NPCs spawn during the fight, and your reward scales based on how well you do at keeping them alive. Slow-moving assassins will home in on the NPCs and do X% of their health in one hit. They may also use debuffs like poison, disease, and need to be healed.
 
-- Unknown: You must have X people standing on different tiles to "dispel" some effect on the enemy. Further iterations of this mechanic could make it so you have to move around periodically or die. Possibly, it could involve a rotating cast of fire and if you are on the same tile as the fire, you get scorched.
+- Unknown: You must have X people standing on different tiles to "dispel" some effect on the enemy. Further iterations of this mechanic could make it so you have to move around periodically or take a lot of damage. Possibly, it could involve a rotating cast of fire and if you are on the same tile as the fire, you get scorched.
 
 - Hydra(?): You must kill the first one within X minutes. After X minutes is up (or the creature dies) a second one spawns, with the same stipulation. This goes until the 5th one dies. Once the 5th one spawns, it will have a similar debuff with a warning - a 6th hydra will spawn at the end which is twice as strong as the previous 5. Falling behind means death. Each hydra does a different elemental damage attack which solely composes their damage. Ice will be accompanied by chill, fire by burn. Energy and necrotic do not have a buildup and physical would be first (or last). The final Hydra can do any of these attacks per round.
 
