@@ -4,6 +4,10 @@ This page exists to outline the possibly wacky lair mechanics that could exist.
 
 - Unknown: Protect NPCs during the fight. X NPCs spawn during the fight, and your reward scales based on how well you do at keeping them alive. Slow-moving assassins will home in on the NPCs and do X% of their health in one hit. They may also use debuffs like poison, disease, and need to be healed.
 
+- Unknown: You must have X people standing on different tiles to "dispel" some effect on the enemy. Further iterations of this mechanic could make it so you have to move around periodically or die. Possibly, it could involve a rotating cast of fire and if you are on the same tile as the fire, you get scorched.
+
+- Hydra(?): You must kill the first one within X minutes. After X minutes is up (or the creature dies) a second one spawns, with the same stipulation. This goes until the 5th one dies. Once the 5th one spawns, it will have a similar debuff with a warning - a 6th hydra will spawn at the end which is twice as strong as the previous 5. Falling behind means death.
+
 - Crazed Tonwin: Every 25%, Tonwin will spawn a handful of minions. Each one of them will buff Tonwin in a specific way: one will give him haste, one will give him a strong energyshield/absorption, and one will give him a physical attribute buff (+str/agi/dex).
 
 - Crazed Ranata: Every 20%, Ranata will run away, leaving you to fight his buff minions. He will get an invulnerable buff, and you will have to kill all of his minions in the mean time. Every 10%, he will reset agro and target a random person, giving them a high agro score. 
