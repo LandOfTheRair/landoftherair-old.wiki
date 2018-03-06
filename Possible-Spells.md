@@ -56,6 +56,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - deplete spell that makes it so you can't be buffed for 10 seconds if it hits. Adds a 60 sec debuff that prevents depletion again.
 - secondwind (will prevent you from dying once, but will have a debuff that prevents it from being recast too quickly)
 - soul armor (+200 max hp)
+- soul shield (or something - use mp as hp until no mp)
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active
 - blessing of the titan (hp regen boost, hp boost)
