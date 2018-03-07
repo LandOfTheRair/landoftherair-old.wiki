@@ -14,6 +14,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - blind
 - panacea [cure all afflictions on target]
 - barstun
+- holyfire (fire, direct damage, healer?)
 
 - magicmirror [reflect magic]
 - invisibility
