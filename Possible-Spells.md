@@ -30,7 +30,6 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - rapidpunch
 - jumpkick (punch and kick attack, acts like charge)
 - kick (uses boots for damage)
-- multistrike (same as sweep)
 - boost (str/agi/dex/move + X)
 - defend <x> (tether yourself to x, while on the same tile, they take less damage [you take some of it]. stepping off means they take same damage again)
 - armorstrike (deal damage to armor)
