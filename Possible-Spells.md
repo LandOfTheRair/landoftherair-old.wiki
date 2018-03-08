@@ -10,7 +10,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - blind
 - panacea [cure all afflictions on target]
 - barstun
-- magicmirror [reflect magic]
+- magicmirror [reflect magic, maybe add a magicreflect stat?]
 - invisibility
 - deplete
 - teleport
@@ -22,7 +22,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
 - taunt (aoe, agro monsters)
 - disarm (debuff for disarmed, item is belted or stored on the debuff until it's over)
-- retaliation stance (reflect some physical damage)
+- retaliation stance (reflect some physical damage, possibly add a physicalreflect stat)
 - restorative stance (channel self healing)
 - cleave stance (or, augment attack stance to cleave)
 - lightning ball moving aoe
@@ -55,7 +55,6 @@ possible "advanced" spells (obtained from prestige classes) - some should overwr
 - blessing of the titan (hp regen boost, hp boost)
 - blessing of fury (AC, damage absorption)
 - blessing of the X (+stats, +otherstat)
-
 - raw damage spells that do a lot of damage but have a cooldown
 - spells that increase the number of attacks you get per round (and general offensive capabilities like accuracy, offense)
 - spells that increase defense, damage reflect, damage absorption, ac
@@ -64,4 +63,5 @@ possible "advanced" spells (obtained from prestige classes) - some should overwr
 - powerful, self-only buff spells
 - spells that augment physical attacks, possibly party wide (ie, bonus fire damage on physical hit)
 
+other things:
 - add actual AI to summons (follow, aggressive, defensive)
