@@ -51,7 +51,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - secondwind (will prevent you from dying once, but will have a debuff that prevents it from being recast too quickly) - possibly add this as a buff to autoheal after a certain skill?
 - soul shield (or something - use mp as hp until no mp)
 
-possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active
+possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active. they should all have bigger cooldowns.
 - blessing of the titan (hp regen boost, hp boost)
 - blessing of fury (AC, damage absorption)
 - blessing of the X (+stats, +otherstat)
@@ -62,6 +62,7 @@ possible "advanced" spells (obtained from prestige classes) - some should overwr
 - spells that straight up do X attacks at once, possibly to an area
 - powerful, self-only buff spells
 - spells that augment physical attacks, possibly party wide (ie, bonus fire damage on physical hit)
+- mark target, all damage against it is increased by X% for Y rounds
 
 other things:
 - add actual AI to summons (follow, aggressive, defensive)
