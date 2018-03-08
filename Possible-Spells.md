@@ -1,6 +1,5 @@
 This page lists spells that may or may not get added to the game. The class(es) they're assigned to my vary based on what they do.
 
-- powerheal (heal all party members)
 - powerstun (stun all enemies)
 - powerpoison (poison all enemies)
 - powerdisease (disease all enemies)
@@ -8,14 +7,9 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - powerpush (push all enemies)
 - infusebody (+str/dex/agi)
 - infusemind (+int/wis/wil)
-- strength
-- agility
-- dexterity
 - blind
 - panacea [cure all afflictions on target]
 - barstun
-- holyfire (fire, direct damage, healer?)
-
 - magicmirror [reflect magic]
 - invisibility
 - deplete
@@ -25,7 +19,6 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - leech
 - acidsplash [armor damage]
 - haste [add new actionspeed stat, take that many actions at a time from the queue]
-- reraise
 - telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
 - taunt (aoe, agro monsters)
 - disarm (debuff for disarmed, item is belted or stored on the debuff until it's over)
@@ -55,8 +48,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - buff purify (change X debuffs into Y buffs of the same duration)
 - frostfire (fire+ice, weak damage, quick bursts)
 - deplete spell that makes it so you can't be buffed for 10 seconds if it hits. Adds a 60 sec debuff that prevents depletion again.
-- secondwind (will prevent you from dying once, but will have a debuff that prevents it from being recast too quickly)
-- soul armor (+200 max hp)
+- secondwind (will prevent you from dying once, but will have a debuff that prevents it from being recast too quickly) - possibly add this as a buff to autoheal after a certain skill?
 - soul shield (or something - use mp as hp until no mp)
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active
