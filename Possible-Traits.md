@@ -17,6 +17,8 @@ This page lists possible traits that might appear for a class in the future. Som
 * Bigger backstab multiplier
 * Chance of backstab being an AoE
 * Chance of throw being an AoE
+* Chance of countering attacks after a missed backstab
+* Re-hide automatically after a backstab
 
 # Warrior
 
