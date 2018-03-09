@@ -1,3 +1,9 @@
+# Getting Started
+
+Download the [Tiled Map Editor](http://www.mapeditor.org/), the [source code for the game](https://github.com/LandOfTheRair/landoftherair/archive/master.zip) and the [sprite sheets for the game](https://github.com/LandOfTheRair/assets-built/archive/master.zip). Unzip the game and spritesheets. Put the spritesheets in a folder: `src/client/assets/spritesheets`. Open the maps in `src/server/maps` in Tiled. Copy and paste an existing map to get the correct setups. 
+
+# Creating a Map
+
 When creating a map, it should follow these constraints:
 
 ## Map Layers
