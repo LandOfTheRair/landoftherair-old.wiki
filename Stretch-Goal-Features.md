@@ -28,6 +28,6 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically)
 - succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place)
 - LFG to get people in parties easier
-- prestige classes (+ possibly new equipment slots per). maybe these would be unlocked via a skill web (a la path of exile) and you would only be able to have one at a time. perhaps, rework traits into this system and give a finite amount of TP per level.
+- prestige classes (+ possibly new equipment slots per). maybe these would be unlocked via a skill web (a la path of exile) and you would only be able to have one at a time. perhaps, rework traits into this system and give a finite amount of TP per level. possibly some quests would also give TP
 - silver shop, cosmetic, add color filter to your gear items
 - silver shop, consumables to summon temporary alchemist, zarn, shop, etc
