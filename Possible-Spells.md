@@ -12,12 +12,10 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - panacea [cure all afflictions on target]
 - barstun
 - magicmirror [reflect magic, maybe add a magicreflect stat?]
-- deplete
-- osmosis
-- leech
+- osmosis (drain mp)
+- leech (drain hp)
 - acidsplash [armor damage]
 - telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
-- taunt (aoe, agro monsters)
 - disarm (debuff for disarmed, item is belted or stored on the debuff until it's over)
 - retaliation stance (reflect some physical damage, possibly add a physicalreflect stat)
 - restorative stance (channel self healing)
@@ -43,7 +41,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - buff corrupt (change X buffs into Y debuffs of the same duration)
 - buff purify (change X debuffs into Y buffs of the same duration)
 - frostfire (fire+ice, weak damage, quick bursts)
-- deplete spell that makes it so you can't be buffed for 10 seconds if it hits. Adds a 60 sec debuff that prevents depletion again.
+- deplete spell that makes it so you can't be buffed for 10 seconds if it hits (removes some buffs). Adds a 60 sec debuff that prevents depletion again.
 - secondwind (will prevent you from dying once, but will have a debuff that prevents it from being recast too quickly) - possibly add this as a buff to autoheal after a certain skill?
 - soul shield (or something - use mp as hp until no mp)
 
