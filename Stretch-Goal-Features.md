@@ -32,3 +32,4 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 - silver shop, cosmetic, add color filter to your gear items
 - silver shop, consumables to summon temporary alchemist, zarn, shop, etc
 - leaderboards. May need a rudimentary analytics service or some such to go along with it. Score could be total experience gained. Could also track lair kills, and other cool stuff. Should be tracked per character.
+- silver shop, purchase more max teleports per character?
