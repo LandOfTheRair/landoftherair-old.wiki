@@ -36,6 +36,7 @@ Maps have optional properties that can be set:
 * `itemExpirationHours` (Controls how many hours it takes for items to decay on this map. default: 6)
 * `itemGarbageCollection` (Controls how many minutes it takes for item garbage collection checks to occur. default: 60)
 * `maxItemsOnGround` (Controls the max items on ground before decay is forced to start. default: 1000)
+* `subscriberOnly` (If set to true, non subscribers cannot enter the map)
 
 ## Additional Objects
 For some specific objects, there is additional configuration required:
