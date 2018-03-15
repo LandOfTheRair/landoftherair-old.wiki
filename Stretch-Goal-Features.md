@@ -35,7 +35,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - Birthday gifts for characters on their birthdays.
 - Actual NPC schedules (maybe a day/night cycle to go along with this?)
    - If the day night cycle is done, there should be a dropdown in the top right when you click the timer to show "server time" "rair time" and "daily reset timer" - server time is GMT, rair time would be whatever arbitrary schedule, and the daily reset timer is what it is right now
-- Procedural Dungeons (dungeons that are generated anew each time they're entered)
+- Procedural Dungeons (dungeons that are generated anew each time they're entered). should have random traps, creatures, treasure chests.
 - Dungeon Difficulty Enhancements, one or more of:
   - Autoscaled Dungeons (when the party leader enters a dungeon, the party is locked, and the dungeon will scale in difficulty based on the number of players in the party - an average of 4 is assumed, so it scales down with 2, scales up with 6 - perhaps +- 12.5% stats per person gained or lost)
   - Dungeon Tiers (dungeons get scaled up based on the "tier" you want it to be - double, triple, etc the difficulty, more mechanics, etc)
