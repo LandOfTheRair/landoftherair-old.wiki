@@ -25,6 +25,7 @@ These ideas are on the chopping block, and will probably not be happening (but a
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- monsters casting power words and revive
 - item locks. you should be able to use a command to lock or unlock an item. if it's locked, people cannot enchant it, forge it, or alchemize (or any trade skill) without it being unlocked (unless they own the item). it should be prevented from going into the container by Container#canAddToContainer (only for trade skill containers), instead of requiring lock checks on all of the related functions.
 - mail system?
 - scalable items (scale their stats with you)
