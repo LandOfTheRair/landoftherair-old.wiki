@@ -10,7 +10,7 @@
 
 5. Copy and paste an existing map to get the correct setups. You can copy and paste the `Template.json` map into one of the folders (`antania`, for example) and it will be set up correctly.
 
-I'll be looking to clean up this process in the future, but this is it for now.
+I'll be looking to clean up this process in the future, but this is it for now. **You have to follow the exact setup above, or else something will not work correctly.**
 
 # Creating a Map
 
