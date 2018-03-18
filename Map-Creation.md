@@ -6,7 +6,7 @@
 
 3. Put the spritesheets in a folder: `src/client/assets/spritesheets`. 
 
-4. Open the maps in `src/server/maps` in Tiled. 
+4. Open the maps in `src/content/maps` in Tiled. 
 
 5. Copy and paste an existing map to get the correct setups. You can copy and paste the `Template.json` map into one of the folders (`antania`, for example) and it will be set up correctly.
 
