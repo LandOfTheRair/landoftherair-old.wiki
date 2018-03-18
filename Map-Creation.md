@@ -1,6 +1,14 @@
 # Getting Started
 
-Download the [Tiled Map Editor](http://www.mapeditor.org/), the [source code for the game](https://github.com/LandOfTheRair/landoftherair/archive/master.zip) and the [sprite sheets for the game](https://github.com/LandOfTheRair/assets-built/archive/master.zip). Unzip the game and spritesheets. Put the spritesheets in a folder: `src/client/assets/spritesheets`. Open the maps in `src/server/maps` in Tiled. Copy and paste an existing map to get the correct setups. You can copy and paste the `Template.json` map into one of the folders (`antania`, for example) and it will be set up correctly.
+1. Download the [Tiled Map Editor](http://www.mapeditor.org/), the [source code for the game](https://github.com/LandOfTheRair/landoftherair/archive/master.zip) and the [sprite sheets for the game](https://github.com/LandOfTheRair/assets-built/archive/master.zip). 
+
+2. Unzip the game and spritesheets. 
+
+3. Put the spritesheets in a folder: `src/client/assets/spritesheets`. 
+
+4. Open the maps in `src/server/maps` in Tiled. 
+
+5. Copy and paste an existing map to get the correct setups. You can copy and paste the `Template.json` map into one of the folders (`antania`, for example) and it will be set up correctly.
 
 I'll be looking to clean up this process in the future, but this is it for now.
 
