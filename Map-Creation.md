@@ -52,6 +52,12 @@ For some specific objects, there is additional configuration required:
 ### Secret Walls
 These must be on the "OpaqueDecor" layer, and must have the type "SecretWall".
 
+### Event Sources
+Event Sources can be added to fire events when entering or exiting a tile. They can have these properties:
+
+* `offEvent` - the event name fired when leaving
+* `onEvent` - the event name fired when entering
+
 ### Lockers
 * `name` needs to be set to the locker name. 
 * `type` needs to be set to Locker.
@@ -72,6 +78,7 @@ These must be on the "OpaqueDecor" layer, and must have the type "SecretWall".
 * `requireHeld` can be set to an item name if it's needed to get through.
 * `requireLockpick` can be set to true or false if the door can optionally be picked (required if no requireHeld is set)
 * `skillRequired` can be set to the thief skill required to be able to use the lockpick (Thieves only)
+* `requireEventToOpen` can be set to make it so the door only opens in response to events
 
 ### Spawners
 * `randomWalkRadius` is the number of tiles in any direction from the spawner the creature will naturally walk (default: 10)
