@@ -29,6 +29,8 @@ These ideas are on the chopping block, and will probably not be happening (but a
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- upgrade internal mob storage to a quadtree to make "near this character" effects easier on the server
+- tanner that has a "maxTanLevel" which will only tan creatures up to a certain level (making an incentive to add hidden tanners)
 - offhand items that change the element of attacks
 - disintegrate, passwall, door. possible implementation: have a specific "passable" region, where you can interact with certain walls. if a wall is passable, it: can be made into a door (which is removed when the door is closed), can be walked through with passwall, and can be disintegrated or blasted (which changes the sprite for a while, makes it walkable, and makes it visible)
 - monsters casting power words and revive
