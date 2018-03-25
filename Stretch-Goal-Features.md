@@ -29,6 +29,7 @@ These ideas are on the chopping block, and will probably not be happening (but a
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- a tablet interface
 - loot boxes that require keys
 - tanner that has a "maxTanLevel" which will only tan creatures up to a certain level (making an incentive to add hidden tanners)
 - offhand items that change the element of attacks
