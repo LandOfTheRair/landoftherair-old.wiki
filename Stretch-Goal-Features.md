@@ -56,6 +56,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - Apply party abilities to whole party
 - LFG to get people in parties easier
+- character loadout manager for quick swapping equipment sets
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
   - cosmetic, add color filter to your gear items
