@@ -57,6 +57,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - Apply party abilities to whole party
 - LFG to get people in parties easier
 - character loadout manager for quick swapping equipment sets
+- jumping onto air to teleport somewhere else. like, onto the air from the top of the tower, down to the bottom. would need to do significant damage/possibly death in some cases
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
   - cosmetic, add color filter to your gear items
