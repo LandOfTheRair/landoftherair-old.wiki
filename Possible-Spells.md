@@ -36,6 +36,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - powerstrike (better version of attack)
 - healingtouch (heal self on attack, cure some debuffs)
 - piercestrike (pierce armor)
+- healing aura - constantly drain mp while pulsing heals in an aoe
 - summon clones
 - buff steal (steal X buffs from target)
 - buff corrupt (change X buffs into Y debuffs of the same duration)
