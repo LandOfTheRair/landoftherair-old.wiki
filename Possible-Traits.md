@@ -23,6 +23,7 @@ This page lists possible traits that might appear for a class in the future. Som
 
 # Warrior
 
+* one handed weapon bonus if no offhand
 * stance enhancers
 * taunt enhancers
 * weapon specialty boosts (bladed, blunt?)
