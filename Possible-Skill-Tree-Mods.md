@@ -28,4 +28,4 @@ Skill Tree mods will be ways to augment existing skills in better ways. Since th
 * Darkness - +1 tile range
 * ShadowClones - more clones
 * Debilitate - shorter debuff
-* Better transmute
+* Better transmute, AoE transmute
