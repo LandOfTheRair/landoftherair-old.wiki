@@ -5,6 +5,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - powerdisease (disease all enemies)
 - powerafflict (afflict all enemes)
 - powerpush (push all enemies)
+- powerregen (regen all allies)
 - infusebody (+str/dex/agi)
 - infusemind (+int/wis/wil)
 - snare (creature moves 1 tile at a time)
@@ -43,6 +44,9 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - deplete spell that makes it so you can't be buffed for 10 seconds if it hits (removes some buffs). Adds a 60 sec debuff that prevents depletion again.
 - secondwind (will prevent you from dying once, but will have a debuff that prevents it from being recast too quickly) - possibly add this as a buff to autoheal after a certain skill?
 - soul shield (or something - use mp as hp until no mp)
+- fire dot for healers
+- charm monster - make them grey and swap their allegiance/etc for the duration of the spell
+- buff to prevent you from getting stripped of gear
 - ratscout (thief can summon a rat and play/move as it, it's very squishy but has some base stealth) - possibly a similar thing for mages w/ frogs or something. alternatively - you go "out of body" to explore, but if you die you go back to where you started instead of actually dying. you have lower HP in this form. probably a shadow form or something.
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active. they should all have bigger cooldowns.
