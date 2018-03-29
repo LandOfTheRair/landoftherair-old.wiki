@@ -29,6 +29,7 @@ These ideas are on the chopping block, and will probably not be happening (but a
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- dummy lockers that open up a region but do not have an id of their own
 - see the raw stat bonuses of an item
 - a tablet interface
 - loot boxes that require keys
