@@ -52,6 +52,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - Dungeon Difficulty Enhancements, one or more of:
   - Autoscaled Dungeons (when the party leader enters a dungeon, the party is locked, and the dungeon will scale in difficulty based on the number of players in the party - an average of 4 is assumed, so it scales down with 2, scales up with 6 - perhaps +- 12.5% stats per person gained or lost)
   - Dungeon Tiers (dungeons get scaled up based on the "tier" you want it to be - double, triple, etc the difficulty, more mechanics, etc)
+- npcs grabbing items from the ground to dual-wield or throw from their offhand
 - Set Bonuses - items that work well in a set give a further bonus
 - Conversational dialog boxes for NPC chat
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
