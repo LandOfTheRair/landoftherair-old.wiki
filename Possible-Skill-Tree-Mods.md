@@ -6,6 +6,13 @@ All of the party traits will roll into the new system as well.
 * Mana Regen -> Mage
 * Offense/Defense -> Warrior
 
+All of the base traits will be rolled into the new system:
+
+* Careful Touch -> everyone
+* Death Grip -> everyone
+* Natural Armor -> Everyone
+* Eagle Eye/Sword Tricks/Funky Moves -> Warrior
+
 # Mage
 
 * MagicMissile - prismatic bolt - does fire+ice damage
