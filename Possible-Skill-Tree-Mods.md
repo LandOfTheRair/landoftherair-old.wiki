@@ -1,5 +1,7 @@
 Skill Tree mods will be ways to augment existing skills in better ways. Since the primary acquisition method of skills will be the tree, it's only natural to move some of the boosts in there.
 
+Stat traits will go away.
+
 All of the party traits will roll into the new system as well.
 
 * Health Regen -> Healer
