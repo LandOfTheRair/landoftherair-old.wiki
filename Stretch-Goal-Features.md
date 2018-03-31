@@ -66,3 +66,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - consumables to summon temporary alchemist, zarn, shop, etc
   - purchase more max teleports per character?
   - RNG box that might contain temp alchemist, trade skill, etc (buy a key to open it)
+
+# Unexplored Optimization Techniques
+
+Only send monsters to players that are visible to them and a radius around them, instead of sending them all, always.
