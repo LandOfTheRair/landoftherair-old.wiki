@@ -34,7 +34,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * Eat magic damage [barbarian]
 * Reflect magic damage (auto psimirror) [barbarian]
 * Weak attacks don’t hit (weak = min damage roll) [barbarian]
-* Party offense boost [paladin]
+* Party offense boost [paladin] - do like gw2 guardians - have a perma buff created when in a party (should emit to all players on join) and pulse it outwards every 10 seconds to nearby party members for a 10 second buff.
 * Party defense boost [paladin]
 * Better chance of stunning on melee hit [monk]
 * Chance of AoE stunning on melee hit [monk]
