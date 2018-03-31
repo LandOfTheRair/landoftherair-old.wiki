@@ -15,6 +15,8 @@ All of the base traits will be rolled into the new system:
 * Natural Armor -> Everyone
 * Eagle Eye/Sword Tricks/Funky Moves -> Warrior
 
+A new currency, "reset points" (probably filling the gap left by party points) will allow you to undo up to X trait spendings, starting from the outside, in. A new silver purchase will be added for this to do a full reset.
+
 # Mage
 
 * MagicMissile - prismatic bolt - does fire+ice damage
