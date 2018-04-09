@@ -63,6 +63,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - jumping onto air to teleport somewhere else. like, onto the air from the top of the tower, down to the bottom. would need to do significant damage/possibly death in some cases
 - allow green npcs to die, and town raids to kill green npcs
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
+- add your own music (similar to debug spritesheets)
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
   - cosmetic, add color filter to your gear items
