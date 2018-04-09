@@ -12,6 +12,12 @@
 
 I'll be looking to clean up this process in the future, but this is it for now. **You have to follow the exact setup above, or else something will not work correctly.**
 
+# Tiled Settings
+
+You should change these settings to ON, or you're going to have a bad time:
+
+* View -> Snapping -> Snap to Grid
+
 # Creating a Map
 
 When creating a map, it should follow these constraints:
