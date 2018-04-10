@@ -59,6 +59,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - Apply party abilities to whole party
 - LFG to get people in parties easier
 - diminishing returns for instanced dungeons
+- key combining - store an array of all key ids a key represents, mash desc together?
 - character loadout manager for quick swapping equipment sets
 - jumping onto air to teleport somewhere else. like, onto the air from the top of the tower, down to the bottom. would need to do significant damage/possibly death in some cases
 - allow green npcs to die, and town raids to kill green npcs
