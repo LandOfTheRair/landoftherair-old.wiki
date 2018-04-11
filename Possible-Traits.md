@@ -40,10 +40,7 @@ This page lists possible traits that might appear for a class in the future. Som
 # Healer
 * Chance of healing someone as they die automatically
 * Chance of healing someone as they get hit automatically
-* Party health regen boost
-* Healing Blossom (big heal bonus at the end of regen)
 * Critical necrotic
 * Critical DoT
 * DoT duration boost
 * DoT damage boost
-* Trigger autoheal at a higher percent, make it take less charges
