@@ -2,13 +2,7 @@ This page lists possible traits that might appear for a class in the future. Som
 
 # Mage
 
-* More elemental damage (fire, ice, energy)
-* Roll better damage [battlemage]
-* Counter attacks when hit (with magic) [battlemage]
-* Better bar spells 
-* Party magic regen boost
 * Chance of going invisible when attacking
-* Do less AoE damage to allies
 
 # Thief
 
