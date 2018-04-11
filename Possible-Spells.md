@@ -22,7 +22,6 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - cleave stance (or, augment attack stance to cleave)
 - lightning ball moving aoe
 - prismatic bolt (low damage, but uses multiple elements per hit, maybe a magic missile upgrade)
-- elemental stances (fire, ice) [battlemage]
 - sweep (attack X creatures on tile, uses boots for damage)
 - shield (absorb magic and physical damage)
 - pool (add bonus, overmax hp [the hp is gone when it is depleted, this may not be possible due to how numbers are handled])
@@ -37,7 +36,6 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - healingtouch (heal self on attack, cure some debuffs)
 - piercestrike (pierce armor)
 - healing aura - constantly drain mp while pulsing heals in an aoe
-- summon clones
 - buff steal (steal X buffs from target)
 - buff corrupt (change X buffs into Y debuffs of the same duration)
 - buff purify (change X debuffs into Y buffs of the same duration)
@@ -45,11 +43,9 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - deplete spell that makes it so you can't be buffed for 10 seconds if it hits (removes some buffs). Adds a 60 sec debuff that prevents depletion again.
 - secondwind (will prevent you from dying once, but will have a debuff that prevents it from being recast too quickly) - possibly add this as a buff to autoheal after a certain skill?
 - soul shield (or something - use mp as hp until no mp)
-- fire dot for healers
 - charm monster - make them grey and swap their allegiance/etc for the duration of the spell
 - buff to prevent you from getting stripped of gear
 - ratscout (thief can summon a rat and play/move as it, it's very squishy but has some base stealth) - possibly a similar thing for mages w/ frogs or something. alternatively - you go "out of body" to explore, but if you die you go back to where you started instead of actually dying. you have lower HP in this form. probably a shadow form or something.
-- paladin party buffs - could be cast, then party members in range get a residual buff based on if they're nearby
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active. they should all have bigger cooldowns.
 - blessing of the titan (hp regen boost, hp boost)
@@ -58,7 +54,6 @@ possible "advanced" spells (obtained from prestige classes) - some should overwr
 - raw damage spells that do a lot of damage but have a cooldown
 - spells that increase the number of attacks you get per round (and general offensive capabilities like accuracy, offense)
 - spells that increase defense, damage reflect, damage absorption, ac
-- party wide buffs
 - spells that straight up do X attacks at once, possibly to an area
 - powerful, self-only buff spells
 - spells that augment physical attacks, possibly party wide (ie, bonus fire damage on physical hit)
