@@ -41,6 +41,3 @@ This page lists possible traits that might appear for a class in the future. Som
 * Chance of healing someone as they die automatically
 * Chance of healing someone as they get hit automatically
 * Critical necrotic
-* Critical DoT
-* DoT duration boost
-* DoT damage boost
