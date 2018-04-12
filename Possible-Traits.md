@@ -12,7 +12,6 @@ This page lists possible traits that might appear for a class in the future. Som
 * Chance of throw being an AoE
 * Chance of countering attacks after a missed backstab
 * Re-hide automatically after a backstab
-* Chance of summoning X clones at Y% when unstealthed
 
 # Warrior
 
