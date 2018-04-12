@@ -8,7 +8,6 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - powerregen (regen all allies)
 - infusebody (+str/dex/agi)
 - infusemind (+int/wis/wil)
-- snare (creature moves 1 tile at a time)
 - panacea [cure all afflictions on target]
 - barstun
 - magicmirror [reflect magic, maybe add a magicreflect stat?]
