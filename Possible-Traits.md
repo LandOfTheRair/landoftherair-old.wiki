@@ -24,6 +24,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * generic combat boosters?
 * Leech hp/mp on normal hit
 * Roll better damage
+* Dodge better when open hands [monk]
 * Counter attacks when hit (with physical)
 * Eat magic damage [barbarian]
 * Reflect magic damage (auto psimirror) [barbarian]
