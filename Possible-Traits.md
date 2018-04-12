@@ -7,11 +7,9 @@ This page lists possible traits that might appear for a class in the future. Som
 # Thief
 
 * Leech HP on backstab
-* Bigger backstab multiplier
 * Chance of backstab being an AoE
 * Chance of throw being an AoE
 * Chance of countering attacks after a missed backstab
-* Re-hide automatically after a backstab
 
 # Warrior
 
@@ -28,6 +26,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * Weak attacks don’t hit (weak = min damage roll) [barbarian]
 * Party offense boost [paladin] - do like gw2 guardians - have a perma buff created when in a party (should emit to all players on join) and pulse it outwards every 10 seconds to nearby party members for a 10 second buff.
 * Party defense boost [paladin]
+* innate damage reflect [monk]
 * Better chance of stunning on melee hit [monk]
 * Chance of AoE stunning on melee hit [monk]
 * Better to-hit and better overcome-ac rolls [monk]
