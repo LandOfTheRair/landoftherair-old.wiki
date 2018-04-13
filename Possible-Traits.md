@@ -10,6 +10,8 @@ This page lists possible traits that might appear for a class in the future. Som
 * Chance of backstab being an AoE
 * Chance of throw being an AoE
 * Chance of countering attacks after a missed backstab
+* All daggers are returning
+* All daggers are offhand
 
 # Warrior
 
