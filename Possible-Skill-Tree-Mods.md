@@ -11,6 +11,7 @@ A new currency, "reset points" (probably filling the gap left by party points) w
 * Multistrike - hit more multistrike targets (3/6/9 instead of 4/6/8? - change penalty to scale based on tier - 10/20/30)
 * MS: less penalty (scale penalty based on number of targets hit? - maybe -5% per point)
 * boost: start +1/1/1, grow from there
+* Blindstrike, hit while unable to see
 
 # Thief
 
