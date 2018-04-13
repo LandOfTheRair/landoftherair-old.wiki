@@ -12,6 +12,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * Chance of countering attacks after a missed backstab
 * All daggers are returning
 * All daggers are offhand
+* Chance of not losing hide on backstab or assassinate
 
 # Warrior
 
