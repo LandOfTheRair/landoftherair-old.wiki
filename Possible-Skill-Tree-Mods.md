@@ -14,6 +14,9 @@ A new currency, "reset points" (probably filling the gap left by party points) w
 * Blindstrike, hit while unable to see
 * Thruststrike, new charge.
 * TS: hit twice
+* HealingStrike: hit for 50%, but heal maybe 10% of total damage dealt
+* HS: hit for higher damage (+10%)
+* HS: heal better (+5% / pt)
 
 # Thief
 
