@@ -30,6 +30,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * innate damage reflect [monk]
 * Chance of AoE stunning on melee hit [monk]
 * dual wield two-handers
+* increase tier of single-handed items if held in main hand with no offhand
 
 # Healer
 * Chance of healing someone as they die automatically
