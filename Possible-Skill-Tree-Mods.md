@@ -6,11 +6,7 @@ A new currency, "reset points" (probably filling the gap left by party points) w
 
 # Warrior
 
-* +1 tier to unarmed damage (+2, +3, etc)
 * +x% damage from sharp/blunt weapons
-* boost: start +1/1/1, grow from there
-* Thruststrike, new charge.
-* TS: hit twice
 
 # Thief
 
