@@ -8,15 +8,9 @@ A new currency, "reset points" (probably filling the gap left by party points) w
 
 * +1 tier to unarmed damage (+2, +3, etc)
 * +x% damage from sharp/blunt weapons
-* Multistrike - hit more multistrike targets (3/6/9 instead of 4/6/8? - change penalty to scale based on tier - 10/20/30)
-* MS: less penalty (scale penalty based on number of targets hit? - maybe -5% per point)
 * boost: start +1/1/1, grow from there
-* Blindstrike, hit while unable to see
 * Thruststrike, new charge.
 * TS: hit twice
-* HealingStrike: hit for 50%, but heal maybe 10% of total damage dealt
-* HS: hit for higher damage (+10%)
-* HS: heal better (+5% / pt)
 
 # Thief
 
