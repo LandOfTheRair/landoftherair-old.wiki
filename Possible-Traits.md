@@ -14,6 +14,8 @@ This page lists possible traits that might appear for a class in the future. Som
 * All daggers are offhand
 * Chance of not losing hide on backstab or assassinate (if the attack connects, or maybe if not)
 * Auto shadow meld
+* More shadow clones
+* Auto shadow clones
 * AoE transmute
 
 # Warrior
