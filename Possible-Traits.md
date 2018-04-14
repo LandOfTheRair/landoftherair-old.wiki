@@ -36,6 +36,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * Chance of countering with punch when hit [monk]
 * Fist damage increase [monk]
 * Shield in main hand increases defense [shieldbearer]
+* dual wield two-handers
 
 # Healer
 * Chance of healing someone as they die automatically
