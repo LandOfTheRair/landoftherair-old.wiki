@@ -24,7 +24,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - defend <x> (tether yourself to x, while on the same tile, they take less damage [you take some of it]. stepping off means they take same damage again)
 - armorstrike (deal damage to armor)
 - powerstrike (better version of attack)
-- healingtouch (heal self on attack, cure some debuffs)
+- healstrike (heal self on attack, cure some debuffs, hit for maybe 50% and cure 10% of damage dealt. traits to augment debuff cure amt, heal amt, and damage amt)
 - piercestrike (pierce armor)
 - healing aura - constantly drain mp while pulsing heals in an aoe
 - buff steal (steal X buffs from target)
