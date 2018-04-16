@@ -32,10 +32,9 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - buff purify (change X debuffs into Y buffs of the same duration)
 - frostfire (fire+ice, weak damage, quick bursts)
 - deplete spell that makes it so you can't be buffed for 10 seconds if it hits (removes some buffs). Adds a 60 sec debuff that prevents depletion again.
-- secondwind (will prevent you from dying once, but will have a debuff that prevents it from being recast too quickly) - possibly add this as a buff to autoheal after a certain skill?
+- secondwind (prevent from getting stripped and also prevent dropping hands)
 - soul shield (or something - use mp as hp until no mp)
 - charm monster - make them grey and swap their allegiance/etc for the duration of the spell
-- buff to prevent you from getting stripped of gear
 - healing aura
 - ratscout (thief can summon a rat and play/move as it, it's very squishy but has some base stealth) - possibly a similar thing for mages w/ frogs or something. alternatively - you go "out of body" to explore, but if you die you go back to where you started instead of actually dying. you have lower HP in this form. probably a shadow form or something.
 - infectious disease - spreads to all enemies nearby (but has a "recently" effect to prevent accidental recasting)
