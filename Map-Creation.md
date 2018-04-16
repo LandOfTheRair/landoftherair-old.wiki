@@ -22,6 +22,10 @@ You should change these settings to ON, or you're going to have a bad time:
 
 When creating a map, it should follow these constraints:
 
+## Map Structure
+
+There **must** be a gutter (margin) of 4 tiles on each edge of the map (see any map for an example). Otherwise, the camera will get messed up.
+
 ## Map Layers
 
 Each map should have these 12 map layers:
