@@ -70,6 +70,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - RNG box that might contain temp alchemist, trade skill, etc (buy a key to open it)
   - Regen Rock, buy for 100s or find randomly in the world
   - buy 100RP for all characters
+  - buy a compass which allows you to see your current x,y and the last x,y(s) you died at
 
 # Unexplored Optimization Techniques
 
