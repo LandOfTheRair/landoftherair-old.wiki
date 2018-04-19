@@ -62,6 +62,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - allow green npcs to die, and town raids to kill green npcs
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
 - add your own music (similar to debug spritesheets)
+- make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
   - cosmetic, add color filter to your gear items
