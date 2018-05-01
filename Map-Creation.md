@@ -28,21 +28,22 @@ There **must** be a gutter (margin) of 4 tiles on each edge of the map (see any 
 
 ## Map Layers
 
-Each map should have these 12 map layers:
+Each map should have these map layers (in order; if you copy a map, they will be):
 
-* BackgroundMusic
-* RegionDescriptions
-* Spawners
-* NPCs
-* Interactables
-* OpaqueDecor
-* DenseDecor
-* Decor
-* Walls
-* Foliage
-* Fluids
-* Floors
-* Terrain
+1. Succorport - this is an object layer that uses *only* rectangle objects. The rectangle object name sets the region name in succor/teleport.
+2. BackgroundMusic - this is an object layer that uses *only* rectangle objects. The rectangle object name sets the BGM played in the region.
+3. RegionDescriptions - this is an object layer that uses *only* rectangle objects. The rectangle objects set the description for the area contained inside of it. Additionally, if there is no succorport, any succor/teleports will use the name of this RegionDescription.
+4. Spawners - this is an object layer specifically for spawners. Generally, they are restricted to the pylon sprite to prevent confusion.
+5. NPCs - this is an object layer for specific scripted NPCs. This typically includes shops, quest givers, and the like.
+6. Interactables - this is an object layer for anything interactable - doors, stairs, portals, or map event tiles.
+7. OpaqueDecor - this is an object layer for decorative things that should not be see-through-able but can be walked through. Typically, secret walls are put on this layer.
+8. DenseDecor - this is an object layer for decorative things that should also not be walk-through-able (but can be seen through). Typically, counters are put on this layer.
+9. Decor - this is an object layer for decorative things such as beds, barrels, etc.
+10. Walls - this is a layer specifically for walls. Sparingly, trees may also be placed here to make them opaque/dense.
+11. Foliage - this is a layer specifically for trees and plants.
+12. Fluids - this is a layer for water and lava only. Do not put anything else (ie, pools, fountains) on this layer.
+13. Floors - this is another visual layer on top of terrain, it has no effect other than affecting visual tile layering. Typically carpets, bone piles, etc will go on this layer.
+14. Terrain - this is the base layer and is the tile that is the general basis of your map - grass, dirt, tile, etc.
 
 ## Optional Properties
 
