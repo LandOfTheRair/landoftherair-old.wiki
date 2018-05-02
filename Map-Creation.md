@@ -10,6 +10,8 @@
 
 5. Copy and paste an existing map to get the correct setups. You can copy and paste the `src/content/maps/Template.json` map into one of the folders (`antania`, for example) and it will be set up correctly.
 
+6. Did you copy the template, or an existing map? Verify that you did. If you don't, your map is not guaranteed to be usable. **Do not create Tiled maps from scratch, always copy an existing map.**
+
 I'll be looking to clean up this process in the future, but this is it for now. **You have to follow the exact setup above, or else something will not work correctly.**
 
 # Tiled Settings
