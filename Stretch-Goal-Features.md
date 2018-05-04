@@ -21,6 +21,7 @@ These ideas are on the chopping block, and will probably not be happening (but a
 - a possible gem compressor which lets gems exist as a stack  (for storage, used in encrusting)
 - succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place)
 - Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically)
+- mail system
 
 ## Idea Pool
 
@@ -35,7 +36,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - disintegrate, passwall, door. possible implementation: have a specific "passable" region, where you can interact with certain walls. if a wall is passable, it: can be made into a door (which is removed when the door is closed), can be walked through with passwall, and can be disintegrated or blasted (which changes the sprite for a while, makes it walkable, and makes it visible)
 - monsters casting power words and revive
 - item locks. you should be able to use a command to lock or unlock an item. if it's locked, people cannot enchant it, forge it, or alchemize (or any trade skill) without it being unlocked (unless they own the item). it should be prevented from going into the container by Container#canAddToContainer (only for trade skill containers), instead of requiring lock checks on all of the related functions.
-- mail system?
 - scalable items (scale their stats with you)
 - Some form of offline progress, crafting, etc.
 - better browser support for edge
