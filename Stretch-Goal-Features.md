@@ -53,7 +53,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - Set Bonuses - items that work well in a set give a further bonus
 - Conversational dialog boxes for NPC chat
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
-- Apply party abilities to whole party
 - LFG to get people in parties easier
 - diminishing returns for instanced dungeons
 - key combining - store an array of all key ids a key represents, mash desc together? - maybe forge a set of keys for a zone
