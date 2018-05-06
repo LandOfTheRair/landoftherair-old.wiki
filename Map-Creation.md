@@ -92,6 +92,7 @@ Event Sources can be added to fire events when entering or exiting a tile. They 
 * `requireLockpick` can be set to true or false if the door can optionally be picked (required if no requireHeld is set)
 * `skillRequired` can be set to the thief skill required to be able to use the lockpick (Thieves only)
 * `requireEventToOpen` can be set to make it so the door only opens in response to events
+* `lockedIfAlive` can be set to a mob name to make it so the door only opens if no mobs matching the id given are alive
 
 ### Spawners
 * `randomWalkRadius` is the number of tiles in any direction from the spawner the creature will naturally walk (default: 10)
