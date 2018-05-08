@@ -32,7 +32,6 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - buff purify (change X debuffs into Y buffs of the same duration)
 - frostfire (fire+ice, weak damage, quick bursts)
 - deplete spell that makes it so you can't be buffed for 10 seconds if it hits (removes some buffs). Adds a 60 sec debuff that prevents depletion again.
-- secondwind (prevent from getting stripped and also prevent dropping hands)
 - soul shield (or something - use mp as hp until no mp)
 - charm monster - make them grey and swap their allegiance/etc for the duration of the spell
 - healing aura
