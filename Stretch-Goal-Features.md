@@ -65,7 +65,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - skills with charges instead of duration
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
-  - cosmetic, add color filter to your gear items
+  - cosmetic, add color filter (css sprite filter)/aura (like the breaking item aura), effect (like titan flame) to your gear items
   - consumables to summon temporary alchemist, zarn, shop, etc
   - purchase more max teleports per character?
   - RNG box that might contain temp alchemist, trade skill, etc (buy a key to open it)
