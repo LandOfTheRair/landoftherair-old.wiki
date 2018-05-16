@@ -63,6 +63,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - add your own music (similar to debug spritesheets)
 - make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
 - skills with charges instead of duration
+- buy and store recipes in a nice interface
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
   - consumables to summon temporary alchemist, zarn, shop, etc
