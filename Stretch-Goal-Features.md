@@ -64,6 +64,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
 - skills with charges instead of duration
 - buy and store recipes in a nice interface
+- configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
   - consumables to summon temporary alchemist, zarn, shop, etc
