@@ -6,10 +6,20 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
    - event tokens gained by doing events and can be spent at event specific vendors
-   - halloween: You should make a the evil dead questline.... you have to protect these commoners from an evil and lead them across an area, when you lose one it turns into a blood thirsty demon zombie that is like a mini lair. If you don't move fast enough the thing chasing you catches up and kills them all, turning them all and you lose the quest and die a horrific death
-   - christmas: add in Krampus. And have midget evil elves tie Santa up and Krampus hands presents,casts a spell on the players during the fight that makes all the instant resp awn elves attack that Player for 5 rounds. In another 20 rounds he hands out another present randomly. And if you don't open the present he hands you or have hand open to accept it you instantly lose 90% of your health and mana along with a -75% damage debug until another present gets handed out
-- Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc. Should be customizable in similar ways to guild halls.
+   - each event could have a specific map that opens up during the season
+   - holiday quests should be name+year so they reset every year
+   - halloween (max): You should make a the evil dead questline.... you have to protect these commoners from an evil and lead them across an area, when you lose one it turns into a blood thirsty demon zombie that is like a mini lair. If you don't move fast enough the thing chasing you catches up and kills them all, turning them all and you lose the quest and die a horrific death. 
+   - christmas (max): add in Krampus. And have midget evil elves tie Santa up and Krampus hands presents,casts a spell on the players during the fight that makes all the instant resp awn elves attack that Player for 5 rounds. In another 20 rounds he hands out another present randomly. And if you don't open the present he hands you or have hand open to accept it you instantly lose 90% of your health and mana along with a -75% damage debug until another present gets handed out
+   - halloween (sei): Every town is invaded by zombies. Zombies infect townies (original named "zombie", others keep their name and randomlyshout brains, etc). Zombies can infect anything. Zombies can drop rare gear periodically, hearts, tongues, and the like. Some items should be added to material storage, and should also be used in crafting. Witch could exchange items or something. Candy drops could be unique, good foods. go trick or treating.
+   - easter (sei): Dungeons start to fill up with strange creatures that drop eggs. Eggs can be turned in for permanent stat boosts (to a limit), or traded for a piece of gear. possibly also easter-unique cosmetics.
+   - christmas (sei): presents can be unwrapped for items, or they can be turned in for a reward. possibly christmas-unique cosmetics. could find reindeer, kill snowmen, help elves find presents, kill evil reindeer. scarf item, coal item, hat item, nut item, winter globe, wreath, gingerbread, egg nog, button, candy cane, pipe, carrot (build a snowman?)
+   - thanksgiving (sei): blunderbuss, kill turkeys, help sacajawea, pilgrims, NA leader with food and get gear or cosmetics. turkey amulet, leaves, corn, pilgrim hats, cloak, boots, staff, turkey feathers
+   - new years (sei): clock shield, party hats, wine, poppers, etc items.  cosmetic effect for confetti
+   - valentines (sei): heart bow, arrow, heart items. possibly cosmetics.
+   - st patricks (sei): try beer, find pot of gold. leprechauns (green gnomes)?
+   - back to school (sei): gain int/wis bonuses based on event, something about a school.
 - Guilds. Possibly, auto-create discord channels for each guild (as well as roles) and assign a guild role (and unassign) when a user is tagged or untagged to a guild. Guild lockers could be shared across all guild members. Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). GMs should automatically be assigned to a GM guild. Tester accounts should be assigned to a TEST guild. Guild halls should be customizable in ways TBD. Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one.
+- Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc. Should be customizable in similar ways to guild halls.
 - leaderboards. May need a rudimentary analytics service or some such to go along with it. Score could be total experience gained. Could also track lair kills, and other cool stuff. Should be tracked per character.
    - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
 
@@ -68,6 +78,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
   - consumables to summon temporary alchemist, zarn, shop, etc
+  - home instance nodes to farm daily
   - purchase more max teleports per character?
   - RNG box that might contain temp alchemist, trade skill, etc (buy a key to open it)
   - Regen Rock, buy for 100s or find randomly in the world
