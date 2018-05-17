@@ -4,7 +4,7 @@ First and foremost, any money earned by the game will be put back into it. Here 
 
 * server: 14$ / mo
 * rair.land domain: 3$ / mo
-* database: free
+* database: 15$ / mo
 * error logging: free
 
 # Desired
