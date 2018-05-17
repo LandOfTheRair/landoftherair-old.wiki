@@ -2,9 +2,14 @@ Welcome to the Land of the Rair wiki!
 
 # Player Information
 
+## Lore
 Interested in a high-level overview of the Lore? [[There is some information available on the Lore!|Lore]]
 
+## Creating Maps
 Are you interested in helping create content for the game? Please [[check out the Map Creation guide!|Map Creation]]
+
+## Updates
+Interested in what changes between game versions? [[Check the changelog!|Change Log]]
 
 ## Possible Feature Lists
 
