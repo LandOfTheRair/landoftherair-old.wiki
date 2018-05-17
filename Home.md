@@ -12,6 +12,9 @@ There is an upkept list of all possible features that might be added to the game
 
 * [[Possible Spells|Possible Spells]] is a list of all skill ideas that have been tossed around to be added to the game.
 * [[Possible Lair Mechanics|Possible Lair Mechanics]] is a list of all instanced (or not) dungeon boss ideas.
+* [[Possible Trade Skills|Possible Trade Skills]] is a list of the current possibilities for trade skills.
+* [[Possible Traits|Possible Traits]] is a list of all the possible traits that could be added to the game, sorted by class.
+* [[Stretch Goal Features|Stretch Goal Features]] is a massive, unsorted list of possible features that could go into the game at some point or another.
 
 # Project Information
 
