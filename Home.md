@@ -1,1 +1,20 @@
 Welcome to the Land of the Rair wiki!
+
+# Player Information
+
+Interested in a high-level overview of the Lore? [[There is some information available on the Lore!|Lore]]
+
+Are you interested in helping create content for the game? Please [[check out the Map Creation guide!|Map Creation]]
+
+## Possible Feature Lists
+
+There is an upkept list of all possible features that might be added to the game. If you've made a suggestion, chances are it ended up here. Features will go here for future consideration and taken out periodically when they get added to the game. They may also be considered infeasible or not in the interest of the game's direction, too.
+
+* [[Possible Spells|Possible Spells]] is a list of all skill ideas that have been tossed around to be added to the game.
+* [[Possible Lair Mechanics|Possible Lair Mechanics]] is a list of all instanced (or not) dungeon boss ideas.
+
+# Project Information
+
+There is a published [[Roadmap|Game Roadmap]] which is updated periodically. It contains some information about the roots of the project, and where it's going.
+
+In the interest of transparency, there is also a posted [financial statement](https://github.com/LandOfTheRair/landoftherair/wiki/Financial-Situation-&-Goals) on the operating costs of the game.
