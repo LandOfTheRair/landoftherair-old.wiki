@@ -75,6 +75,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - skills with charges instead of duration
 - buy and store recipes in a nice interface
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
+- send `map_loaded` to server to let it know it should start sending mobs - players should not be able to interact or be interacted with until this is sent
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
   - consumables to summon temporary alchemist, zarn, shop, etc
