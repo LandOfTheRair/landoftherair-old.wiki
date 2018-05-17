@@ -26,7 +26,6 @@ This page lists possible traits that might appear for a class in the future. Som
 * weapon specialty boosts (bladed, blunt?)
 * generic combat boosters?
 * Leech hp/mp on normal hit
-* Counter attacks when hit (with physical)
 * Reflect magic damage (auto psimirror) [barbarian]
 * innate damage reflect [monk]
 * Chance of AoE stunning on melee hit [monk]
