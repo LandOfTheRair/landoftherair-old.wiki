@@ -21,6 +21,10 @@ There is an upkept list of all possible features that might be added to the game
 * [[Possible Traits|Possible Traits]] is a list of all the possible traits that could be added to the game, sorted by class.
 * [[Stretch Goal Features|Stretch Goal Features]] is a massive, unsorted list of possible features that could go into the game at some point or another.
 
+## General Game Information
+
+* For a list of all traits and spells, check [[the master spell/trait list|Traits And Skills]].
+
 # Project Information
 
 There is a published [[Roadmap|Game Roadmap]] which is updated periodically. It contains some information about the roots of the project, and where it's going.
