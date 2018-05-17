@@ -17,6 +17,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * More shadow clones
 * Auto shadow clones
 * AoE transmute
+* Chance of bouncing ranged attacks (thrown dagger, bow) to additional targets
 
 # Warrior
 
