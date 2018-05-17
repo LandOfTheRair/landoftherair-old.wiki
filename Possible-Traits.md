@@ -28,7 +28,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * Leech hp/mp on normal hit
 * Reflect magic damage (auto psimirror) [barbarian]
 * innate damage reflect [monk]
-* Chance of AoE stunning on melee hit [monk]
+* Chance of AoE stunning on melee hit, single tile [monk]
 * dual wield two-handers
 * increase tier of single-handed items if held in main hand with no offhand
 * every one handed weapon becomes an offhand weapon
