@@ -36,8 +36,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - charm monster - make them grey and swap their allegiance/etc for the duration of the spell
 - healing aura
 - ratscout (thief can summon a rat and play/move as it, it's very squishy but has some base stealth) - possibly a similar thing for mages w/ frogs or something. alternatively - you go "out of body" to explore, but if you die you go back to where you started instead of actually dying. you have lower HP in this form. probably a shadow form or something.
-- infectious disease - spreads to all enemies nearby (but has a "recently" effect to prevent accidental recasting)
-- loot vortex (pull all loot to current tile)
+- infect - copy debuffs to nearby enemies (cannot apply to players)
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active. they should all have bigger cooldowns.
 - blessing of the titan (hp regen boost, hp boost)
