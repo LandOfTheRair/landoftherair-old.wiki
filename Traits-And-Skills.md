@@ -17,6 +17,7 @@ Bar Water | Shield water damage for a single target. Cost: 20 MP
 Blind | Attempt to blind a single target. Cost: 20 MP
 Blindstrike | Attack a random creature on your tile, even while you are unable to see.
 Boost | Increase your STR, DEX, and AGI.
+Combust | Inflict fire damage on a single target. Cost: 20 MP
 Cure | Heal a single target. Cost: 5 MP
 Dark Vision | See in the darkness. Cost: 25 MP
 Darkness | Drop an area darkness effect on the target (3x3). Allows directional targeting. Cost: 25 MP
@@ -33,6 +34,7 @@ Fire Mist | Cast an area fire effect on a target (3x3). Allows directional targe
 Firethorns | Physical attackers take fire damage. Cost: 100 MP
 Frostspikes | Physical attackers take ice damage. Cost: 100 MP
 Glacier Stance | Become more defensive, increasing your physical defensive capabilities, ice resistance, and doing ice damage on hit.
+Hail | Inflict ice damage on a single target. Cost: 20 MP
 Haste | Act twice as fast. Cost: 200 MP
 Holy Fire | Inflict fire damage on a single target. Cost: 15 MP
 Ice Mist | Cast an area ice effect on a target (3x3). Allows directional targeting. Cost: 35 MP
@@ -59,6 +61,7 @@ Rage Stance | Become more offensive, but lose defensive power. Requires weapon s
 Rapidpunch | Punch a single target many times in succession.
 Regen | Cast a restorative aura on the target. Cost: 30 MP
 Revive | Revive a single player on your tile. Cost: 50 MP
+Rift Slash | Warp through the rift and physicall attack your enemy. Cost: 10 MP
 Secondwind | Prevent losing gear on death. Cost: 250 MP
 Set | Set a trap from your hand. Traps can be purchased from thief vendors.
 Shadow Clones | Summon some shadow backup to help you slaughter your foes. Cost: 300 HP
@@ -87,6 +90,9 @@ Calm Mind | Healer | Gain +*2/6* to your mana regeneration.
 Crippling Poison | Healer | Your Poison spell will also lower the attack and defense of the afflicted target.
 Debilitating Disease | Healer | Your Disease spell will also lower the CON, WIL, and accuracy of the afflicted target.
 Effective Supporter | Healer | Your support spells last *10/30*% longer.
+Find Familiar Light | Healer | You can now summon a light spirit, which heals allies.
+Find Familiar Nature | Healer | You can now summon a nature spirit, which debuffs foes.
+Find Familiar Water | Healer | You can now summon a water spirit, which supports allies.
 Healing Focus | Healer | Heal *10/30*% more health when you use restorative magic.
 Holy Affliction | Healer | Your single-target spells have a *3/9*% chance of doing critical damage.
 Holy Illumination | Healer | Your HolyFire spell will cast light on the enemy it hits.
@@ -101,7 +107,9 @@ Stronger Snare | Healer | Your Snare spell more effectively slows down the targe
 Totem Specialty | Healer | Spells cost *2/6*% less per point to cast while holding a totem in your right hand.
 Bladed Wands | Mage | You treat wands as longswords of the same tier for the purposes of combat calculations.
 Calm Mind | Mage | Gain +*2/6* to your mana regeneration per point.
+Concussive Bolt | Mage | Your Magic Bolt spell will have a *5/15*% chance to stun the enemy.
 Darkness Widen | Mage | Your Darkness spell range is widened by *1/1* tile.
+Drain Slash | Mage | You have a *5/15*% chance of casting Drain on your melee target when using Rift Slash.
 Energy Wave Widen | Mage | Your Energy Wave spell range is widened by *1/1* tile.
 Find Familiar Bear | Mage | You can now summon a bear, which has a lot of HP and can taunt your enemies.
 Find Familiar Chillspider | Mage | You can now summon a chillspider, which slows foes.
@@ -111,17 +119,17 @@ Fire Mist Widen | Mage | Your Fire Mist spell range is widened by *1/1* tile.
 Forged Fire | Mage | Your fire spells burn the opponent more quickly.
 Friendly Fire | Mage | Your fire and ice spells have a +*10/30*% chance of not hitting allied creatures.
 Frosted Touch | Mage | Your ice spells freeze the opponent more quickly.
-Glacier Stance Improved | Mage | Do *10/30*% more ice damage (while resisting *10/30*% more ice damage) while in Glacier stance.
+Glacier Stance Improved | Mage | Do *10/30*% more ice damage (while resisting that much more ice damage) while in Glacier stance.
 Ice Mist Widen | Mage | Your Ice Mist spell range is widened by *1/1* tile.
 Lighten Armor | Mage | Your armor no longer hinders your spellcasting.
 Lingering Asper | Mage | Your Asper spell also leaves a 3 round EoT that continues to drain the target MP.
-Lingering Drain | Mage | Your Drain spell also leaves a 3 round EoT that continues to drain the target HP.
+Lingering Drain | Mage | Your Drain spell also leaves a *3/9* round EoT that continues to drain the target HP.
 Magic Focus | Mage | Deal *10/30*% more energy damage.
 Mana Pool | Mage | Gain +*10/30* additional mana.
 Party Mana Regeneration | - | Increase the mana regeneration of your party by +*2/6*.
-Strong Mind | Mage | Add *10/30*% of your INT to your STR in melee combat.
+Strong Mind | Mage | Add *100/100*% of your INT to your STR in melee combat.
 Thermal Barrier | Mage | Your fire and ice protection spells are enhanced by +*20/60*%.
-Volcano Stance Improved | Mage | Do *10/30*% more fire damage (while resisting *10/30*% more fire damage) while in Volcano stance.
+Volcano Stance Improved | Mage | Do *10/30*% more fire damage (while resisting that much more fire damage) while in Volcano stance.
 Wand Specialty | Mage | Spells cost *2/6*% less per point to cast while holding a wand in your right hand.
 Advanced Traps | Thief | You can buy advanced traps from the thief vendors.
 Better Backstab | Thief | Increase your backstab damage multiplier by *1/3*.
@@ -132,7 +140,7 @@ Degenerative Disease | Thief | Your Disease spell will also lower the perception
 Double Stealing | Thief | You will use both hands when stealing, if possible.
 Enhanced Applications | Thief | Your applications last *60/180* seconds longer.
 Lockpick Specialty | Thief | Your lockpicking ability is increased by *1/3* skill per point.
-Nimble Stealing | Thief | You are *5/15* less likely to be discovered when stealing, and you steal more gold when you are successful.
+Nimble Stealing | Thief | You are *5/15*% less likely to be discovered when stealing, and you steal more gold when you are successful.
 Offhand Finesse | Thief | Increase your offhand attack damage by *10/30*%.
 Party Offense | - | Increase the offensive capabilities of your party.
 Philosophers Stone | Thief | You get *10/30*% more gold when you transmute items.
@@ -145,15 +153,16 @@ Shadow Swap | Thief | Swap places with your shadow in combat *2/6*% more frequen
 Stronger Traps | Thief | Your traps deal more damage.
 Wider Traps | Thief | Your area of effect traps are wider by *1/1* tile.
 Boosted Boost | Warrior | Boost adds +*1/3* more to each stat boosted.
-Brass Knuckles | Warrior | Your open-hand fist attacks are treated as *1/1* tier stronger.
+Brass Knuckles | Warrior | Your open-hand fist attacks gain a +*1/3* tier bonus.
 Double Thrust | Warrior | Thruststrike now attacks with a slightly-weaker second swing.
 Eagle Eye | Warrior | Sharpen your vision, increasing your accuracy by *1/3*.
 Forceful Strike | Warrior | Strike more forcefully, dealing *10/30*% additional damage if your health is above 50%.
 Funky Moves | Warrior | Learn to dance better, increasing your defense by *1/3*.
 Holy Protection | Warrior | Decrease the amount of magical damage you take by *10/30*.
-Martial Acuity | Warrior | Gain a +*1/3* offensive bonus when trying to physically hit another creature.
+Martial Acuity | Warrior | Gain a +*1/3* to-hit bonus when trying to physically hit another creature.
 Martial Agility | Warrior | Gain a *20/60*% bonus to dodging melee attacks if you have open hands. If both of your hands are open, the bonus is higher.
-Mirrored Enchantments | Warrior | The potency of gems and runes in your boots and gloves are doubled while your right hand is empty.
+Mirrored Enchantments | Warrior | The potency of gems and runes in your boots and gloves are doubled while your right hand is empty. 
+  You cannot exceed an encrusted gem max limit or trait cap in this fashion.
 Multifocus | Warrior | Lower the defensive penalty for using Multistrike by 50%.
 Multitarget | Warrior | Increase the number of enemies you can strike with Multistrike by *3/9*.
 Offhand Finesse | Warrior | Increase your offhand attack damage by *10/30*%.

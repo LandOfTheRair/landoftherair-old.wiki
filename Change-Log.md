@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.2.15 (22/05/2018)
+
+#### Enhancements
+
+- [#844](https://github.com/LandOfTheRair/landoftherair/issues/844) make items able to specify an element for their damage (so it isnt always physical)
+
+#### Bug Fixes
+
+- [#850](https://github.com/LandOfTheRair/landoftherair/issues/850) TypeError: Cannot read property 'id' of undefined
+- [#849](https://github.com/LandOfTheRair/landoftherair/issues/849) TypeError: Cannot read property 'update' of undefined
+- [#845](https://github.com/LandOfTheRair/landoftherair/issues/845) MongoError: E11000 duplicate key error index: landoftherair.characterPouches.$username_1 dup key: { : "test1" }
+
+---
+
 ## v0.2.14 (17/05/2018)
 
 #### Enhancements
