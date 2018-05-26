@@ -6,7 +6,7 @@ Welcome to the Land of the Rair wiki!
 Interested in a high-level overview of the Lore? [[There is some information available on the Lore!|Lore]]
 
 ## Creating Maps
-Are you interested in helping create content for the game? Please [[check out the Map Creation guide!|Map Creation]] Any maps you create will reward you with silver. If you're looking for inspiration, [[check out the map ideas list||Possible Map Ideas]]!
+Are you interested in helping create content for the game? Please [[check out the Map Creation guide!|Map Creation]] Any maps you create will reward you with silver. If you're looking for inspiration, [[check out the map ideas list||Possible New Maps]]!
 
 ## Updates
 Interested in what changes between game versions? [[Check the changelog!|Change Log]]
