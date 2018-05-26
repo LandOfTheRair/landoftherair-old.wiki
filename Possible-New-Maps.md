@@ -2,8 +2,21 @@ Interested in creating new maps? There's a silver bounty on each of these maps -
 
 # Renegade Town 
 
-A town off of Rylt
+* Reward: 1500 Silver
+* Player Level: 5-15
+
+Near the renegade camp, there exists another path further into the forest. Trekking deeper through the forest, players will come across a small city, roughly the size of Rylt, but filled instead with renegades and their kin. The town npcs would be replaced with lairs of that npc (thief trainer = thief lair). No real need to add puzzles, but there could be quests to return some renegade gear to someone for a reward. Maybe he takes a sackful of renegade gear and gives gold. If so, he should be hidden very well.
 
 # Frozen Tower
 
-# Rylt Catacombs
+* Reward: 3000 Silver
+* Player Level: 25-50
+
+Inspired by the Undead City of Cobrahn (c/o Kingdom of Drakkar), this would be an area that would provide slightly better loot depending on the floor you're on (there would be 5 floors). The theme would be frozen creatures, probably frozen undead types. Gear would be a hodgepodge, including rare item drops from each of the specific creatures at each specific floor. Possibly also, it could be a small, self-contained city in the tower. Quests and puzzles are nice.
+
+# Yzalt Catacombs
+
+* Reward: 3000 Silver
+* Player Level: 10-35
+
+Inspired by the Norken Dungeon (c/o Kingdom of Drakkar), this would be a sprawling dungeon (11 floors) that connects to Yzalt. It would start with plain crazed, move onto insanes, and then descend into madness - fiendish creatures that live in the darkness (lurkers, gargoyles, fiends), cave creatures (+ some caves here and there), and other things like "disciple(s)" [of ranata]. Maybe even have there be an ether source below yzalt, lava and the like. Maybe nagas. There should also be some puzzles down here, and some quests.
