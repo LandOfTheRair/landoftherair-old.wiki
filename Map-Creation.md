@@ -77,7 +77,7 @@ Event Sources can be added to fire events when entering or exiting a tile. They 
 * `lockerId` needs to be set to a unique id (or non-unique, to share a locker with a previous area)
 
 ### Stairs, Holes, Teleport Tiles
-* `type` should be set to StairsUp or StairsDown or Teleport or ClimbUp or ClimbDown
+* `type` should be set to StairsUp or StairsDown or Teleport or ClimbUp or ClimbDown or Fall
 * `teleportMap` should be set to the map to teleport to
 * `teleportX` should be set to the x position on the map to teleport to
 * `teleportY` should be set to the y position on the map to teleport to
@@ -85,6 +85,7 @@ Event Sources can be added to fire events when entering or exiting a tile. They 
 * `requireQuest` can be set to require a quest be started for a player (always true if the quest is completed)
 * `requireQuestProgress` can be set to require a key in the quest data be true (always true if the quest is completed)
 * `requireQuestComplete` can be set to require a quest be complete for a player
+* `damagePercent` can be set to a number 0..100 if the `type` is Fall.
 
 ### Doors
 * `type` should be set to Door
