@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.16 (28/05/2018)
+
+#### New Content
+
+- [#825](https://github.com/LandOfTheRair/landoftherair/issues/825) New Map: The Frostlands
+
+---
+
 ## v0.2.15 (22/05/2018)
 
 #### Enhancements

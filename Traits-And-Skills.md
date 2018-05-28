@@ -105,7 +105,7 @@ Party Health Regeneration | - | Increase the health regeneration of your party b
 Regenerative Refrain | Healer | Your Regen spell will have a bonus heal when it fades.
 Stronger Snare | Healer | Your Snare spell more effectively slows down the target.
 Totem Specialty | Healer | Spells cost *2/6*% less per point to cast while holding a totem in your right hand.
-Bladed Wands | Mage | You treat wands as longswords of the same tier for the purposes of combat calculations.
+Bladed Wands | Mage | You treat wands as longswords at tier + 3 for the purposes of combat calculations.
 Calm Mind | Mage | Gain +*2/6* to your mana regeneration per point.
 Concussive Bolt | Mage | Your Magic Bolt spell will have a *5/15*% chance to stun the enemy.
 Darkness Widen | Mage | Your Darkness spell range is widened by *1/1* tile.
@@ -161,8 +161,7 @@ Funky Moves | Warrior | Learn to dance better, increasing your defense by *1/3*.
 Holy Protection | Warrior | Decrease the amount of magical damage you take by *10/30*.
 Martial Acuity | Warrior | Gain a +*1/3* to-hit bonus when trying to physically hit another creature.
 Martial Agility | Warrior | Gain a *20/60*% bonus to dodging melee attacks if you have open hands. If both of your hands are open, the bonus is higher.
-Mirrored Enchantments | Warrior | The potency of gems and runes in your boots and gloves are doubled while your right hand is empty. 
-  You cannot exceed an encrusted gem max limit or trait cap in this fashion.
+Mirrored Enchantments | Warrior | The potency of gems and runes in your boots and gloves are doubled while your right hand is empty.    You cannot exceed an encrusted gem max limit or trait cap in this fashion.
 Multifocus | Warrior | Lower the defensive penalty for using Multistrike by 50%.
 Multitarget | Warrior | Increase the number of enemies you can strike with Multistrike by *3/9*.
 Offhand Finesse | Warrior | Increase your offhand attack damage by *10/30*%.
