@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.2.17 (31/05/2018)
+
+#### Enhancements
+
+- [#868](https://github.com/LandOfTheRair/landoftherair/issues/868) Remove skill cap per zone for tradeskills
+- [#865](https://github.com/LandOfTheRair/landoftherair/issues/865) Make boots able to hit nodes
+- [#864](https://github.com/LandOfTheRair/landoftherair/issues/864) Add Bradley potions to sub castle
+- [#853](https://github.com/LandOfTheRair/landoftherair/issues/853) buffy should cast darkvision
+
+#### Bug Fixes
+
+- [#867](https://github.com/LandOfTheRair/landoftherair/issues/867) fix prison leader regen
+- [#860](https://github.com/LandOfTheRair/landoftherair/issues/860) hidden spellcasters do not get the "somebody" property
+- [#858](https://github.com/LandOfTheRair/landoftherair/issues/858) succor in hand persists if you drop it to the ground when transferring maps
+- [#857](https://github.com/LandOfTheRair/landoftherair/issues/857) character sprites are visible on top of darkness
+
+---
+
 ## v0.2.16 (28/05/2018)
 
 #### New Content
