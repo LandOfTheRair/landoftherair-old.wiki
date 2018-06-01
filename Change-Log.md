@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.2.18 (01/06/2018)
+
+#### Bug Fixes
+
+- [#875](https://github.com/LandOfTheRair/landoftherair/issues/875) Vortex pulls from 3 North but only 2 South
+- [#873](https://github.com/LandOfTheRair/landoftherair/issues/873) Adding disease or poison gems negates all bonuses
+- [#869](https://github.com/LandOfTheRair/landoftherair/issues/869) TypeError: Cannot read property 'isTester' of undefined
+
+---
+
 ## v0.2.17 (31/05/2018)
 
 #### Enhancements
