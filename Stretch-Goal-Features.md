@@ -18,6 +18,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
    - valentines (sei): heart bow, arrow, heart items. possibly cosmetics.
    - st patricks (sei): try beer, find pot of gold. leprechauns (green gnomes)?
    - back to school (sei): gain int/wis bonuses based on event, something about a school.
+   - fourth of july (sei): confetti?
 - Guilds. Possibly, auto-create discord channels (text and voice) for each guild (as well as roles) and assign a guild role (and unassign) when a user is tagged or untagged to a guild. Guild lockers could be shared across all guild members. Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). GMs should automatically be assigned to a GM guild. Tester accounts should be assigned to a TEST guild. Guild halls should be customizable in ways TBD. Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one.
 - Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc. Should be customizable in similar ways to guild halls.
 - leaderboards. May need a rudimentary analytics service or some such to go along with it. Score could be total experience gained. Could also track lair kills, and other cool stuff. Should be tracked per character.
