@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.2.19 (05/06/2018)
+
+#### Enhancements
+
+- [#862](https://github.com/LandOfTheRair/landoftherair/issues/862) try to remove the requirement for the item component to have an item
+- [#861](https://github.com/LandOfTheRair/landoftherair/issues/861) remove screen transition between maps
+- [#836](https://github.com/LandOfTheRair/landoftherair/issues/836) cosmetics
+
+#### Balance Adjustments
+
+- [#883](https://github.com/LandOfTheRair/landoftherair/issues/883) crypt thing should drop a key for his door (back into the maze)
+- [#881](https://github.com/LandOfTheRair/landoftherair/issues/881) change frostlands boots to the white snow boots sprite
+
+#### Bug Fixes
+
+- [#880](https://github.com/LandOfTheRair/landoftherair/issues/880) make scrollbar always show for log
+- [#879](https://github.com/LandOfTheRair/landoftherair/issues/879) object error alert should stringify the alert so we can see the info in it
+- [#878](https://github.com/LandOfTheRair/landoftherair/issues/878) Shadow clones need to set destroyondrop and remove requirements
+- [#876](https://github.com/LandOfTheRair/landoftherair/issues/876) cannot use item with enchant level to do any padding
+
+---
+
 ## v0.2.18 (01/06/2018)
 
 #### Bug Fixes
