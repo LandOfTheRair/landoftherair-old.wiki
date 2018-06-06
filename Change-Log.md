@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.2.20 (06/06/2018)
+
+#### Enhancements
+
+- [#888](https://github.com/LandOfTheRair/landoftherair/issues/888) add acct silver gain to all dailies
+- [#859](https://github.com/LandOfTheRair/landoftherair/issues/859) enemies should have a way to weight their spell casts so they don't pick the same spell too frequently
+
+#### Bug Fixes
+
+- [#887](https://github.com/LandOfTheRair/landoftherair/issues/887) Error: Invalid skill value for Testmage: mace, gained: -Infinity, cur: Infinity
+- [#882](https://github.com/LandOfTheRair/landoftherair/issues/882) spamming items on ground can eat them sometimes
+- [#874](https://github.com/LandOfTheRair/landoftherair/issues/874) Items poof when dropped in sub castle
+
+---
+
 ## v0.2.19 (05/06/2018)
 
 #### Enhancements
