@@ -24,22 +24,11 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 - leaderboards. May need a rudimentary analytics service or some such to go along with it. Score could be total experience gained. Could also track lair kills, and other cool stuff. Should be tracked per character.
    - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
 
-## Chopping Block
-
-These ideas are on the chopping block, and will probably not be happening (but are kept here until a firm decision is made):
-
-- Quest Log
-- a possible gem compressor which lets gems exist as a stack  (for storage, used in encrusting)
-- succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place)
-- Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically)
-- mail system
-
 ## Idea Pool
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
 - dummy lockers that open up a region but do not have an id of their own
-- see the raw stat bonuses of an item
 - a tablet interface
 - loot boxes that require keys
 - tanner that has a "maxTanLevel" which will only tan creatures up to a certain level (making an incentive to add hidden tanners)
@@ -66,14 +55,13 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - LFG to get people in parties easier
 - diminishing returns for instanced dungeons
-- key combining - store an array of all key ids a key represents, mash desc together? - maybe forge a set of keys for a zone
 - character loadout manager for quick swapping equipment sets
 - jumping onto air to teleport somewhere else. like, onto the air from the top of the tower, down to the bottom. would need to do significant damage/possibly death in some cases
 - allow green npcs to die, and town raids to kill green npcs
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
 - add your own music (similar to debug spritesheets)
 - make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
-- skills with charges instead of duration
+- skills with charges in addition to duration (10 charges over 60s for example)
 - buy and store recipes in a nice interface
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
 - send `map_loaded` to server to let it know it should start sending mobs - players should not be able to interact or be interacted with until this is sent
@@ -89,6 +77,17 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - Regen Rock, buy for 100s or find randomly in the world
   - buy 100RP for all characters
   - buy a compass which allows you to see your current x,y and the last x,y(s) you died at
+
+## Chopping Block
+
+These ideas are on the chopping block, and will probably not be happening (but are kept here until a firm decision is made):
+
+- Quest Log
+- a possible gem compressor which lets gems exist as a stack  (for storage, used in encrusting) **probably not needed anymore**
+- succor pouch (pouch just for succor - possibly, instead, succors do not take up any physical space and you can click to go to a place) **not keen on making another container just for this**
+- Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically) **will be using keys sparingly where possible**
+- mail system **value add is too low**
+- key combining - store an array of all key ids a key represents, mash desc together? - maybe forge a set of keys for a zone **will be using keys sparingly where possible**
 
 # Unexplored Optimization Techniques
 
