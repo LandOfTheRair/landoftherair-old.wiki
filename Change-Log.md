@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.2.22 (07/06/2018)
+
+#### Enhancements
+
+- [#894](https://github.com/LandOfTheRair/landoftherair/issues/894) cosmetic scroll search
+- [#893](https://github.com/LandOfTheRair/landoftherair/issues/893) market board prev/next/pages
+- [#892](https://github.com/LandOfTheRair/landoftherair/issues/892) unsearched corpses should glow
+
+#### Bug Fixes
+
+- [#855](https://github.com/LandOfTheRair/landoftherair/issues/855) sometimes, a corpse wont register its killers
+
+---
+
 ## v0.2.21 (07/06/2018)
 
 #### Enhancements
