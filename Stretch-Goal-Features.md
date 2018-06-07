@@ -66,6 +66,8 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
 - send `map_loaded` to server to let it know it should start sending mobs - players should not be able to interact or be interacted with until this is sent
 - ambient sounds (grab draks noises), more sfx (drinking potions)
+- move creature spawners out to data files that aren't code (or are simplified)
+- move quests out to data files that aren't code (or are simplified)
 - buy orders for the market board (probably only potions, scrolls, ingots/bricks, and food)
 - Premium perks (silver shop): 
   - portable tradeskill utilities? buy them for home instance?
