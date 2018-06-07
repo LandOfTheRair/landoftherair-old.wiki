@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.2.21 (07/06/2018)
+
+#### Enhancements
+
+- [#890](https://github.com/LandOfTheRair/landoftherair/issues/890) Sync silver when opening popup
+
+#### Balance Adjustments
+
+- [#891](https://github.com/LandOfTheRair/landoftherair/issues/891) Adjust crypt thing to use real weighting for punch
+
+---
+
 ## v0.2.20 (06/06/2018)
 
 #### Enhancements
