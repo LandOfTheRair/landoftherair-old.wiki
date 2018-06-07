@@ -128,3 +128,13 @@ Event Sources can be added to fire events when entering or exiting a tile. They 
 
 ### Other NPCs
 * `script` should be set to their script.
+
+# Additional Information
+
+In addition to an actual map, I would prefer to have a document submitted that lists:
+
+* What quests you would like in the map
+* What items you would like in the map (and how they're obtained)
+* What monsters you would like in the map (and their abilities, general toughness, etc)
+
+I may not copy them verbatim but I'll do my best to implement them.
