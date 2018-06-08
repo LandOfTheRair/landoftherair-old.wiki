@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.23 (08/06/2018)
+
+#### Bug Fixes
+
+- [#856](https://github.com/LandOfTheRair/landoftherair/issues/856) sometimes corpses aren't searchable
+
+---
+
 ## v0.2.22 (07/06/2018)
 
 #### Enhancements
