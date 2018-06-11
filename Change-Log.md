@@ -1,10 +1,20 @@
 # Changelog
 
-## v0.2.23 (08/06/2018)
+## v0.2.24 (11/06/2018)
+
+#### Enhancements
+
+- [#897](https://github.com/LandOfTheRair/landoftherair/issues/897) Move maze entrance
+- [#896](https://github.com/LandOfTheRair/landoftherair/issues/896) Pouch should hold any beltable item
 
 #### Bug Fixes
 
 - [#856](https://github.com/LandOfTheRair/landoftherair/issues/856) sometimes corpses aren't searchable
+
+---
+
+## v0.2.23 (08/06/2018)
+*No changelog for this release.*
 
 ---
 
@@ -117,7 +127,6 @@
 
 - [#850](https://github.com/LandOfTheRair/landoftherair/issues/850) TypeError: Cannot read property 'id' of undefined
 - [#849](https://github.com/LandOfTheRair/landoftherair/issues/849) TypeError: Cannot read property 'update' of undefined
-- [#845](https://github.com/LandOfTheRair/landoftherair/issues/845) MongoError: E11000 duplicate key error index: landoftherair.characterPouches.$username_1 dup key: { : "test1" }
 
 ---
 
