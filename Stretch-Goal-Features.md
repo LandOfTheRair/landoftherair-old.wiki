@@ -63,6 +63,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
 - skills with charges in addition to duration (10 charges over 60s for example)
 - buy and store recipes in a nice interface
+- recipes auto generated or something for players to find
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
 - send `map_loaded` to server to let it know it should start sending mobs - players should not be able to interact or be interacted with until this is sent
 - ambient sounds (grab draks noises), more sfx (drinking potions)
