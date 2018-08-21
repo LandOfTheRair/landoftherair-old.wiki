@@ -37,6 +37,10 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - healing aura
 - ratscout (thief can summon a rat and play/move as it, it's very squishy but has some base stealth) - possibly a similar thing for mages w/ frogs or something. alternatively - you go "out of body" to explore, but if you die you go back to where you started instead of actually dying. you have lower HP in this form. probably a shadow form or something.
 - infect - copy debuffs to nearby enemies (cannot apply to players)
+- chainheal - heal effect is a passive buff on the target, and bounces around to party members (not including self) when the user is struck (also healing the user before bouncing). upgrades would increase the number of bounces.
+
+possible class features:
+- totems - a potential class effect would be to drop totems (stationary mobs that do stuff) - effects could include cleansing, debuffing, damaging, dotting, healing. they would expire after a period of time + have a small health pool
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active. they should all have bigger cooldowns.
 - blessing of the titan (hp regen boost, hp boost)
