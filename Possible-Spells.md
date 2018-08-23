@@ -41,6 +41,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - shieldbubble (a second health bar of sorts)
 
 possible class features:
+- consumes - spells that consume other spells on the target to do bonus damage or effects (say, consume a Burning effect to inflict 150% damage)
 - totems - a potential class effect would be to drop totems (stationary mobs that do stuff) - effects could include cleansing, debuffing, damaging, dotting, healing. they would expire after a period of time + have a small health pool
 
 possible "advanced" spells (obtained from prestige classes) - some should overwrite each other, ie, only one of each "type" can be active. they should all have bigger cooldowns.
