@@ -37,3 +37,4 @@ This page lists possible traits that might appear for a class in the future. Som
 * Chance of healing someone as they die automatically
 * Chance of healing someone as they get hit automatically
 * Revive enemies to fight for you
+* Upgrade to revive: cast at people to target them from anywhere on screen
