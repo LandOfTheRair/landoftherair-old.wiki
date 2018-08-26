@@ -8,4 +8,6 @@ This page exists to outline the possibly wacky lair mechanics that could exist.
 
 - Hydra(?): You must kill the first one within X minutes. After X minutes is up (or the creature dies) a second one spawns, with the same stipulation. This goes until the 5th one dies. Once the 5th one spawns, it will have a similar debuff with a warning - a 6th hydra will spawn at the end which is twice as strong as the previous 5. Falling behind means death. Each hydra does a different elemental damage attack which solely composes their damage. Ice will be accompanied by chill, fire by burn. Energy and necrotic do not have a buildup and physical would be first (or last). The final Hydra can do any of these attacks per round. Hydras can get a buff to do more damage the longer they're alive.
 
+- Unknown: The boss is a small area that has rifts that spawn. These rifts can be closed, meaning they won't spawn creatures, but some rifts ("big rift"?) will always spawn X creatures (and maybe bosses). The point of the event is to close all of the rifts.
+
 - GW2 bosses have fun mechanics that can be twisted around a bit.
