@@ -5,7 +5,7 @@ This page lists the possible trade skills that could be added to the game in the
 * Construction [creating buildings in the wild, or possibly in buildable areas]
 * Bonecrafting [necromancer class only]
 * Harvesting [drain lifeforce from opponents - magical classes only]
-* Survival (fishing, hunting, gathering) [antanian get a higher spec/cap/etc?] [would require harvesting nodes in the world]
+* Survival (fishing, hunting, gathering) [antanian get a higher spec/cap/etc?] - possibly better drops from mining nodes, ability to tan in open world (with a sharp item)
 
 There also needs to be a healer-unique tradeskill. Not sure what form that will take yet.
 
