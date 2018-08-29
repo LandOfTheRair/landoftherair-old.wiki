@@ -55,6 +55,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - LFG to get people in parties easier
 - diminishing returns for instanced dungeons
+- monsters gain XP on player kills and can level up with enough XP
 - character loadout manager for quick swapping equipment sets
 - jumping onto air to teleport somewhere else. like, onto the air from the top of the tower, down to the bottom. would need to do significant damage/possibly death in some cases
 - allow green npcs to die, and town raids to kill green npcs
