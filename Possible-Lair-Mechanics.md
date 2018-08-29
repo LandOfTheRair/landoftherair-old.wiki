@@ -10,4 +10,6 @@ This page exists to outline the possibly wacky lair mechanics that could exist.
 
 - Unknown: The boss is a small area that has rifts that spawn. These rifts can be closed, meaning they won't spawn creatures, but some rifts ("big rift"?) will always spawn X creatures (and maybe bosses). The point of the event is to close all of the rifts.
 
+- Unknown: The boss is a liquid that breaks off every so often into tiny minions, 1 per 5%. Every minion you kill drops the boss health 5%. Probably have to hit him X times to make him split or something.
+
 - GW2 bosses have fun mechanics that can be twisted around a bit.
