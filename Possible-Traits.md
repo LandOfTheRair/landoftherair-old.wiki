@@ -3,6 +3,7 @@ This page lists possible traits that might appear for a class in the future. Som
 # Mage
 
 * Chance of going invisible when attacking
+* X (33/66/100)% chance of gaining Y MP regen when you kill something
 
 # Thief
 
@@ -32,6 +33,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * dual wield two-handers
 * increase tier of single-handed items if held in main hand with no offhand
 * every one handed weapon becomes an offhand weapon
+* X (33/66/100)% chance of gaining Y HP regen when you kill something
 
 # Healer
 * Chance of healing someone as they die automatically
