@@ -23,7 +23,6 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 - Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc. Should be customizable in similar ways to guild halls.
 - leaderboards. May need a rudimentary analytics service or some such to go along with it. Score could be total experience gained. Could also track lair kills, and other cool stuff. Should be tracked per character.
    - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
-- trinket slot - the last equipment slot. can't be encrusted, enhanced, enchanted, etc. trinkets will be time consuming to get - something like finding a deck of cards throughout a whole region ("Ace of Antania" etc). this will also be where the "sanctified gems" will be equipped
 
 ## Idea Pool
 
@@ -82,6 +81,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - Regen Rock, buy for 100s or find randomly in the world
   - buy 100RP for all characters
   - buy a compass which allows you to see your current x,y and the last x,y(s) you died at
+- trinket slot - the last equipment slot. can't be encrusted, enhanced, enchanted, etc. trinkets will be time consuming to get - something like finding a deck of cards throughout a whole region ("Ace of Antania" etc). this will also be where the "sanctified gems" will be equipped
 
 ## Chopping Block
 
