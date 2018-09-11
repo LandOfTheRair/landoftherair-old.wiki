@@ -10,5 +10,4 @@ There also needs to be a healer-unique tradeskill. Not sure what form that will 
 
 Decided, so far:
 
-* Survival - extra drops from mining nodes (based on skill relative to node), ability to tan in open world (with a sharp item, if skill > creature level / 2)
 * Trickmaking - thief only - make grenades, traps, and have expanded alchemical knowledge for poison, venom, disease crafting. Make grenades with potions. Make traps with a potion, a reagent, and an empty or existing trap. If existing trap, the spell will be buffed if your potion matches. Can only be improved if your potion is greater level than the trap. Can add darts for damage, arrows for something, a bundle of arrows (new sprite) makes the trap fire multiple times, silver arrow for x, grenade makes it AOE. Can add any effect including regen, healing, etc. Could also make smoke bombs, which would blind all targets in a 3x3. Also make one time throwable items that do a lot of damage. They can also make poisons to apply to their weapons that last longer than normal poisons. Craft multi use traps etc. 
