@@ -61,7 +61,7 @@ Rage Stance | Become more offensive, but lose defensive power. Requires weapon s
 Rapidpunch | Punch a single target many times in succession.
 Regen | Cast a restorative aura on the target. Cost: 30 MP
 Revive | Revive a single player on your tile. Cost: 50 MP
-Rift Slash | Warp through the rift and physicall attack your enemy. Cost: 10 MP
+Rift Slash | Warp through the rift and physically attack your enemy. Cost: 10 MP
 Secondwind | Prevent losing gear on death. Cost: 250 MP
 Set | Set a trap from your hand. Traps can be purchased from thief vendors.
 Shadow Clones | Summon some shadow backup to help you slaughter your foes. Cost: 300 HP

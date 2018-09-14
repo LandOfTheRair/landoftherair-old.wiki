@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.2.25 (14/09/2018)
+
+#### Enhancements
+
+- [#917](https://github.com/LandOfTheRair/landoftherair/issues/917) Add internal game analytics
+- [#904](https://github.com/LandOfTheRair/landoftherair/issues/904) untied trash items should decay faster
+
+#### New Content
+
+- [#912](https://github.com/LandOfTheRair/landoftherair/issues/912) xp and skill potions
+- [#909](https://github.com/LandOfTheRair/landoftherair/issues/909) trash items that are valuable
+
+#### Bug Fixes
+
+- [#902](https://github.com/LandOfTheRair/landoftherair/issues/902) Supposedly long foods can make you malnourished
+- [#901](https://github.com/LandOfTheRair/landoftherair/issues/901) mage melee drain poofs corpses on kill
+- [#900](https://github.com/LandOfTheRair/landoftherair/issues/900) mistyping a teleport costs mp still
+- [#898](https://github.com/LandOfTheRair/landoftherair/issues/898) TypeError: Cannot read property 'leaveParty' of undefined
+- [#895](https://github.com/LandOfTheRair/landoftherair/issues/895) left/right wall borders should have black half-sprites IF there's a wall on the edge (but not otherwise)
+
+---
+
 ## v0.2.24 (11/06/2018)
 
 #### Enhancements
