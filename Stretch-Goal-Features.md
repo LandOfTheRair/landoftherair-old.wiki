@@ -38,7 +38,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - scalable items (scale their stats with you)
 - Some form of offline progress, crafting, etc.
 - better browser support for edge
-- analytics for in game events. this would track: specific item drops, specific boss kills, different skills used, items bought, npcs used (tradeskills, repair, alchemist, etc). [possible setup](https://twitter.com/kiniamaro/status/966832500537511939)
 - Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
 - A global player viewer (and also leaderboards, see below) (and also instanced dungeon leaderboards) that would let you view lockers, loadout (belt, pouch, sack, equipment) as well as vital stats about the character. Logging in could let you do things like move gear around lockers, etc? Possibly incorporate dungeon leaderboards in here. You should also be able to see the trade skill containers and their values for each char (ore, dust, etc). Could show market board items, offer market board search too.
 - Birthday gifts for characters on their birthdays.
