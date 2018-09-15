@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.26 (15/09/2018)
+
+#### Bug Fixes
+
+- [#922](https://github.com/LandOfTheRair/landoftherair/issues/922) TypeError: Cannot match against 'undefined' or 'null'.
+
+---
+
 ## v0.2.25 (14/09/2018)
 
 #### Enhancements
