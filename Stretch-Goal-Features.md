@@ -60,7 +60,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
 - add your own music (similar to debug spritesheets)
 - make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
-- skills with charges in addition to duration (10 charges over 60s for example)
 - buy and store recipes in a nice interface
 - recipes auto generated or something for players to find
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
