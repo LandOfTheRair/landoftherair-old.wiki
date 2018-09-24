@@ -18,6 +18,7 @@ Blind | Attempt to blind a single target. Cost: 20 MP
 Blindstrike | Attack a random creature on your tile, even while you are unable to see.
 Boost | Increase your STR, DEX, and AGI.
 Combust | Inflict fire damage on a single target. Cost: 20 MP
+Conjure Healing | Create a bottle of bound healing water. Cost: 25 MP
 Cure | Heal a single target. Cost: 5 MP
 Dark Vision | See in the darkness. Cost: 25 MP
 Darkness | Drop an area darkness effect on the target (3x3). Allows directional targeting. Cost: 25 MP
@@ -36,6 +37,7 @@ Frostspikes | Physical attackers take ice damage. Cost: 100 MP
 Glacier Stance | Become more defensive, increasing your physical defensive capabilities, ice resistance, and doing ice damage on hit.
 Hail | Inflict ice damage on a single target. Cost: 20 MP
 Haste | Act twice as fast. Cost: 200 MP
+Holy Aura | Become invulnerable to damage for a short period of time. Cost: 75 MP
 Holy Fire | Inflict fire damage on a single target. Cost: 15 MP
 Ice Mist | Cast an area ice effect on a target (3x3). Allows directional targeting. Cost: 35 MP
 Identify | Identify the attributes of the item in your right hand. Cost: 15 MP

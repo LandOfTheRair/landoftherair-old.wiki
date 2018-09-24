@@ -1,5 +1,31 @@
 # Changelog
 
+## v0.2.27 (23/09/2018)
+
+#### Enhancements
+
+- [#928](https://github.com/LandOfTheRair/landoftherair/issues/928) add tour to lobby for users with 0 characters
+- [#924](https://github.com/LandOfTheRair/landoftherair/issues/924) shrink lobby chat when in game (chat widget)
+- [#920](https://github.com/LandOfTheRair/landoftherair/issues/920) swap hands command
+- [#911](https://github.com/LandOfTheRair/landoftherair/issues/911) items that only drop while on a quest
+- [#910](https://github.com/LandOfTheRair/landoftherair/issues/910) fix mob re-pathing
+
+#### New Content
+
+- [#918](https://github.com/LandOfTheRair/landoftherair/issues/918) new mage skill: conjure potion
+- [#916](https://github.com/LandOfTheRair/landoftherair/issues/916) Survival Tradeskill
+- [#908](https://github.com/LandOfTheRair/landoftherair/issues/908) new spell: holy aura
+- [#907](https://github.com/LandOfTheRair/landoftherair/issues/907) new healer spell: holy armor
+- [#906](https://github.com/LandOfTheRair/landoftherair/issues/906) new resource gathering quest type
+
+#### Bug Fixes
+
+- [#929](https://github.com/LandOfTheRair/landoftherair/issues/929) TypeError: Cannot delete property 'fov' of #<NPC>
+- [#927](https://github.com/LandOfTheRair/landoftherair/issues/927) door tops show above dark tiles
+- [#926](https://github.com/LandOfTheRair/landoftherair/issues/926) if you die, quit, and come back, you're alive where you stand
+
+---
+
 ## v0.2.26 (15/09/2018)
 
 #### Bug Fixes
