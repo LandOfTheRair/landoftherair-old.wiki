@@ -5,7 +5,6 @@ This page lists some ideas that might be fun or interesting, but are backburnere
 These ideas are 100% happening, but haven't been fully formulated yet:
 
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
-   - event tokens gained by doing events and can be spent at event specific vendors
    - each event could have a specific map that opens up during the season
    - holiday quests should be name+year so they reset every year
    - halloween (max): You should make a the evil dead questline.... you have to protect these commoners from an evil and lead them across an area, when you lose one it turns into a blood thirsty demon zombie that is like a mini lair. If you don't move fast enough the thing chasing you catches up and kills them all, turning them all and you lose the quest and die a horrific death. 
