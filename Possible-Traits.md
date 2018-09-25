@@ -4,6 +4,7 @@ This page lists possible traits that might appear for a class in the future. Som
 
 * Chance of going invisible when attacking
 * X (33/66/100)% chance of gaining Y MP regen when you kill something
+* Autosense all items
 
 # Thief
 
@@ -19,6 +20,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * Auto shadow clones
 * AoE transmute
 * Chance of bouncing ranged attacks (thrown dagger, bow) to additional targets
+* Autosense all items
 
 # Warrior
 
