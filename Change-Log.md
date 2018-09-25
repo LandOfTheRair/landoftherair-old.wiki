@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.2.29 (25/09/2018)
+
+#### New Content
+
+- [#930](https://github.com/LandOfTheRair/landoftherair/issues/930) halloween event
+
+---
+
+## v0.2.28 (24/09/2018)
+
+#### Bug Fixes
+
+- [#933](https://github.com/LandOfTheRair/landoftherair/issues/933) Error: Error: {"minX":14,"minY":14,"maxX":14,"maxY":14} is being inserted with no uuid!
+
+---
+
 ## v0.2.27 (23/09/2018)
 
 #### Enhancements

@@ -88,6 +88,7 @@ Trait Name | Trait Class | Description
 Careful Touch | - | Decrease the damage your items take by *10/30*%.
 Death Grip | - | Decrease your chance of dropping items on death by *5/15*%.
 Natural Armor | - | Harden your skin, increasing your natural armor class by *2/6*.
+Slow Digestion | - | Digest food *20/60*% more slowly.
 Calm Mind | Healer | Gain +*2/6* to your mana regeneration.
 Crippling Poison | Healer | Your Poison spell will also lower the attack and defense of the afflicted target.
 Debilitating Disease | Healer | Your Disease spell will also lower the CON, WIL, and accuracy of the afflicted target.
@@ -142,7 +143,7 @@ Degenerative Disease | Thief | Your Disease spell will also lower the perception
 Double Stealing | Thief | You will use both hands when stealing, if possible.
 Enhanced Applications | Thief | Your applications last *60/180* seconds longer.
 Lockpick Specialty | Thief | Your lockpicking ability is increased by *1/3* skill per point.
-Nimble Stealing | Thief | You are *5/15*% less likely to be discovered when stealing, and you steal more gold when you are successful.
+Nimble Stealing | Thief | You are *5/15*% less likely to be discovered when stealing, and you steal more currentGold when you are successful.
 Offhand Finesse | Thief | Increase your offhand attack damage by *10/30*%.
 Party Offense | - | Increase the offensive capabilities of your party.
 Philosophers Stone | Thief | You get *10/30*% more gold when you transmute items.
