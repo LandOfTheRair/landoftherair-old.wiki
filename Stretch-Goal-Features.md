@@ -7,7 +7,6 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
    - each event could have a specific map that opens up during the season
    - holiday quests should be name+year so they reset every year
-   - halloween (max): You should make a the evil dead questline.... you have to protect these commoners from an evil and lead them across an area, when you lose one it turns into a blood thirsty demon zombie that is like a mini lair. If you don't move fast enough the thing chasing you catches up and kills them all, turning them all and you lose the quest and die a horrific death. 
    - christmas (max): add in Krampus. And have midget evil elves tie Santa up and Krampus hands presents,casts a spell on the players during the fight that makes all the instant resp awn elves attack that Player for 5 rounds. In another 20 rounds he hands out another present randomly. And if you don't open the present he hands you or have hand open to accept it you instantly lose 90% of your health and mana along with a -75% damage debug until another present gets handed out
    - easter (sei): Dungeons start to fill up with strange creatures that drop eggs. Eggs can be turned in for permanent stat boosts (to a limit), or traded for a piece of gear. possibly also easter-unique cosmetics.
    - christmas (sei): presents can be unwrapped for items, or they can be turned in for a reward. possibly christmas-unique cosmetics. could find reindeer, kill snowmen, help elves find presents, kill evil reindeer. scarf item, coal item, hat item, nut item, winter globe, wreath, gingerbread, egg nog, button, candy cane, pipe, carrot (build a snowman?)
@@ -78,6 +77,13 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - buy a compass which allows you to see your current x,y and the last x,y(s) you died at
 - trinket slot - the last equipment slot. can't be encrusted, enhanced, enchanted, etc. trinkets will be time consuming to get - something like finding a deck of cards throughout a whole region ("Ace of Antania" etc). this will also be where the "sanctified gems" will be equipped
 - guild halls - Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one.
+
+## Future Holiday Ideas
+
+- Halloween
+  - Some sort of boss fight
+  - Use the Witch for some brewing of some sort
+  - Per max: You should make a the evil dead questline.... you have to protect these commoners from an evil and lead them across an area, when you lose one it turns into a blood thirsty demon zombie that is like a mini lair. If you don't move fast enough the thing chasing you catches up and kills them all, turning them all and you lose the quest and die a horrific death. 
 
 ## Chopping Block
 
