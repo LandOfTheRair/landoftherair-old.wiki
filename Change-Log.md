@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.2.30 (26/09/2018)
+
+#### Enhancements
+
+- [#945](https://github.com/LandOfTheRair/landoftherair/issues/945) if something is prefixed with a #, it should always be run as a command
+- [#942](https://github.com/LandOfTheRair/landoftherair/issues/942) Show currencies as a dropdown at the top of the screen
+- [#940](https://github.com/LandOfTheRair/landoftherair/issues/940) add help text to the skill tree so people can more easily understand it
+- [#939](https://github.com/LandOfTheRair/landoftherair/issues/939) add message when getting TP about skill tree
+- [#938](https://github.com/LandOfTheRair/landoftherair/issues/938) add "sendClientMessageFromNPC" function
+- [#937](https://github.com/LandOfTheRair/landoftherair/issues/937) currency gain gm command
+- [#936](https://github.com/LandOfTheRair/landoftherair/issues/936) show discord connected users in lobby
+
+#### New Content
+
+- [#935](https://github.com/LandOfTheRair/landoftherair/issues/935) buyable item find bonus (100%)
+
+#### Bug Fixes
+
+- [#943](https://github.com/LandOfTheRair/landoftherair/issues/943) overwrite character checkbox is absurdly large in chrome
+
+---
+
 ## v0.2.29 (25/09/2018)
 
 #### New Content
