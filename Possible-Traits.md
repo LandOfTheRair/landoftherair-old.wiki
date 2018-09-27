@@ -43,16 +43,16 @@ This page lists possible traits that might appear for a class in the future. Som
 * Revive enemies to fight for you
 * Upgrade to revive: cast at people to target them from anywhere on screen
 
-New Archetypes:
+# New Archetypes:
 
-# Healer
+## Healer
 The Shaman would use totems, dropped on the ground. Totems are independent constructs.
 
-# Warrior
+## Warrior
 The Berserker would be able to berserk, going wild and jumping around while killing stuff.
 
-# Thief
+## Thief
 ???
 
-# Mage
+## Mage
 ???
