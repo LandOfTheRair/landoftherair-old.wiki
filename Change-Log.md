@@ -1,5 +1,36 @@
 # Changelog
 
+## v0.2.31 (29/09/2018)
+
+#### Enhancements
+
+- [#961](https://github.com/LandOfTheRair/landoftherair/issues/961) notify player when a skill level goes up or down
+- [#960](https://github.com/LandOfTheRair/landoftherair/issues/960) Blink buffs in and out at 10s or less
+- [#954](https://github.com/LandOfTheRair/landoftherair/issues/954) Enter should focus command line, tab to change modes
+- [#951](https://github.com/LandOfTheRair/landoftherair/issues/951) Right click on potion slot to drink
+
+#### New Content
+
+- [#965](https://github.com/LandOfTheRair/landoftherair/issues/965) new repeatable quest: kill apprentices and golems
+- [#964](https://github.com/LandOfTheRair/landoftherair/issues/964) new repeatable quest: kill renegades
+- [#963](https://github.com/LandOfTheRair/landoftherair/issues/963) new repeatable quest: kill sewer rats
+- [#623](https://github.com/LandOfTheRair/landoftherair/issues/623) New encounter: Insane Ranata
+
+#### Bug Fixes
+
+- [#969](https://github.com/LandOfTheRair/landoftherair/issues/969) TypeError: Cannot read property 'calcSkillLevel' of null
+- [#968](https://github.com/LandOfTheRair/landoftherair/issues/968) some corners are still visually incorrect
+- [#962](https://github.com/LandOfTheRair/landoftherair/issues/962) poison/disease damage does not show up in combat log
+- [#958](https://github.com/LandOfTheRair/landoftherair/issues/958) TypeError: Cannot read property 'start' of undefined
+- [#956](https://github.com/LandOfTheRair/landoftherair/issues/956) darkness is visible even on tiles you can't normally see
+- [#953](https://github.com/LandOfTheRair/landoftherair/issues/953) using truesight then changing maps does not re-start truesight calculations
+- [#952](https://github.com/LandOfTheRair/landoftherair/issues/952) shift+key macros don't work
+- [#948](https://github.com/LandOfTheRair/landoftherair/issues/948) multi-line lobby MOTD breaks scrolling for the lobby chat
+- [#947](https://github.com/LandOfTheRair/landoftherair/issues/947) Error [ERR_UNHANDLED_ERROR]: Unhandled error. ([object Object])
+- [#946](https://github.com/LandOfTheRair/landoftherair/issues/946) TypeError: Cannot read property 'default' of undefined
+
+---
+
 ## v0.2.30 (26/09/2018)
 
 #### Enhancements

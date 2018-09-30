@@ -103,13 +103,13 @@ Improved Autoheal | Healer | Your Autoheal spell will consume fewer charges and 
 Irresistible Stuns | Healer | Reduce your stun targets WIL by *1/3*.
 Mana Pool | Healer | Gain +*10/30* additional mana.
 Nature Spirit | Healer | Unlock the ability to critically debuff your enemies, gaining bonus damage and duration.
-Necrotic Focus | Healer | Deal *10/30*% more necrotic damage per point.
+Necrotic Focus | Healer | Deal *10/30*% more necrotic damage.
 Party Health Regeneration | - | Increase the health regeneration of your party by +*2/6*.
 Regenerative Refrain | Healer | Your Regen spell will have a bonus heal when it fades.
 Stronger Snare | Healer | Your Snare spell more effectively slows down the target.
-Totem Specialty | Healer | Spells cost *2/6*% less per point to cast while holding a totem in your right hand.
+Totem Specialty | Healer | Spells cost *2/6*% less to cast while holding a totem in your right hand.
 Bladed Wands | Mage | You treat wands as longswords at tier + 3 for the purposes of combat calculations.
-Calm Mind | Mage | Gain +*2/6* to your mana regeneration per point.
+Calm Mind | Mage | Gain +*2/6* to your mana regeneration.
 Concussive Bolt | Mage | Your Magic Bolt spell will have a *5/15*% chance to stun the enemy.
 Darkness Widen | Mage | Your Darkness spell range is widened by *1/1* tile.
 Drain Slash | Mage | You have a *5/15*% chance of casting Drain on your melee target when using Rift Slash.
@@ -133,7 +133,7 @@ Party Mana Regeneration | - | Increase the mana regeneration of your party by +*
 Strong Mind | Mage | Add *100/100*% of your INT to your STR in melee combat.
 Thermal Barrier | Mage | Your fire and ice protection spells are enhanced by +*20/60*%.
 Volcano Stance Improved | Mage | Do *10/30*% more fire damage (while resisting that much more fire damage) while in Volcano stance.
-Wand Specialty | Mage | Spells cost *2/6*% less per point to cast while holding a wand in your right hand.
+Wand Specialty | Mage | Spells cost *2/6*% less to cast while holding a wand in your right hand.
 Advanced Traps | Thief | You can buy advanced traps from the thief vendors.
 Better Backstab | Thief | Increase your backstab damage multiplier by *1/3*.
 Corrosive Poison | Thief | Your Poison spell will also lower the mitigation of the afflicted target.
@@ -142,8 +142,8 @@ Darkness Widen | Thief | Your Darkness spell range is widened by *1/1* tile.
 Degenerative Disease | Thief | Your Disease spell will also lower the perception of the afflicted target.
 Double Stealing | Thief | You will use both hands when stealing, if possible.
 Enhanced Applications | Thief | Your applications last *60/180* seconds longer.
-Lockpick Specialty | Thief | Your lockpicking ability is increased by *1/3* skill per point.
-Nimble Stealing | Thief | You are *5/15*% less likely to be discovered when stealing, and you steal more currentGold when you are successful.
+Lockpick Specialty | Thief | Your lockpicking ability is increased by +*1/3* skill(s).
+Nimble Stealing | Thief | You are *5/15*% less likely to be discovered when stealing, and you steal more gold when you are successful.
 Offhand Finesse | Thief | Increase your offhand attack damage by *10/30*%.
 Party Offense | - | Increase the offensive capabilities of your party.
 Philosophers Stone | Thief | You get *10/30*% more gold when you transmute items.
@@ -170,7 +170,7 @@ Multitarget | Warrior | Increase the number of enemies you can strike with Multi
 Offhand Finesse | Warrior | Increase your offhand attack damage by *10/30*%.
 Party Defense | - | Increase the defensive capabilities of your party.
 Punchkick | Warrior | Your jumpkick ability includes an additional punch.
-Riposte | Warrior | Increase the chance of counter-attacking enemies by *3/9*% per point.
+Riposte | Warrior | Increase the chance of counter-attacking enemies by *3/9*%.
 Shieldbearer | Warrior | You can hold shields and gain their full effect while they are in your right hand.
 Sterling Armor | Warrior | Increase your chance of ignoring incoming glancing blows by *10/30*%.
 Stunning Fist | Warrior | Increase your chance of stunning an opponent with a martial attack.
