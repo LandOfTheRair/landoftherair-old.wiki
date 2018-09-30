@@ -6,8 +6,6 @@ This page lists the possible trade skills that could be added to the game in the
 * Bonecrafting [necromancer class only]
 * Harvesting [drain lifeforce from opponents - magical classes only]
 
-There also needs to be a healer-unique tradeskill. Not sure what form that will take yet.
-
 Decided, so far:
 
 * Runewriting - healer only - you can make scrolls that cast spells. the spell you get is based on the corpse of a creature you use (their blood, basically). rare creatures (elite) would have better potencies, and lairs would give a stronger potency yet. higher skills would allow you to get more charges and higher base skills. also, there should probably be a requirement of some sort to get certain spells. for example, using mage blood would get you a mage spell of some sort, same with thief blood, etc. warriors have a lower spell pool so they might get some more spells in the future to compensate. this would probably require an ink bottle in your potion slot (which is good, because healers dont really need them as much), a blank scroll in your right, and a corpse in your left. Monster only spells will probably have to be marked as such, and maybe their blood imparts a spell that they can use, randomly? if so, some older warriors will have to be updated with boost or shield. there will have to be a failure condition for anything that does not cast a spell - something like "the blood did not impart any knowledge"
