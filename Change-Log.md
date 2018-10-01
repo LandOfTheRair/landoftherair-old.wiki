@@ -1,5 +1,37 @@
 # Changelog
 
+## v0.2.32 (01/10/2018)
+
+#### Enhancements
+
+- [#1014](https://github.com/LandOfTheRair/landoftherair/issues/1014) GMs should be able to cast monster skills
+- [#992](https://github.com/LandOfTheRair/landoftherair/issues/992) lower page size for macro group selection
+- [#991](https://github.com/LandOfTheRair/landoftherair/issues/991) Current event should show holiday too
+- [#986](https://github.com/LandOfTheRair/landoftherair/issues/986) show requirements on market listing
+- [#978](https://github.com/LandOfTheRair/landoftherair/issues/978) discord -> lobby - if a user is tagged, it should show the text, not the ID
+
+#### New Content
+
+- [#997](https://github.com/LandOfTheRair/landoftherair/issues/997) new thief skill: multishot
+- [#995](https://github.com/LandOfTheRair/landoftherair/issues/995) multi-throwable items, arrows, bow ammo
+
+#### Bug Fixes
+
+- [#1015](https://github.com/LandOfTheRair/landoftherair/issues/1015) fix energywave description
+- [#1008](https://github.com/LandOfTheRair/landoftherair/issues/1008) TypeError: Cannot read property 'gold' of null
+- [#1007](https://github.com/LandOfTheRair/landoftherair/issues/1007) TypeError: Cannot read property 'totalStats' of null
+- [#1003](https://github.com/LandOfTheRair/landoftherair/issues/1003) Using macros to cast on others doesn't work now
+- [#998](https://github.com/LandOfTheRair/landoftherair/issues/998) TypeError: Cannot read property 'icon' of undefined
+- [#996](https://github.com/LandOfTheRair/landoftherair/issues/996) global chat shows up multiple times in game, sometimes
+- [#988](https://github.com/LandOfTheRair/landoftherair/issues/988) sell all dropdown does not stay open on click
+- [#987](https://github.com/LandOfTheRair/landoftherair/issues/987) TypeError: Cannot read property 'getImage' of null
+- [#985](https://github.com/LandOfTheRair/landoftherair/issues/985) TypeError: Cannot read property 'readyState' of undefined
+- [#983](https://github.com/LandOfTheRair/landoftherair/issues/983) TypeError: Cannot read property '_party' of null
+- [#981](https://github.com/LandOfTheRair/landoftherair/issues/981) TypeError: Cannot read property 'partyName' of null
+- [#971](https://github.com/LandOfTheRair/landoftherair/issues/971) TypeError: Cannot read property 'map' of null
+
+---
+
 ## v0.2.31 (29/09/2018)
 
 #### Enhancements
@@ -21,7 +53,6 @@
 - [#969](https://github.com/LandOfTheRair/landoftherair/issues/969) TypeError: Cannot read property 'calcSkillLevel' of null
 - [#968](https://github.com/LandOfTheRair/landoftherair/issues/968) some corners are still visually incorrect
 - [#962](https://github.com/LandOfTheRair/landoftherair/issues/962) poison/disease damage does not show up in combat log
-- [#958](https://github.com/LandOfTheRair/landoftherair/issues/958) TypeError: Cannot read property 'start' of undefined
 - [#956](https://github.com/LandOfTheRair/landoftherair/issues/956) darkness is visible even on tiles you can't normally see
 - [#953](https://github.com/LandOfTheRair/landoftherair/issues/953) using truesight then changing maps does not re-start truesight calculations
 - [#952](https://github.com/LandOfTheRair/landoftherair/issues/952) shift+key macros don't work

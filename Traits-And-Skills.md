@@ -29,7 +29,7 @@ Disguise | Blend in with enemies. Cost: 100 HP
 Dispel | Remove a buff from a target. Cost: 25 MP
 Drain | Drain health from a single target. Cost: 10 MP
 Eagle Eye | See through the trees and to the depths of the waters. Cost: 50 HP
-Energy Wave | Cast an area energy effect from your location (5x5). Cost: 45 MP
+Energy Wave | Cast an area energy effect from your location (3x3). Cost: 45 MP
 Find Familiar | Summon a familiar. Channel: 5s. Cost: 100 MP
 Fire Mist | Cast an area fire effect on a target (3x3). Allows directional targeting. Cost: 35 MP
 Firethorns | Physical attackers take fire damage. Cost: 100 MP
@@ -50,6 +50,7 @@ Magic Bolt | Inflict energy damage on a single target. Cost: 10 MP
 Magic Missile | Inflict energy damage on a single target. Cost: 5 MP
 Magic Shield | Negate some physical damage. Cost: 100 MP
 Mass Teleport | Teleport those on your tile to a previously-memorized location. Cost: 100% MP
+Multi Shot | Shoot multiple arrows at your enemy. Cost: 10 HP
 Multistrike | Attack multiple creatures on your tile. Requires weapon skill 13.
 Parry Stance | Become more defensive, but lose offensive power. You also taunt foes. Requires weapon skill 10.
 Poison | Inflict a deadly poison on your target. Cost: 15 MP
@@ -154,6 +155,7 @@ Shadow Ranger | Thief | Do *10/30*% more damage while hidden.
 Shadow Sheath | Thief | Your weapons are *2/6*% easier to conceal.
 Shadow Swap | Thief | Swap places with your shadow in combat *2/6*% more frequently.
 Stronger Traps | Thief | Your traps deal more damage.
+Triple Shot | Thief | Your MultiShot spell will shoot *1/3* more shots.
 Wider Traps | Thief | Your area of effect traps are wider by *1/1* tile.
 Boosted Boost | Warrior | Boost adds +*1/3* more to each stat boosted.
 Brass Knuckles | Warrior | Your open-hand fist attacks gain a +*1/3* tier bonus.
