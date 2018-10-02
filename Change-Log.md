@@ -1,5 +1,32 @@
 # Changelog
 
+## v0.2.33 (02/10/2018)
+
+#### Enhancements
+
+- [#1025](https://github.com/LandOfTheRair/landoftherair/issues/1025) thieves should gain skill when successfully lockpicking
+- [#1022](https://github.com/LandOfTheRair/landoftherair/issues/1022) Lower mitigation armor should add a dodge bonus
+
+#### Balance Adjustments
+
+- [#1024](https://github.com/LandOfTheRair/landoftherair/issues/1024) level restrictions on +x/x quests
+
+#### New Content
+
+- [#1020](https://github.com/LandOfTheRair/landoftherair/issues/1020) New sub npc: binder
+- [#1019](https://github.com/LandOfTheRair/landoftherair/issues/1019) New Halloween item: moon boots
+- [#1018](https://github.com/LandOfTheRair/landoftherair/issues/1018) new healer trait: searing purification
+- [#994](https://github.com/LandOfTheRair/landoftherair/issues/994) Healer Tradeskill: Runewriting
+
+#### Bug Fixes
+
+- [#1027](https://github.com/LandOfTheRair/landoftherair/issues/1027) TypeError: Cannot read property 'name' of null
+- [#1026](https://github.com/LandOfTheRair/landoftherair/issues/1026) TypeError: Cannot read property 'removeAgro' of undefined
+- [#1023](https://github.com/LandOfTheRair/landoftherair/issues/1023) ReferenceError: CrazedTonwinAIBehavior is not defined
+- [#1017](https://github.com/LandOfTheRair/landoftherair/issues/1017) TypeError: Cannot read property 'readyState' of undefined
+
+---
+
 ## v0.2.32 (01/10/2018)
 
 #### Enhancements

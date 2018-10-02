@@ -107,6 +107,7 @@ Nature Spirit | Healer | Unlock the ability to critically debuff your enemies, g
 Necrotic Focus | Healer | Deal *10/30*% more necrotic damage.
 Party Health Regeneration | - | Increase the health regeneration of your party by +*2/6*.
 Regenerative Refrain | Healer | Your Regen spell will have a bonus heal when it fades.
+Searing Purification | Healer | Your HolyFire spell will cause the target to lose 2% MP and take fire damage for 5 seconds.
 Stronger Snare | Healer | Your Snare spell more effectively slows down the target.
 Totem Specialty | Healer | Spells cost *2/6*% less to cast while holding a totem in your right hand.
 Bladed Wands | Mage | You treat wands as longswords at tier + 3 for the purposes of combat calculations.
