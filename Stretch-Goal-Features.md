@@ -83,6 +83,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 ## Future Holiday Ideas
 
 - Halloween
+  - costumist which gives a buff that changes sprite
   - Some sort of boss fight
   - Use the Witch for some brewing of some sort
   - Per max: You should make a the evil dead questline.... you have to protect these commoners from an evil and lead them across an area, when you lose one it turns into a blood thirsty demon zombie that is like a mini lair. If you don't move fast enough the thing chasing you catches up and kills them all, turning them all and you lose the quest and die a horrific death. 
