@@ -68,7 +68,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - portable tradeskill utilities? buy them for home instance?
   - consumables to summon temporary alchemist, zarn, shop, etc
   - home instance nodes to farm daily
-  - +100% item find for 6 hours (200silver)
   - purchase more max teleports per character?
   - RNG box that might contain temp alchemist, trade skill, etc (buy a key to open it)
   - Regen Rock, buy for 100s or find randomly in the world
