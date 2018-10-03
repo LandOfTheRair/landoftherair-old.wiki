@@ -1,6 +1,7 @@
 Whenever we host an event, of course we want to give away prizes. So, this page exists for me to brainstorm what can be given away as prizes.
 
 * 100-1000oz healing potions. Obviously very useful.
+* Infinite use bottles.
 * 10+oz stat pots. Good if you're lacking in stats.
 * Large piles of ammo (8000+)
 * Custom gems. Possible effects include adding skills, good stats, or more.
