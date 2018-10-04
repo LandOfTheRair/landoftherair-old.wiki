@@ -6,6 +6,7 @@ First and foremost, any money earned by the game will be put back into it. Here 
 * rair.land domain: 3$ / mo
 * database: 15$ / mo
 * error logging: free
+* analytics platform: free
 
 # Desired
 
@@ -13,4 +14,4 @@ First and foremost, any money earned by the game will be put back into it. Here 
 * rair.land domain: 3$ / mo
 * database: 15$ / mo
 * error logging: free (hopefully this will not need to be upgraded!)
-* analytics platform: 5$ / mo (this will help me track and understand player patterns like boss kills, skill usage, and more)
+* analytics platform: free
