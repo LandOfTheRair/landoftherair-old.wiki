@@ -7,12 +7,14 @@ Interested in creating new maps? There's a silver bounty on each of these maps -
 
 Near the renegade camp, there exists another path further into the forest. Trekking deeper through the forest, players will come across a small city, roughly the size of Rylt, but filled instead with renegades and their kin. The town npcs would be replaced with lairs of that npc (thief trainer = thief lair). No real need to add puzzles, but there could be quests to return some renegade gear to someone for a reward. Maybe he takes a sackful of renegade gear and gives gold. If so, he should be hidden very well.
 
-# Frozen Tower
+# Frozen Tower / Crypts
 
 * Reward: 3000 Silver
 * Player Level: 25-50
 
-Inspired by the Undead City of Cobrahn (c/o Kingdom of Drakkar), this would be an area that would provide slightly better loot depending on the floor you're on (there would be 5 floors). The theme would be frozen creatures, probably frozen undead types. Should probably also include giants. Gear would be a hodgepodge, including rare item drops from each of the specific creatures at each specific floor. Possibly also, it could be a small, self-contained city in the tower. Quests and puzzles are nice.
+Inspired by the Undead City of Cobrahn (c/o Kingdom of Drakkar), this would be an area that would provide slightly better loot depending on the floor you're on (there would be 5 floors). The theme would be frozen creatures, probably frozen undead types. Should probably also include giants. Gear would be a hodgepodge, including rare item drops from each of the specific creatures at each specific floor. Possibly also, it could be a small, self-contained city in the tower. Quests and puzzles are nice. 
+
+Could also be a crypt.
 
 # Yzalt Catacombs
 
