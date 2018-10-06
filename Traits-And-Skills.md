@@ -4,6 +4,7 @@ Skill Name | Description
 ---------- | -----------
 Absorption | Absorb all types of magic. Cost: 100 MP
 Afflict | Inflict necrotic damage on a single target. Cost: 10 MP
+Aid | Increase the targets DEX and offensive combat rating. Cost: 50 MP
 Antidote | Cure poison on a single target. Cost: 10 MP
 Apply | Apply a bottle's effects from your left hand onto your weapon strikes.
 Asper | Drain mana from a single target. Cost: 10 MP
@@ -90,6 +91,7 @@ Careful Touch | - | Decrease the damage your items take by *10/30*%.
 Death Grip | - | Decrease your chance of dropping items on death by *5/15*%.
 Natural Armor | - | Harden your skin, increasing your natural armor class by *2/6*.
 Slow Digestion | - | Digest food *20/60*% more slowly.
+Sweet Tooth | - | Gain *3/9* more HP/MP regen but lose *2/6* AC per food item.
 Calm Mind | Healer | Gain +*2/6* to your mana regeneration.
 Crippling Poison | Healer | Your Poison spell will also lower the attack and defense of the afflicted target.
 Debilitating Disease | Healer | Your Disease spell will also lower the CON, WIL, and accuracy of the afflicted target.

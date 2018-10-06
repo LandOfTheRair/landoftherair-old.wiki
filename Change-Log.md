@@ -1,5 +1,36 @@
 # Changelog
 
+## v0.2.34 (06/10/2018)
+
+#### Enhancements
+
+- [#1056](https://github.com/LandOfTheRair/landoftherair/issues/1056) click XP bar to show %
+- [#1053](https://github.com/LandOfTheRair/landoftherair/issues/1053) treasure autotiling
+- [#1052](https://github.com/LandOfTheRair/landoftherair/issues/1052) rework trait scroll for halloween into "Sweet Tooth"
+- [#1028](https://github.com/LandOfTheRair/landoftherair/issues/1028) Runewritten Arrows
+
+#### Balance Adjustments
+
+- [#1058](https://github.com/LandOfTheRair/landoftherair/issues/1058) convert holyfire to a single-tile AoE
+- [#1048](https://github.com/LandOfTheRair/landoftherair/issues/1048) make vitalessence fade 50% faster but have 25% more buff
+
+#### New Content
+
+- [#1051](https://github.com/LandOfTheRair/landoftherair/issues/1051) healer aid spell
+- [#1033](https://github.com/LandOfTheRair/landoftherair/issues/1033) alchemy to create stat pots
+
+#### Bug Fixes
+
+- [#1047](https://github.com/LandOfTheRair/landoftherair/issues/1047) energywave does not work while blind
+- [#1046](https://github.com/LandOfTheRair/landoftherair/issues/1046) stealthed creatures still have a visible box even if you can't see them
+- [#1042](https://github.com/LandOfTheRair/landoftherair/issues/1042) TypeError: Cannot read property 'sack' of null
+- [#1041](https://github.com/LandOfTheRair/landoftherair/issues/1041) Error: WebSocket is not open: readyState 2 (CLOSING)
+- [#1040](https://github.com/LandOfTheRair/landoftherair/issues/1040) TypeError: Cannot read property 'stop' of null
+- [#1038](https://github.com/LandOfTheRair/landoftherair/issues/1038) Error: Uncaught (in promise): overlay
+- [#1037](https://github.com/LandOfTheRair/landoftherair/issues/1037) TypeError: Cannot read property 'stop' of null
+
+---
+
 ## v0.2.33 (02/10/2018)
 
 #### Enhancements
