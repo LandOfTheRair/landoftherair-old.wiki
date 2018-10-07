@@ -79,6 +79,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 ## Future Holiday Ideas
 
 - Halloween
+  - unlock old halloween gear (make it enchantable or upgradeable via new quests)
   - costumist which gives a buff that changes sprite
   - Some sort of boss fight
   - Use the Witch for some brewing of some sort
