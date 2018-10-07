@@ -85,7 +85,8 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - Use the Witch for some brewing of some sort
   - upgrade shield from 10AC to 40AC through a series of quests. the quests increase the enchant level so it can't be otherwise messed with.
   - Per max: You should make a the evil dead questline.... you have to protect these commoners from an evil and lead them across an area, when you lose one it turns into a blood thirsty demon zombie that is like a mini lair. If you don't move fast enough the thing chasing you catches up and kills them all, turning them all and you lose the quest and die a horrific death. 
-
+- Thanksgiving
+   - pilgrim rep grind? 
 ## Chopping Block
 
 These ideas are on the chopping block, and will probably not be happening (but are kept here until a firm decision is made):
