@@ -1,5 +1,34 @@
 # Changelog
 
+## v0.2.35 (08/10/2018)
+
+#### Enhancements
+
+- [#1074](https://github.com/LandOfTheRair/landoftherair/issues/1074) change health/mana pot graphic to red/blue liquid flask
+- [#1070](https://github.com/LandOfTheRair/landoftherair/issues/1070) perf improvement: spawner spawning on map load
+- [#1032](https://github.com/LandOfTheRair/landoftherair/issues/1032) place/take macros
+
+#### Balance Adjustments
+
+- [#1073](https://github.com/LandOfTheRair/landoftherair/issues/1073) thief primary cast stat should be dex
+- [#1069](https://github.com/LandOfTheRair/landoftherair/issues/1069) add AC to mines helms
+- [#1068](https://github.com/LandOfTheRair/landoftherair/issues/1068) holyfire change: alignment based damage
+
+#### Bug Fixes
+
+- [#1071](https://github.com/LandOfTheRair/landoftherair/issues/1071) TypeError: Cannot read property 'getPartyByName' of undefined
+- [#1067](https://github.com/LandOfTheRair/landoftherair/issues/1067) TypeError: Cannot read property 'removeAgro' of undefined
+- [#1066](https://github.com/LandOfTheRair/landoftherair/issues/1066) ounces are not shown in market board for bottles
+- [#1065](https://github.com/LandOfTheRair/landoftherair/issues/1065) ounces are not tracked correctly by market board
+- [#1064](https://github.com/LandOfTheRair/landoftherair/issues/1064) TypeError: Cannot read property 'baseClass' of null
+- [#1063](https://github.com/LandOfTheRair/landoftherair/issues/1063) totemspecialty is not working correctly
+- [#1062](https://github.com/LandOfTheRair/landoftherair/issues/1062) TypeError: Cannot read property 'width' of undefined
+- [#1061](https://github.com/LandOfTheRair/landoftherair/issues/1061) TypeError: this.goldGroup.destroy is not a function
+- [#1060](https://github.com/LandOfTheRair/landoftherair/issues/1060) parties sometimes break when changing map
+- [#1049](https://github.com/LandOfTheRair/landoftherair/issues/1049) Not seeing who you kill should say "someone"
+
+---
+
 ## v0.2.34 (06/10/2018)
 
 #### Enhancements

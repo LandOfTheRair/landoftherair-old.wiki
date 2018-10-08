@@ -39,7 +39,7 @@ Glacier Stance | Become more defensive, increasing your physical defensive capab
 Hail | Inflict ice damage on a single target. Cost: 20 MP
 Haste | Act twice as fast. Cost: 200 MP
 Holy Aura | Become invulnerable to damage for a short period of time. Cost: 75 MP
-Holy Fire | Inflict fire damage on a single target. Cost: 15 MP
+Holy Fire | Inflict fire damage on a single tile. Cost: 30 MP
 Ice Mist | Cast an area ice effect on a target (3x3). Allows directional targeting. Cost: 35 MP
 Identify | Identify the attributes of the item in your right hand. Cost: 15 MP
 Imbue Energy | Augment physical attacks to do bonus energy damage. Cost: 100 MP
