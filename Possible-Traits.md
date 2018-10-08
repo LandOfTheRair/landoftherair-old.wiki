@@ -50,7 +50,7 @@ The Shaman would use totems, dropped on the ground. Totems are independent const
 The Berserker would be able to berserk, going wild and jumping around while killing stuff.
 
 ## Thief
-???
+The Shadow Archer would get expanded utility from bows.
 
 ## Mage
 The Evoker is a summoner of sorts, able to call several monsters to its aid. Possibly it could conjure multiple monsters at a time. Doing this would mean moving the traits from Battlemage and making more Battlemage traits.
