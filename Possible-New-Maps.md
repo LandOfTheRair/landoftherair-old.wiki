@@ -17,6 +17,7 @@ Inspired by the Undead City of Cobrahn (c/o Kingdom of Drakkar), this would be a
 Could also be a crypt.
 
 # Yzalt Catacombs
+[this map is in progress]
 
 * Reward: 3000 Silver
 * Player Level: 10-35
