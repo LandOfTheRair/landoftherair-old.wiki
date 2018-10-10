@@ -1,5 +1,31 @@
 # Changelog
 
+## v0.2.36 (10/10/2018)
+
+#### Enhancements
+
+- [#1078](https://github.com/LandOfTheRair/landoftherair/issues/1078) Gain levels and skills on Undecided
+
+#### Balance Adjustments
+
+- [#1083](https://github.com/LandOfTheRair/landoftherair/issues/1083) volcano/glacier stance changes
+
+#### New Content
+
+- [#1086](https://github.com/LandOfTheRair/landoftherair/issues/1086) add mines kill quests
+- [#1085](https://github.com/LandOfTheRair/landoftherair/issues/1085) add tower kill quests
+- [#1084](https://github.com/LandOfTheRair/landoftherair/issues/1084) add maze kill quests
+
+#### Bug Fixes
+
+- [#1082](https://github.com/LandOfTheRair/landoftherair/issues/1082) friendlyfire targeting is not working correctly on red tags
+- [#1081](https://github.com/LandOfTheRair/landoftherair/issues/1081) TypeError: Cannot read property 'createBufferSource' of null
+- [#1080](https://github.com/LandOfTheRair/landoftherair/issues/1080) Daily quests don't actually reward silver 
+- [#1077](https://github.com/LandOfTheRair/landoftherair/issues/1077) TypeError: Cannot read property 'cleanup' of undefined
+- [#1076](https://github.com/LandOfTheRair/landoftherair/issues/1076) loading in and getting bombarded with visual effects might kick you out
+
+---
+
 ## v0.2.35 (08/10/2018)
 
 #### Enhancements

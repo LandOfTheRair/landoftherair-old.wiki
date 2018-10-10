@@ -35,7 +35,7 @@ Find Familiar | Summon a familiar. Channel: 5s. Cost: 100 MP
 Fire Mist | Cast an area fire effect on a target (3x3). Allows directional targeting. Cost: 35 MP
 Firethorns | Physical attackers take fire damage. Cost: 100 MP
 Frostspikes | Physical attackers take ice damage. Cost: 100 MP
-Glacier Stance | Become more defensive, increasing your physical defensive capabilities, ice resistance, and doing ice damage on hit.
+Glacier Stance | Become more defensive, increasing your physical defensive capabilities, ice resistance, and doing ice damage on physical hit.
 Hail | Inflict ice damage on a single target. Cost: 20 MP
 Haste | Act twice as fast. Cost: 200 MP
 Holy Aura | Become invulnerable to damage for a short period of time. Cost: 75 MP
@@ -51,7 +51,7 @@ Magic Bolt | Inflict energy damage on a single target. Cost: 10 MP
 Magic Missile | Inflict energy damage on a single target. Cost: 5 MP
 Magic Shield | Negate some physical damage. Cost: 100 MP
 Mass Teleport | Teleport those on your tile to a previously-memorized location. Cost: 100% MP
-Multi Shot | Shoot multiple arrows at your enemy. Cost: 10 HP
+Multi Shot | Shoot multiple arrows at your enemy. Cost: Arrows
 Multistrike | Attack multiple creatures on your tile. Requires weapon skill 13.
 Parry Stance | Become more defensive, but lose offensive power. You also taunt foes. Requires weapon skill 10.
 Poison | Inflict a deadly poison on your target. Cost: 15 MP
@@ -81,7 +81,7 @@ Transmute | Convert the items on your current tile into gold. Allows directional
 True Sight | See hidden walls and other hidden features. Cost: 25 MP
 Vision | Cure blindness on a single target. Cost: 10 MP
 Vital Essence | Boost maximum vitality and armor for a single target. Cost: 200 MP
-Volcano Stance | Become more offensive, increasing your physical offensive capabilities, your fire resistance, and doing fire damage on hit.
+Volcano Stance | Become more offensive, increasing your physical offensive capabilities, your fire resistance, and doing fire damage on physical hits.
 Vortex | Create a vortex which sucks in nearby items. Cost: 100 MP
 Wellspring | Create a bottle of holy water. Cost: 25 MP
 # Traits
@@ -126,7 +126,7 @@ Fire Mist Widen | Mage | Your Fire Mist spell range is widened by *1/1* tile.
 Forged Fire | Mage | Your fire spells burn the opponent more quickly.
 Friendly Fire | Mage | Your fire and ice spells have a +*10/30*% chance of not hitting allied creatures.
 Frosted Touch | Mage | Your ice spells freeze the opponent more quickly.
-Glacier Stance Improved | Mage | Do *10/30*% more ice damage (while resisting that much more ice damage) while in Glacier stance.
+Glacier Stance Improved | Mage | Do *10/30*% more ice damage per physical hit (while resisting that much more ice damage) while in Glacier stance.
 Ice Mist Widen | Mage | Your Ice Mist spell range is widened by *1/1* tile.
 Lighten Armor | Mage | Your armor no longer hinders your spellcasting.
 Lingering Asper | Mage | Your Asper spell also leaves a 3 round EoT that continues to drain the target MP.
@@ -136,7 +136,7 @@ Mana Pool | Mage | Gain +*10/30* additional mana.
 Party Mana Regeneration | - | Increase the mana regeneration of your party by +*2/6*.
 Strong Mind | Mage | Add *100/100*% of your INT to your STR in melee combat.
 Thermal Barrier | Mage | Your fire and ice protection spells are enhanced by +*20/60*%.
-Volcano Stance Improved | Mage | Do *10/30*% more fire damage (while resisting that much more fire damage) while in Volcano stance.
+Volcano Stance Improved | Mage | Do *10/30*% more fire damage per physical hit (while resisting that much more fire damage) while in Volcano stance.
 Wand Specialty | Mage | Spells cost *2/6*% less to cast while holding a wand in your right hand.
 Advanced Traps | Thief | You can buy advanced traps from the thief vendors.
 Better Backstab | Thief | Increase your backstab damage multiplier by *1/3*.
