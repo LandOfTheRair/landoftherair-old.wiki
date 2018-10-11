@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.2.37 (11/10/2018)
+
+#### Enhancements
+
+- [#1050](https://github.com/LandOfTheRair/landoftherair/issues/1050) thanksgiving event
+
+#### Balance Adjustments
+
+- [#1096](https://github.com/LandOfTheRair/landoftherair/issues/1096) findfamiliar pets need an HP boost
+
+#### Bug Fixes
+
+- [#1098](https://github.com/LandOfTheRair/landoftherair/issues/1098) npc special attacks that say their name should use %0 and %1
+- [#1097](https://github.com/LandOfTheRair/landoftherair/issues/1097) shadow clones does not work correctly
+- [#1093](https://github.com/LandOfTheRair/landoftherair/issues/1093) Instance lag
+- [#1092](https://github.com/LandOfTheRair/landoftherair/issues/1092) friendlyfire aoe spells do not hit plain red tagged creatures unless they agro to you (forest creatures)
+- [#1091](https://github.com/LandOfTheRair/landoftherair/issues/1091) parties do not always transfer between maps correctly
+- [#1088](https://github.com/LandOfTheRair/landoftherair/issues/1088) using DoTs on too many enemies causes bad visual effect lag
+
+---
+
 ## v0.2.36 (10/10/2018)
 
 #### Enhancements
