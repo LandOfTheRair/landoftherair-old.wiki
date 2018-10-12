@@ -15,3 +15,7 @@ Some possibilities include:
 * Restricting macros to be 1 tall
 * Making the status and cmd area be static
 * Less options
+
+Some changes need to be made:
+
+* CSS animation checks will need to happen for situations like the Floating Boxes (hack in place prevents creation of them)
