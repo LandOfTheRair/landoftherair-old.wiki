@@ -54,6 +54,7 @@ Mass Teleport | Teleport those on your tile to a previously-memorized location. 
 Multi Shot | Shoot multiple arrows at your enemy. Cost: Arrows
 Multistrike | Attack multiple creatures on your tile. Requires weapon skill 13.
 Parry Stance | Become more defensive, but lose offensive power. You also taunt foes. Requires weapon skill 10.
+Plague | Inflict a deadly plague on your target. Cost: 15 MP
 Poison | Inflict a deadly poison on your target. Cost: 15 MP
 Powerword Bar Fire | Shield fire damage for your party. Cost: 30 MP / target
 Powerword Bar Frost | Shield frost damage for your party. Cost: 30 MP / target
@@ -79,6 +80,7 @@ Teleport | Teleport to a previously-memorized location. Cost: 50% MP
 Thruststrike | Charge towards an enemy, attacking with the item in your right hand. Deals more damage than Charge.
 Transmute | Convert the items on your current tile into gold. Allows directional targeting. Cost: 15 MP
 True Sight | See hidden walls and other hidden features. Cost: 25 MP
+Venom | Inflict a deadly venom on your target. Cost: 30 MP
 Vision | Cure blindness on a single target. Cost: 10 MP
 Vital Essence | Boost maximum vitality and armor for a single target. Cost: 200 MP
 Volcano Stance | Become more offensive, increasing your physical offensive capabilities, your fire resistance, and doing fire damage on physical hits.
@@ -90,10 +92,11 @@ Trait Name | Trait Class | Description
 Careful Touch | - | Decrease the damage your items take by *10/30*%.
 Death Grip | - | Decrease your chance of dropping items on death by *5/15*%.
 Natural Armor | - | Harden your skin, increasing your natural armor class by *2/6*.
+Shadow Stepper | - | Gain *15/45*% more stealth.
 Slow Digestion | - | Digest food *20/60*% more slowly.
 Sweet Tooth | - | Gain *3/9* more HP/MP regen but lose *2/6* AC per food item.
 Calm Mind | Healer | Gain +*2/6* to your mana regeneration.
-Crippling Poison | Healer | Your Poison spell will also lower the attack and defense of the afflicted target.
+Crippling Plague | Healer | Your Plague spell will also lower the attack and defense of the afflicted target.
 Debilitating Disease | Healer | Your Disease spell will also lower the CON, WIL, and accuracy of the afflicted target.
 Effective Supporter | Healer | Your support spells last *10/30*% longer.
 Find Familiar Light | Healer | You can now summon a light spirit, which heals allies.
@@ -143,7 +146,7 @@ Better Backstab | Thief | Increase your backstab damage multiplier by *1/3*.
 Corrosive Poison | Thief | Your Poison spell will also lower the mitigation of the afflicted target.
 Darker Shadows | Thief | The shadows around you are *2/6*% darker.
 Darkness Widen | Thief | Your Darkness spell range is widened by *1/1* tile.
-Degenerative Disease | Thief | Your Disease spell will also lower the perception of the afflicted target.
+Degenerative Venom | Thief | Your Venom spell will also lower the perception of the afflicted target.
 Double Stealing | Thief | You will use both hands when stealing, if possible.
 Enhanced Applications | Thief | Your applications last *60/180* seconds longer.
 Lockpick Specialty | Thief | Your lockpicking ability is increased by +*1/3* skill(s).

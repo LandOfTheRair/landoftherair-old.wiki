@@ -1,14 +1,42 @@
 # Changelog
 
+## v0.2.38 (13/10/2018)
+
+#### Balance Adjustments
+
+- [#1112](https://github.com/LandOfTheRair/landoftherair/issues/1112) Rework robe item stealth into a trait
+- [#1103](https://github.com/LandOfTheRair/landoftherair/issues/1103) allow for traps to stack x5 and x10 in risan
+- [#1099](https://github.com/LandOfTheRair/landoftherair/issues/1099) healer/thief DoT changes
+
+#### New Content
+
+- [#1111](https://github.com/LandOfTheRair/landoftherair/issues/1111) quest to boost crypt thing sash stat
+
+#### Bug Fixes
+
+- [#1116](https://github.com/LandOfTheRair/landoftherair/issues/1116) Zombies don't attack normal enemies
+- [#1114](https://github.com/LandOfTheRair/landoftherair/issues/1114) TypeError: Cannot destructure property `spawnLoc` of 'undefined' or 'null'.
+- [#1113](https://github.com/LandOfTheRair/landoftherair/issues/1113) TypeError: Cannot destructure property `spawnLoc` of 'undefined' or 'null'.
+- [#1110](https://github.com/LandOfTheRair/landoftherair/issues/1110) TypeError: Cannot read property 'tradeSkillContainers' of null
+- [#1108](https://github.com/LandOfTheRair/landoftherair/issues/1108) TypeError: this.el is undefined
+- [#1106](https://github.com/LandOfTheRair/landoftherair/issues/1106) TypeError: this.el.animate is not a function. (In 'this.el.animate([{transform:"translateY(0px)"},{transform:"translateY(-548px)"}],{duration:7e3})', 'this.el.animate' is undefined)
+- [#1105](https://github.com/LandOfTheRair/landoftherair/issues/1105) TypeError: Cannot read property 'tradeSkillContainers' of null
+- [#1104](https://github.com/LandOfTheRair/landoftherair/issues/1104) export/import macro group size incorrect
+- [#1102](https://github.com/LandOfTheRair/landoftherair/issues/1102) TypeError: Cannot read property 'tradeSkillContainers' of null
+- [#1101](https://github.com/LandOfTheRair/landoftherair/issues/1101) TypeError: e is undefined
+- [#1100](https://github.com/LandOfTheRair/landoftherair/issues/1100) TypeError: e is undefined
+
+---
+
 ## v0.2.37 (11/10/2018)
-
-#### Enhancements
-
-- [#1050](https://github.com/LandOfTheRair/landoftherair/issues/1050) thanksgiving event
 
 #### Balance Adjustments
 
 - [#1096](https://github.com/LandOfTheRair/landoftherair/issues/1096) findfamiliar pets need an HP boost
+
+#### New Content
+
+- [#1050](https://github.com/LandOfTheRair/landoftherair/issues/1050) thanksgiving event
 
 #### Bug Fixes
 
