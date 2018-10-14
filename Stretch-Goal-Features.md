@@ -75,7 +75,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - trinket slot - the last equipment slot. can't be encrusted, enhanced, enchanted, etc. trinkets will be time consuming to get - something like finding a deck of cards throughout a whole region ("Ace of Antania" etc). this will also be where the "sanctified gems" will be equipped
 - guild halls - Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one.
 - carrying corpses between maps (doable: will require tanners having a max skin level, npc corpses detaching immediately and not rotting in hand [and just decaying like normal], and players will be force-teleported between maps. will require some kerjiggery to not respawn the player when changing maps)
-- discord RPC (show current map, player)
 
 ## Future Holiday Ideas
 
