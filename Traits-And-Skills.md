@@ -23,6 +23,7 @@ Conjure Healing | Create a bottle of bound healing water. Cost: 25 MP
 Cure | Heal a single target. Cost: 5 MP
 Dark Vision | See in the darkness. Cost: 25 MP
 Darkness | Drop an area darkness effect on the target (3x3). Allows directional targeting. Cost: 25 MP
+Daze | Attempt to daze a single target. Cost: 50 MP
 Debilitate | Increase your targets vulnerability to backstabs. Cost: 100 HP
 Disarm | Disarm a trap on an adjacent tile.
 Disease | Inflict a deadly disease on your target. Cost: 30 MP
@@ -96,6 +97,7 @@ Shadow Stepper | - | Gain *15/45*% more stealth.
 Slow Digestion | - | Digest food *20/60*% more slowly.
 Sweet Tooth | - | Gain *3/9* more HP/MP regen but lose *2/6* AC per food item.
 Calm Mind | Healer | Gain +*2/6* to your mana regeneration.
+Contagious Plague | Healer | Your Plague spell will spread to a nearby target not suffering from Plague once every 3s.
 Crippling Plague | Healer | Your Plague spell will also lower the attack and defense of the afflicted target.
 Debilitating Disease | Healer | Your Disease spell will also lower the CON, WIL, and accuracy of the afflicted target.
 Effective Supporter | Healer | Your support spells last *10/30*% longer.

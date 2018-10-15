@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.2.39 (15/10/2018)
+
+#### Enhancements
+
+- [#1118](https://github.com/LandOfTheRair/landoftherair/issues/1118) send player update for ui when doing a succor
+- [#1117](https://github.com/LandOfTheRair/landoftherair/issues/1117) new ui interaction: drink from ground
+
+#### New Content
+
+- [#1126](https://github.com/LandOfTheRair/landoftherair/issues/1126) Distraction kill quest should reward faction for mines
+- [#1125](https://github.com/LandOfTheRair/landoftherair/issues/1125) new healer spell: daze
+- [#1120](https://github.com/LandOfTheRair/landoftherair/issues/1120) ContagiousPlague trait
+
+#### Bug Fixes
+
+- [#1128](https://github.com/LandOfTheRair/landoftherair/issues/1128) when dragging windows, text should not be selected in every window dragged across
+- [#1127](https://github.com/LandOfTheRair/landoftherair/issues/1127) TypeError: Cannot read property 'buyback' of null
+- [#1124](https://github.com/LandOfTheRair/landoftherair/issues/1124) locker tooltips are in the top left corner
+- [#1119](https://github.com/LandOfTheRair/landoftherair/issues/1119) TypeError: Cannot set property 'x' of null
+
+---
+
 ## v0.2.38 (13/10/2018)
 
 #### Balance Adjustments
