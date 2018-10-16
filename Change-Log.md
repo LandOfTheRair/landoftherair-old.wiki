@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.2.40 (16/10/2018)
+
+#### Enhancements
+
+- [#1135](https://github.com/LandOfTheRair/landoftherair/issues/1135) Add extra warning if you don't have enough mp for a skill and try to buy it in the tree
+- [#1134](https://github.com/LandOfTheRair/landoftherair/issues/1134) Staves should boost familiar attributes
+- [#1132](https://github.com/LandOfTheRair/landoftherair/issues/1132) Pets should leash to owner and always be in range 
+- [#1131](https://github.com/LandOfTheRair/landoftherair/issues/1131) Pets should follow owner if they have no target 
+- [#1130](https://github.com/LandOfTheRair/landoftherair/issues/1130) When learning a spell the game should offer to add it to your macro bar
+- [#1129](https://github.com/LandOfTheRair/landoftherair/issues/1129) Mages and healers should learn their first spell automatically
+
+#### Bug Fixes
+
+- [#1136](https://github.com/LandOfTheRair/landoftherair/issues/1136) effect tooltip flickers
+
+---
+
 ## v0.2.39 (15/10/2018)
 
 #### Enhancements

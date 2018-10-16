@@ -93,6 +93,8 @@ Trait Name | Trait Class | Description
 Careful Touch | - | Decrease the damage your items take by *10/30*%.
 Death Grip | - | Decrease your chance of dropping items on death by *5/15*%.
 Natural Armor | - | Harden your skin, increasing your natural armor class by *2/6*.
+Familiar Fortitude | - | Familiars gain +*10/30*% HP.
+Familiar Strength | - | Familiars gain +*2/6* STR/INT/WIS.
 Shadow Stepper | - | Gain *15/45*% more stealth.
 Slow Digestion | - | Digest food *20/60*% more slowly.
 Sweet Tooth | - | Gain *3/9* more HP/MP regen but lose *2/6* AC per food item.
