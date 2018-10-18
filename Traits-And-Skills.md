@@ -125,6 +125,7 @@ Concussive Bolt | Mage | Your Magic Bolt spell will have a *5/15*% chance to stu
 Darkness Widen | Mage | Your Darkness spell range is widened by *1/1* tile.
 Drain Slash | Mage | You have a *5/15*% chance of casting Drain on your melee target when using Rift Slash.
 Energy Wave Widen | Mage | Your Energy Wave spell range is widened by *1/1* tile.
+Expanded Memory | Mage | Gain +*10/30* maximum teleport locations.
 Find Familiar Bear | Mage | You can now summon a bear, which has a lot of HP and can taunt your enemies.
 Find Familiar Chillspider | Mage | You can now summon a chillspider, which slows foes.
 Find Familiar Salamander | Mage | You can now summon a salamander, which has the ability to cast fire.

@@ -1,5 +1,34 @@
 # Changelog
 
+## v0.2.41 (18/10/2018)
+
+#### Enhancements
+
+- [#1158](https://github.com/LandOfTheRair/landoftherair/issues/1158) Make loading text emit to an observable
+- [#1155](https://github.com/LandOfTheRair/landoftherair/issues/1155) click on doors to open/close them, adjust how stairs work on click
+- [#1145](https://github.com/LandOfTheRair/landoftherair/issues/1145) batch outgoing messages to clients
+
+#### Balance Adjustments
+
+- [#1156](https://github.com/LandOfTheRair/landoftherair/issues/1156) lift tradeskill caps for a particular zone
+- [#1144](https://github.com/LandOfTheRair/landoftherair/issues/1144) Change miner hammer to do combust
+
+#### New Content
+
+- [#1157](https://github.com/LandOfTheRair/landoftherair/issues/1157) Teleport cap should be 20
+- [#1151](https://github.com/LandOfTheRair/landoftherair/issues/1151) yeti skull could grant Newbie buff (+10% XP)
+- [#1142](https://github.com/LandOfTheRair/landoftherair/issues/1142) Halloween brew recipe
+
+#### Bug Fixes
+
+- [#1152](https://github.com/LandOfTheRair/landoftherair/issues/1152) warriors and thieves should not see +mp from +mp gear
+- [#1150](https://github.com/LandOfTheRair/landoftherair/issues/1150) TypeError: Cannot read property '0' of undefined
+- [#1147](https://github.com/LandOfTheRair/landoftherair/issues/1147) TypeError: Cannot read property 'cancel' of null
+- [#1143](https://github.com/LandOfTheRair/landoftherair/issues/1143) Buff duration is broken
+- [#1141](https://github.com/LandOfTheRair/landoftherair/issues/1141) TypeError: Cannot read property 'username' of undefined
+
+---
+
 ## v0.2.40 (16/10/2018)
 
 #### Enhancements
