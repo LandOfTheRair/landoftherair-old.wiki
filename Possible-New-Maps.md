@@ -7,6 +7,13 @@ Interested in creating new maps? There's a silver bounty on each of these maps -
 
 Near the renegade camp, there exists another path further into the forest. Trekking deeper through the forest, players will come across a small city, roughly the size of Rylt, but filled instead with renegades and their kin. The town npcs would be replaced with lairs of that npc (thief trainer = thief lair). No real need to add puzzles, but there could be quests to return some renegade gear to someone for a reward. Maybe he takes a sackful of renegade gear and gives gold. If so, he should be hidden very well.
 
+# Steffen Outpost
+
+* Reward: 1500 silver
+* Player Level: 15-25
+
+A Steffen Outpost with destructible walls, the only way to get in. The Heniz are constantly assaulting.
+
 # Frozen Tower / Crypts
 [this map is in progress]
 
