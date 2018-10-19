@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.2.42 (19/10/2018)
+
+#### Enhancements
+
+- [#1163](https://github.com/LandOfTheRair/landoftherair/issues/1163) snare: prevent players from using stairs
+- [#1162](https://github.com/LandOfTheRair/landoftherair/issues/1162) send "render_ready" from server to client after sending npcs/ground
+
+#### Balance Adjustments
+
+- [#1164](https://github.com/LandOfTheRair/landoftherair/issues/1164) encrusting a gem should affect the level requirement of the item
+
+#### Bug Fixes
+
+- [#1161](https://github.com/LandOfTheRair/landoftherair/issues/1161) dying in an instance means you have to restore twice
+
+---
+
 ## v0.2.41 (18/10/2018)
 
 #### Enhancements
@@ -63,7 +80,6 @@
 
 - [#1128](https://github.com/LandOfTheRair/landoftherair/issues/1128) when dragging windows, text should not be selected in every window dragged across
 - [#1127](https://github.com/LandOfTheRair/landoftherair/issues/1127) TypeError: Cannot read property 'buyback' of null
-- [#1124](https://github.com/LandOfTheRair/landoftherair/issues/1124) locker tooltips are in the top left corner
 - [#1119](https://github.com/LandOfTheRair/landoftherair/issues/1119) TypeError: Cannot set property 'x' of null
 
 ---
