@@ -1,5 +1,36 @@
 # Changelog
 
+## v0.2.43 (22/10/2018)
+
+#### Enhancements
+
+- [#1180](https://github.com/LandOfTheRair/landoftherair/issues/1180) Remove "None" affiliation
+- [#1179](https://github.com/LandOfTheRair/landoftherair/issues/1179) attacks should be fumble-able
+- [#1174](https://github.com/LandOfTheRair/landoftherair/issues/1174) tanSkillRequired should be an option for corpses
+- [#1173](https://github.com/LandOfTheRair/landoftherair/issues/1173) Metalworking should be able to add fur to fur 
+- [#1171](https://github.com/LandOfTheRair/landoftherair/issues/1171) sub area should have all lockers available
+
+#### Balance Adjustments
+
+- [#1178](https://github.com/LandOfTheRair/landoftherair/issues/1178) Weaken hobgoblin stats and skills
+- [#1177](https://github.com/LandOfTheRair/landoftherair/issues/1177) Mp botanist quests should not work for melee classes
+- [#1175](https://github.com/LandOfTheRair/landoftherair/issues/1175) add boots and gloves to upgrade slot for metalworking
+
+#### New Content
+
+- [#1176](https://github.com/LandOfTheRair/landoftherair/issues/1176) add ether claw recipe
+
+#### Bug Fixes
+
+- [#1170](https://github.com/LandOfTheRair/landoftherair/issues/1170) receiving attacks from enemies does not always add you to their agro table (or vice versa)
+- [#1169](https://github.com/LandOfTheRair/landoftherair/issues/1169) TypeError: Cannot read property 'name' of undefined
+- [#1168](https://github.com/LandOfTheRair/landoftherair/issues/1168) TypeError: Cannot read property 'previousUpgrades' of null
+- [#1167](https://github.com/LandOfTheRair/landoftherair/issues/1167) broken claws still do full damage
+- [#1166](https://github.com/LandOfTheRair/landoftherair/issues/1166) TypeError: Cannot read property 'debugGameLogMessage' of undefined
+- [#1159](https://github.com/LandOfTheRair/landoftherair/issues/1159) hidden walls are still visible due to FoV not obscuring them properly
+
+---
+
 ## v0.2.42 (19/10/2018)
 
 #### Enhancements
