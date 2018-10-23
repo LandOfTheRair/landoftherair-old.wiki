@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.2.45 (23/10/2018)
+
+#### Balance Adjustments
+
+- [#1184](https://github.com/LandOfTheRair/landoftherair/issues/1184) make MA mitigation talent work with fur equipped
+
+#### New Content
+
+- [#1172](https://github.com/LandOfTheRair/landoftherair/issues/1172) lore scroll for recipe and gem information
+
+---
+
 ## v0.2.44 (22/10/2018)
 
 #### Enhancements
