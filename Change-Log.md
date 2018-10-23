@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.2.44 (22/10/2018)
+
+#### Enhancements
+
+- [#1183](https://github.com/LandOfTheRair/landoftherair/issues/1183) support 1/2/3 column npc box
+- [#1182](https://github.com/LandOfTheRair/landoftherair/issues/1182) support one-line status bar
+- [#1181](https://github.com/LandOfTheRair/landoftherair/issues/1181) macro bar sizing options (normal, sm, xs)
+
+---
+
 ## v0.2.43 (22/10/2018)
 
 #### Enhancements
