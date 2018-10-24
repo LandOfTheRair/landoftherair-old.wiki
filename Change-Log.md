@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.2.46 (24/10/2018)
+
+#### Enhancements
+
+- [#1187](https://github.com/LandOfTheRair/landoftherair/issues/1187) GM command to create arbitrary teleport tiles
+
+#### Balance Adjustments
+
+- [#1186](https://github.com/LandOfTheRair/landoftherair/issues/1186) Change tower healer gem to add healing power 
+- [#1079](https://github.com/LandOfTheRair/landoftherair/issues/1079) Survival/Runewriting change
+
+#### Bug Fixes
+
+- [#1185](https://github.com/LandOfTheRair/landoftherair/issues/1185) Dryads fumble too much
+
+---
+
 ## v0.2.45 (23/10/2018)
 
 #### Balance Adjustments
