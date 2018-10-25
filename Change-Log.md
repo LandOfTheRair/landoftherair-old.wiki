@@ -1,5 +1,30 @@
 # Changelog
 
+## v0.2.47 (25/10/2018)
+
+#### Enhancements
+
+- [#1195](https://github.com/LandOfTheRair/landoftherair/issues/1195) Allow for extending sub time if already subbed
+- [#1192](https://github.com/LandOfTheRair/landoftherair/issues/1192) make NPCs able to use stances
+- [#1190](https://github.com/LandOfTheRair/landoftherair/issues/1190) healer should mention RECALL in "hello" desc
+- [#1189](https://github.com/LandOfTheRair/landoftherair/issues/1189) healer should auto-revive when a player corpse is placed down
+
+#### Balance Adjustments
+
+- [#1193](https://github.com/LandOfTheRair/landoftherair/issues/1193) make wolf skill scale based on caster skill
+- [#1191](https://github.com/LandOfTheRair/landoftherair/issues/1191) make casting skill of salamander scale with caster skill
+
+#### New Content
+
+- [#1194](https://github.com/LandOfTheRair/landoftherair/issues/1194) add staff that teaches rapidpunch to pets
+- [#1188](https://github.com/LandOfTheRair/landoftherair/issues/1188) thief trait: thrown set
+
+#### Bug Fixes
+
+- [#854](https://github.com/LandOfTheRair/landoftherair/issues/854) player corpses can sometimes go invis and not appear for all players
+
+---
+
 ## v0.2.46 (24/10/2018)
 
 #### Enhancements

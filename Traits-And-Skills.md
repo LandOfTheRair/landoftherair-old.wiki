@@ -69,7 +69,7 @@ Regen | Cast a restorative aura on the target. Cost: 30 MP
 Revive | Revive a single player on your tile. Cost: 50 MP
 Rift Slash | Warp through the rift and physically attack your enemy. Cost: 10 MP
 Secondwind | Prevent losing gear on death. Cost: 250 MP
-Set | Set a trap from your hand. Traps can be purchased from thief vendors.
+Set | Set a trap from your hand. Traps can be purchased from thief vendors. Allows directional targeting.
 Shadow Clones | Summon some shadow backup to help you slaughter your foes. Cost: 300 HP
 Shadow Meld | Force a shadow to follow you and meld with it. Cost: 50 HP
 Shield | Increase your physical and magical resistance.
@@ -93,6 +93,7 @@ Trait Name | Trait Class | Description
 Careful Touch | - | Decrease the damage your items take by *10/30*%.
 Death Grip | - | Decrease your chance of dropping items on death by *5/15*%.
 Natural Armor | - | Harden your skin, increasing your natural armor class by *2/6*.
+Familiar Fists | - | Familiars gain the ability to use rapidpunch.
 Familiar Fortitude | - | Familiars gain +*10/30*% HP.
 Familiar Strength | - | Familiars gain +*2/6* STR/INT/WIS.
 Shadow Stepper | - | Gain *15/45*% more stealth.
@@ -149,7 +150,7 @@ Wand Specialty | Mage | Spells cost *2/6*% less to cast while holding a wand in 
 Advanced Traps | Thief | You can buy advanced traps from the thief vendors.
 Better Backstab | Thief | Increase your backstab damage multiplier by *1/3*.
 Corrosive Poison | Thief | Your Poison spell will also lower the mitigation of the afflicted target.
-Darker Shadows | Thief | The shadows around you are *2/6*% darker.
+Darker Shadows | Thief | Your hide stat is *2/6*% higher.
 Darkness Widen | Thief | Your Darkness spell range is widened by *1/1* tile.
 Degenerative Venom | Thief | Your Venom spell will also lower the perception of the afflicted target.
 Double Stealing | Thief | You will use both hands when stealing, if possible.
@@ -166,6 +167,7 @@ Shadow Ranger | Thief | Do *10/30*% more damage while hidden.
 Shadow Sheath | Thief | Your weapons are *2/6*% easier to conceal.
 Shadow Swap | Thief | Swap places with your shadow in combat *2/6*% more frequently.
 Stronger Traps | Thief | Your traps deal more damage.
+Thrown Traps | Thief | You can now set traps *2/6* tiles farther away.
 Triple Shot | Thief | Your MultiShot spell will shoot *1/3* more shots.
 Wider Traps | Thief | Your area of effect traps are wider by *1/1* tile.
 Boosted Boost | Warrior | Boost adds +*1/3* more to each stat boosted.
