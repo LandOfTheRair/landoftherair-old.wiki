@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.2.48 (26/10/2018)
+
+#### Enhancements
+
+- [#1201](https://github.com/LandOfTheRair/landoftherair/issues/1201) dedicate should pop up a box showing what sub trees are available
+- [#1200](https://github.com/LandOfTheRair/landoftherair/issues/1200) autoattack option
+- [#1199](https://github.com/LandOfTheRair/landoftherair/issues/1199) Remove training restrictions for levels
+
+#### New Content
+
+- [#1094](https://github.com/LandOfTheRair/landoftherair/issues/1094) add some basic SFX for combat
+
+#### Bug Fixes
+
+- [#1197](https://github.com/LandOfTheRair/landoftherair/issues/1197) right clicking a trap uses it
+- [#1124](https://github.com/LandOfTheRair/landoftherair/issues/1124) randomly, all tooltips are in the top left corner
+
+---
+
 ## v0.2.47 (25/10/2018)
 
 #### Enhancements
