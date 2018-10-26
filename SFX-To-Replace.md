@@ -20,6 +20,7 @@ Some SFX are taken from Kingdom of Drakkar, and should eventually be replaced. T
 - monster-bird
 - monster-dragon
 - monster-ghost
+- monster-goblin
 - monster-rocks
 - monster-skeleton
 - monster-turkey
