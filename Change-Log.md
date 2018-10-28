@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.2.49 (28/10/2018)
+
+#### Enhancements
+
+- [#1210](https://github.com/LandOfTheRair/landoftherair/issues/1210) allow for auto-sacking items from pick up auction house interface
+- [#1202](https://github.com/LandOfTheRair/landoftherair/issues/1202) allow for choosing character class when creating character
+
+#### New Content
+
+- [#1205](https://github.com/LandOfTheRair/landoftherair/issues/1205) GM copy target gear command
+- [#1198](https://github.com/LandOfTheRair/landoftherair/issues/1198) add item that can boost skills
+
+#### Bug Fixes
+
+- [#1208](https://github.com/LandOfTheRair/landoftherair/issues/1208) do not send sfx for every regen tick (isOvertime = no sfx)
+- [#1207](https://github.com/LandOfTheRair/landoftherair/issues/1207) TypeError: Cannot read property 'name' of undefined
+- [#1204](https://github.com/LandOfTheRair/landoftherair/issues/1204) TypeError: Cannot read property 'macro' of undefined
+- [#1075](https://github.com/LandOfTheRair/landoftherair/issues/1075) treasure sprites do not line up correctly
+
+---
+
 ## v0.2.48 (26/10/2018)
 
 #### Enhancements
