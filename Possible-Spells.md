@@ -11,8 +11,6 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - panacea [cure all afflictions on target]
 - barstun
 - magicmirror [reflect magic, maybe add a magicreflect stat?]
-- osmosis (drain mp) - Implemented as Asper
-- leech (drain hp)
 - acidsplash [armor damage]
 - telepathy (show monsters out of range, direction indicator and maybe a transparent box?)
 - disarm (debuff for disarmed, item is belted or stored on the debuff until it's over)
