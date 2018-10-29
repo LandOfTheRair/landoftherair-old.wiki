@@ -4,6 +4,8 @@ This page lists possible traits that might appear for a class in the future. Som
 
 * Chance of going invisible when attacking
 * X (33/66/100)% chance of gaining Y MP regen when you kill something
+* Ice has a chance to freeze solid: enemy is stunned when frozen instead of 50% stun
+* Frostfire: Deals 50% fire/ice damage, but 10% less damage overall
 
 # Thief
 
@@ -19,6 +21,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * Auto shadow clones
 * AoE transmute
 * Chance of bouncing ranged attacks (thrown dagger, bow) to additional targets
+* Chance of not consuming arrows on shot
 
 # Warrior
 
@@ -34,12 +37,15 @@ This page lists possible traits that might appear for a class in the future. Som
 * increase tier of single-handed items if held in main hand with no offhand
 * every one handed weapon becomes an offhand weapon
 * X (33/66/100)% chance of gaining Y HP regen when you kill something
+* Chance of sundering armor (-X% AC/defense) on hit [maybe a skill for this]
+* Items that lower penalty of multi skills (boots for monk, gloves for general)
 
 # Healer
 * Chance of healing someone as they die automatically
 * Chance of healing someone as they get hit automatically
 * Revive enemies to fight for you
 * Upgrade to revive: cast at people to target them from anywhere on screen
+* Lessen the duration of dots but increase damage
 
 # New Archetypes:
 
