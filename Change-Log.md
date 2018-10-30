@@ -1,5 +1,32 @@
 # Changelog
 
+## v0.2.50 (29/10/2018)
+
+#### Enhancements
+
+- [#1221](https://github.com/LandOfTheRair/landoftherair/issues/1221) adjustment: take & any
+- [#1219](https://github.com/LandOfTheRair/landoftherair/issues/1219) add extra validation for alchemy recipes
+- [#1218](https://github.com/LandOfTheRair/landoftherair/issues/1218) "you killed" should unset target
+- [#1215](https://github.com/LandOfTheRair/landoftherair/issues/1215) Add Tanner quest in rylt
+
+#### Balance Adjustments
+
+- [#1214](https://github.com/LandOfTheRair/landoftherair/issues/1214) Nerf tutorial yeti
+
+#### New Content
+
+- [#1109](https://github.com/LandOfTheRair/landoftherair/issues/1109) New Map: Frozen Catacombs
+
+#### Bug Fixes
+
+- [#1217](https://github.com/LandOfTheRair/landoftherair/issues/1217) npcs can cast self-only buffs on players
+- [#1216](https://github.com/LandOfTheRair/landoftherair/issues/1216) Remove pools from ghast in maze
+- [#1213](https://github.com/LandOfTheRair/landoftherair/issues/1213) New characters start with 0 gold
+- [#1212](https://github.com/LandOfTheRair/landoftherair/issues/1212) validate that aura spells do not auto set a target
+- [#1211](https://github.com/LandOfTheRair/landoftherair/issues/1211) TypeError: Unable to get property 'parentNode' of undefined or null reference
+
+---
+
 ## v0.2.49 (28/10/2018)
 
 #### Enhancements

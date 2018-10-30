@@ -138,7 +138,7 @@ Frosted Touch | Mage | Your ice spells freeze the opponent more quickly.
 Glacier Stance Improved | Mage | Do *10/30*% more ice damage per physical hit (while resisting that much more ice damage) while in Glacier stance.
 Ice Mist Widen | Mage | Your Ice Mist spell range is widened by *1/1* tile.
 Lighten Armor | Mage | Your armor no longer hinders your spellcasting.
-Lingering Asper | Mage | Your Asper spell also leaves a 3 round EoT that continues to drain the target MP.
+Lingering Asper | Mage | Your Asper spell also leaves a *3/9* round EoT that continues to drain the target MP.
 Lingering Drain | Mage | Your Drain spell also leaves a *3/9* round EoT that continues to drain the target HP.
 Magic Focus | Mage | Deal *10/30*% more energy damage.
 Mana Pool | Mage | Gain +*10/30* additional mana.
