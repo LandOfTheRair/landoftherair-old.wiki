@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.2.51 (30/10/2018)
+
+#### Enhancements
+
+- [#1224](https://github.com/LandOfTheRair/landoftherair/issues/1224) Mood buff
+- [#1223](https://github.com/LandOfTheRair/landoftherair/issues/1223) Add attack to all fc creatures
+- [#1222](https://github.com/LandOfTheRair/landoftherair/issues/1222) re-do auto-attack timer
+
+#### Balance Adjustments
+
+- [#1225](https://github.com/LandOfTheRair/landoftherair/issues/1225) Add energy prot to sash and shield
+
+---
+
 ## v0.2.50 (29/10/2018)
 
 #### Enhancements
