@@ -12,7 +12,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
    - christmas (sei): presents can be unwrapped for items, or they can be turned in for a reward. possibly christmas-unique cosmetics (snowflake, glowing). could find reindeer, kill snowmen, help elves find presents, kill evil reindeer. scarf item, coal item, hat item, nut item, winter globe, wreath, gingerbread, egg nog, button, candy cane, pipe, carrot (build a snowman?)
    - new years (sei, January): clock shield, party hats, wine, poppers, etc items.  cosmetic effect for confetti. Each class gets one unique party hat.
    - valentines (sei): heart bow, arrow, heart items. possibly cosmetics (a heart shaped, glowing cosmetic).
-   - st patricks (sei): try beer, find pot of gold. leprechauns (green gnomes)? - trait: increase drop rate of rare items?
+   - st patricks (sei): try beer, find pot of gold. leprechauns (green gnomes)? - trait: increase drop rate of rare items?, clover cosmetic?
    - back to school (sei): gain int/wis bonuses based on event, something about a school.
    - fourth of july (sei): confetti?
 - Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc. Should be customizable in similar ways to guild halls.
