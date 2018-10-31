@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.2.52 (31/10/2018)
+
+#### Enhancements
+
+- [#1236](https://github.com/LandOfTheRair/landoftherair/issues/1236) Push tied items to the back of the queue, otherwise they go to the front.
+
+#### Balance Adjustments
+
+- [#1233](https://github.com/LandOfTheRair/landoftherair/issues/1233) frost dragon needs a specialized bite attack
+
+#### New Content
+
+- [#1227](https://github.com/LandOfTheRair/landoftherair/issues/1227) add craftable silver dragon armor
+
+#### Bug Fixes
+
+- [#1232](https://github.com/LandOfTheRair/landoftherair/issues/1232) TypeError: skillName.toLowerCase is not a function
+- [#1231](https://github.com/LandOfTheRair/landoftherair/issues/1231) persist and allow for overriding damage factor in dealDamage
+- [#1228](https://github.com/LandOfTheRair/landoftherair/issues/1228) TypeError: Cannot read property 'getTotalStat' of null
+
+---
+
 ## v0.2.51 (30/10/2018)
 
 #### Enhancements
