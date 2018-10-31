@@ -23,6 +23,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 
 These ideas have neither been confirmed nor denied, but are up until there's either interest in them or they become necessary for some other reason.
 
+- more bag space in the form of "tabs" (the current silver implementation would change to a new tab). there would be pages of sack space instead of the one page. pages would still be 25. there would be quests to unlock or upgrade bag space.
 - dummy lockers that open up a region but do not have an id of their own
 - a tablet interface
 - loot boxes that require keys
