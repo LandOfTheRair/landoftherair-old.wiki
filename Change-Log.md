@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.2.53 (01/11/2018)
+
+#### Enhancements
+
+- [#1237](https://github.com/LandOfTheRair/landoftherair/issues/1237) creature baseAttribute update + catacombs DV update
+- [#1235](https://github.com/LandOfTheRair/landoftherair/issues/1235) Spawners should only trigger if they share a region with a player
+
+#### Balance Adjustments
+
+- [#1241](https://github.com/LandOfTheRair/landoftherair/issues/1241) lower scaling on defense stats from 10 per floor to 5 per floor for FC creatures
+
+#### Bug Fixes
+
+- [#1245](https://github.com/LandOfTheRair/landoftherair/issues/1245) TypeError: Cannot read property '$spawnerRegionId' of undefined
+- [#1242](https://github.com/LandOfTheRair/landoftherair/issues/1242) daily quests are resetting when server hits 0:00 instead of 12:00?
+- [#1240](https://github.com/LandOfTheRair/landoftherair/issues/1240) TypeError: Cannot read property 'x' of undefined
+- [#1239](https://github.com/LandOfTheRair/landoftherair/issues/1239) extract is giving runewriting skill?
+
+---
+
 ## v0.2.52 (31/10/2018)
 
 #### Enhancements
