@@ -11,7 +11,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
    - easter (sei): Dungeons start to fill up with strange creatures that drop eggs. Eggs can be turned in for permanent stat boosts (to a limit), or traded for a piece of gear. possibly also easter-unique cosmetics.
    - christmas (sei): presents can be unwrapped for items, or they can be turned in for a reward. possibly christmas-unique cosmetics (snowflake, glowing). could find reindeer, kill snowmen, help elves find presents, kill evil reindeer. scarf item, coal item, hat item, nut item, winter globe, wreath, gingerbread, egg nog, button, candy cane, pipe, carrot (build a snowman?)
    - new years (sei, January): clock shield, party hats, wine, poppers, etc items.  cosmetic effect for confetti. Each class gets one unique party hat.
-   - valentines (sei): heart bow, arrow, heart items. possibly cosmetics (a heart shaped, glowing cosmetic).
+   - valentines (sei): heart bow, arrow, heart items. possibly cosmetics (a heart shaped, glowing cosmetic). maybe a map where you have to shoot romeo with a specific, given cupid arrow (1 shot) and as a green tag, it starts some AI mechanic. might have to have a buff on the arrow. there could be quests to improve the bow in various ways (tier, offense, defense) by bringing various worldly items to various npcs. there could be a romeo/juliet thing where they're fighting for each other in a map and the arrow starts off the event chain.
    - st patricks (sei): try beer, find pot of gold. leprechauns (green gnomes)? - trait: increase drop rate of rare items?, clover cosmetic?
    - back to school (sei): gain int/wis bonuses based on event, something about a school.
    - fourth of july (sei): confetti?
