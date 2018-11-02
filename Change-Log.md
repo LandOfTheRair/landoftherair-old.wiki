@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.2.54 (02/11/2018)
+
+#### Enhancements
+
+- [#1258](https://github.com/LandOfTheRair/landoftherair/issues/1258) add debug command to toggle fov on/off
+- [#1255](https://github.com/LandOfTheRair/landoftherair/issues/1255) add some book palette swaps
+- [#1251](https://github.com/LandOfTheRair/landoftherair/issues/1251) move dead NPCs to an always-on spawner
+
+#### New Content
+
+- [#1253](https://github.com/LandOfTheRair/landoftherair/issues/1253) new recipe: staff
+
+#### Bug Fixes
+
+- [#1257](https://github.com/LandOfTheRair/landoftherair/issues/1257) TypeError: Cannot read property 'sendClientMessage' of undefined
+- [#1254](https://github.com/LandOfTheRair/landoftherair/issues/1254) Error: Could not load item "Enemy DarkVision Earring" in slot Ear for orc warlord (Tower Orc Warlord).
+- [#1252](https://github.com/LandOfTheRair/landoftherair/issues/1252) TypeError: Cannot read property 'forEach' of undefined
+- [#1238](https://github.com/LandOfTheRair/landoftherair/issues/1238) validate groundhelper expires items correctly
+
+---
+
 ## v0.2.53 (01/11/2018)
 
 #### Enhancements
