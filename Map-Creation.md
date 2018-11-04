@@ -95,6 +95,10 @@ Event Sources can be added to fire events when entering or exiting a tile. They 
 * `requireEventToOpen` can be set to make it so the door only opens in response to events
 * `lockedIfAlive` can be set to a mob name to make it so the door only opens if no mobs matching the id given are alive
 
+### Drinkable Areas
+* `fillEffect` should reference an effect that exists
+* `fillDesc` should be a description of the liquid
+
 ### Spawners
 * `randomWalkRadius` is the number of tiles in any direction from the spawner the creature will naturally walk (default: 10)
 * `leashRadius` is the number of tiles in any direction from the spawner the creature will chase a hostile target (default: 20)
