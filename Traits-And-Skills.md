@@ -101,7 +101,7 @@ Find Familiar Gobbler | - | You can now summon a turkey with Find Familiar.
 Shadow Stepper | - | Gain *15/45*% more stealth.
 Slow Digestion | - | Digest food *20/60*% more slowly.
 Sweet Tooth | - | Gain *3/9* more HP/MP regen but lose *2/6* AC per food item.
-Winters Embrace | - | Gain *100/300* more ice damage, ice resist, and when you chill an enemy, it has a *10/30*% chance to freeze them solid.
+Winters Embrace | - | When you frost an enemy, it has a *10/30*% chance to freeze them solid.
 Calm Mind | Healer | Gain +*2/6* to your mana regeneration.
 Contagious Plague | Healer | Your Plague spell will spread to a nearby target not suffering from Plague once every 3s.
 Crippling Plague | Healer | Your Plague spell will also lower the attack and defense of the afflicted target.

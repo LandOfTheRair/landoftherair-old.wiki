@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.2.55 (04/11/2018)
+
+#### Enhancements
+
+- [#1263](https://github.com/LandOfTheRair/landoftherair/issues/1263) add lobby kick command to kick players
+- [#1261](https://github.com/LandOfTheRair/landoftherair/issues/1261) tradeskill assessor
+
+#### Bug Fixes
+
+- [#1264](https://github.com/LandOfTheRair/landoftherair/issues/1264) TypeError: Cannot read property 'isPlayer' of undefined
+- [#1262](https://github.com/LandOfTheRair/landoftherair/issues/1262) add $tradeskillBusy for players
+- [#1232](https://github.com/LandOfTheRair/landoftherair/issues/1232) TypeError: skillName.toLowerCase is not a function
+
+---
+
 ## v0.2.54 (02/11/2018)
 
 #### Enhancements
@@ -57,7 +72,6 @@
 
 #### Bug Fixes
 
-- [#1232](https://github.com/LandOfTheRair/landoftherair/issues/1232) TypeError: skillName.toLowerCase is not a function
 - [#1231](https://github.com/LandOfTheRair/landoftherair/issues/1231) persist and allow for overriding damage factor in dealDamage
 - [#1228](https://github.com/LandOfTheRair/landoftherair/issues/1228) TypeError: Cannot read property 'getTotalStat' of null
 
