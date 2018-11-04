@@ -96,6 +96,7 @@ Event Sources can be added to fire events when entering or exiting a tile. They 
 * `lockedIfAlive` can be set to a mob name to make it so the door only opens if no mobs matching the id given are alive
 
 ### Drinkable Areas
+* `type` should be set to `Fillable`
 * `fillEffect` should reference an effect that exists
 * `fillDesc` should be a description of the liquid
 
