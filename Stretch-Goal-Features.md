@@ -78,6 +78,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 ## Future Holiday Ideas
 
 - allow for upgrading, uncapping, or etc a piece of gear for something like 10k tokens
+- upgrading/uncapping items can be checked by checking item.createdAt and validating it isn't from the current year
 
 - Halloween
   - unlock old halloween gear (make it enchantable or upgradeable via new quests - could upgrade base stats or x/x)
