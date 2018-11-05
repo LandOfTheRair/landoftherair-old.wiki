@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.2.56 (05/11/2018)
+
+#### Enhancements
+
+- [#1229](https://github.com/LandOfTheRair/landoftherair/issues/1229) fate water
+- [#1226](https://github.com/LandOfTheRair/landoftherair/issues/1226) macro should be able to opt out of auto attack when target locked
+- [#38](https://github.com/LandOfTheRair/landoftherair/issues/38) Empty/fill bottles
+
+#### Balance Adjustments
+
+- [#1270](https://github.com/LandOfTheRair/landoftherair/issues/1270) increase forced light duration
+
+#### Bug Fixes
+
+- [#1269](https://github.com/LandOfTheRair/landoftherair/issues/1269) TypeError: Cannot read property 'forEach' of undefined
+- [#1268](https://github.com/LandOfTheRair/landoftherair/issues/1268) TypeError: Cannot read property 'isDead' of undefined
+
+---
+
 ## v0.2.55 (04/11/2018)
 
 #### Enhancements
