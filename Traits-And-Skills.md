@@ -32,6 +32,7 @@ Dispel | Remove a buff from a target. Cost: 25 MP
 Drain | Drain health from a single target. Cost: 10 MP
 Eagle Eye | See through the trees and to the depths of the waters. Cost: 50 HP
 Energy Wave | Cast an area energy effect from your location (3x3). Cost: 45 MP
+Fate | ???
 Find Familiar | Summon a familiar. Channel: 5s. Cost: 100 MP
 Fire Mist | Cast an area fire effect on a target (3x3). Allows directional targeting. Cost: 35 MP
 Firethorns | Physical attackers take fire damage. Cost: 100 MP
@@ -118,6 +119,7 @@ Irresistible Stuns | Healer | Reduce your stun targets WIL by *1/3*.
 Mana Pool | Healer | Gain +*10/30* additional mana.
 Nature Spirit | Healer | Unlock the ability to critically debuff your enemies, gaining bonus damage and duration.
 Necrotic Focus | Healer | Deal *10/30*% more necrotic damage.
+Necrotic Resist Boost | Healer | Multiply your poison and disease resist from Bar Necro by *2/6*.
 Party Health Regeneration | - | Increase the health regeneration of your party by +*2/6*.
 Regenerative Refrain | Healer | Your Regen spell will have a bonus heal when it fades.
 Searing Purification | Healer | Your HolyFire spell will cause the target to lose 2% MP and take fire damage for 5 seconds.
@@ -145,6 +147,7 @@ Lingering Asper | Mage | Your Asper spell also leaves a *3/9* round EoT that con
 Lingering Drain | Mage | Your Drain spell also leaves a *3/9* round EoT that continues to drain the target HP.
 Magic Focus | Mage | Deal *10/30*% more energy damage.
 Mana Pool | Mage | Gain +*10/30* additional mana.
+Mitigating Magic | Mage | Your Magic Shield spell will increase your mitigation by *5/15*.
 Party Mana Regeneration | - | Increase the mana regeneration of your party by +*2/6*.
 Strong Mind | Mage | Add *100/100*% of your INT to your STR in melee combat.
 Thermal Barrier | Mage | Your fire and ice protection spells are enhanced by +*20/60*%.

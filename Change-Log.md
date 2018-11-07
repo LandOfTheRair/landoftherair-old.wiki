@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.2.57 (07/11/2018)
+
+#### Enhancements
+
+- [#1272](https://github.com/LandOfTheRair/landoftherair/issues/1272) add new trap colors
+- [#1271](https://github.com/LandOfTheRair/landoftherair/issues/1271) add fate "spell"
+
+#### New Content
+
+- [#1274](https://github.com/LandOfTheRair/landoftherair/issues/1274) trait for magic shield: mitigation boost
+- [#1230](https://github.com/LandOfTheRair/landoftherair/issues/1230) add trait to increase disease/poison resist with barnecro
+
+#### Bug Fixes
+
+- [#1273](https://github.com/LandOfTheRair/landoftherair/issues/1273) skill items do not let you gain skill if they put you over
+
+---
+
 ## v0.2.56 (05/11/2018)
 
 #### Enhancements
