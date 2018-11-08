@@ -36,6 +36,8 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - ratscout (thief can summon a rat and play/move as it, it's very squishy but has some base stealth) - possibly a similar thing for mages w/ frogs or something. alternatively - you go "out of body" to explore, but if you die you go back to where you started instead of actually dying. you have lower HP in this form. probably a shadow form or something.
 - infect - copy debuffs to nearby enemies (cannot apply to players)
 - chainheal - heal effect is a passive buff on the target, and bounces around to party members (not including self) when the user is struck (also healing the user before bouncing). upgrades would increase the number of bounces.
+- mirror image - evade X attacks in a row
+- cover an ally and take X of their damage (buff lasts until warrior cancels it) - traits to boost % of damage covered
 
 possible class features:
 - consumes - spells that consume other spells on the target to do bonus damage or effects (say, consume a Burning effect to inflict 150% damage)
