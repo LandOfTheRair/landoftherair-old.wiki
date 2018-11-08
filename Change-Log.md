@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.2.58 (08/11/2018)
+
+#### Enhancements
+
+- [#1284](https://github.com/LandOfTheRair/landoftherair/issues/1284) Bump up arrow stack sizes
+- [#1280](https://github.com/LandOfTheRair/landoftherair/issues/1280) let arrow and bow both cast spells on hit
+- [#1276](https://github.com/LandOfTheRair/landoftherair/issues/1276) gm command to modify stats of creatures in map
+
+#### Balance Adjustments
+
+- [#1282](https://github.com/LandOfTheRair/landoftherair/issues/1282) Buff insane ranata adds
+- [#1275](https://github.com/LandOfTheRair/landoftherair/issues/1275) downscale traps in catacombs
+
+#### Bug Fixes
+
+- [#1283](https://github.com/LandOfTheRair/landoftherair/issues/1283) Traps need a default number of uses
+- [#1281](https://github.com/LandOfTheRair/landoftherair/issues/1281) gloves dont cast effects correctly
+- [#1278](https://github.com/LandOfTheRair/landoftherair/issues/1278) runewritten arrows let you cast spells
+
+---
+
 ## v0.2.57 (07/11/2018)
 
 #### Enhancements
