@@ -22,6 +22,7 @@ This page lists possible traits that might appear for a class in the future. Som
 * AoE transmute
 * Chance of bouncing ranged attacks (thrown dagger, bow) to additional targets
 * Chance of not consuming arrows on shot
+* Hide from 1 tile further away
 
 # Warrior
 
