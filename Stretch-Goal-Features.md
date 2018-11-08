@@ -7,9 +7,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
    - each event could have a specific map that opens up during the season
    - holiday quests should be name+year so they reset every year
-   - christmas (max): add in Krampus. And have midget evil elves tie Santa up and Krampus hands presents,casts a spell on the players during the fight that makes all the instant resp awn elves attack that Player for 5 rounds. In another 20 rounds he hands out another present randomly. And if you don't open the present he hands you or have hand open to accept it you instantly lose 90% of your health and mana along with a -75% damage debug until another present gets handed out
    - easter (sei): Dungeons start to fill up with strange creatures that drop eggs. Eggs can be turned in for permanent stat boosts (to a limit), or traded for a piece of gear. possibly also easter-unique cosmetics.
-   - christmas (sei): presents can be unwrapped for items, or they can be turned in for a reward. possibly christmas-unique cosmetics (snowflake, glowing). could find reindeer, kill snowmen, help elves find presents, kill evil reindeer. scarf item, coal item, hat item, nut item, winter globe, wreath, gingerbread, egg nog, button, candy cane, pipe, carrot (build a snowman?)
    - new years (sei, January): clock shield, party hats, wine, poppers, etc items.  cosmetic effect for confetti. Each class gets one unique party hat.
    - valentines (sei): heart bow, arrow, heart items. possibly cosmetics (a heart shaped, glowing cosmetic). maybe a map where you have to shoot romeo with a specific, given cupid arrow (1 shot) and as a green tag, it starts some AI mechanic. might have to have a buff on the arrow. there could be quests to improve the bow in various ways (tier, offense, defense) by bringing various worldly items to various npcs. there could be a romeo/juliet thing where they're fighting for each other in a map and the arrow starts off the event chain.
    - st patricks (sei): try beer, find pot of gold. leprechauns (green gnomes)? - trait: increase drop rate of rare items?, clover cosmetic?
@@ -32,6 +30,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - item locks. you should be able to use a command to lock or unlock an item. if it's locked, people cannot enchant it, forge it, or alchemize (or any trade skill) without it being unlocked (unless they own the item). it should be prevented from going into the container by Container#canAddToContainer (only for trade skill containers), instead of requiring lock checks on all of the related functions.
 - lockpickable treasure chests in dungeons 
 - scalable items (scale their stats with you)
+- items that can absorb damage as durability (in part or in whole) which cease working when broken
 - Some form of offline progress, crafting, etc.
 - better browser support for edge
 - Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
