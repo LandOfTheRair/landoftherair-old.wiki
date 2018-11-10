@@ -1,5 +1,29 @@
 # Changelog
 
+## v0.2.59 (10/11/2018)
+
+#### Enhancements
+
+- [#1299](https://github.com/LandOfTheRair/landoftherair/issues/1299) Queues should not pop until they have at least 100 items in them
+- [#1293](https://github.com/LandOfTheRair/landoftherair/issues/1293) add craftable wil, luk, cha pots
+- [#1279](https://github.com/LandOfTheRair/landoftherair/issues/1279) show effect on the MB (next to trait)
+
+#### New Content
+
+- [#1234](https://github.com/LandOfTheRair/landoftherair/issues/1234) new event: winters event
+
+#### Bug Fixes
+
+- [#1300](https://github.com/LandOfTheRair/landoftherair/issues/1300) TypeError: Cannot read property '$room' of undefined
+- [#1298](https://github.com/LandOfTheRair/landoftherair/issues/1298) Some items should not bind
+- [#1296](https://github.com/LandOfTheRair/landoftherair/issues/1296) effect display is incorrect on market
+- [#1295](https://github.com/LandOfTheRair/landoftherair/issues/1295) "the corpse turned to dust in your hands"
+- [#1294](https://github.com/LandOfTheRair/landoftherair/issues/1294) distraction traps dont use the new summon and immediately activate setup channels do
+- [#1286](https://github.com/LandOfTheRair/landoftherair/issues/1286) Error: Item Enemy Medium Medium MagicBolt Thief Trap does not exist.
+- [#1285](https://github.com/LandOfTheRair/landoftherair/issues/1285) tooltip randomly closes itself sometimes
+
+---
+
 ## v0.2.58 (08/11/2018)
 
 #### Enhancements
