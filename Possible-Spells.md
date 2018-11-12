@@ -38,6 +38,7 @@ This page lists spells that may or may not get added to the game. The class(es) 
 - chainheal - heal effect is a passive buff on the target, and bounces around to party members (not including self) when the user is struck (also healing the user before bouncing). upgrades would increase the number of bounces.
 - mirror image - evade X attacks in a row
 - cover an ally and take X of their damage (buff lasts until warrior cancels it) - traits to boost % of damage covered
+- trapsack - retaliate when stolen from
 
 possible class features:
 - consumes - spells that consume other spells on the target to do bonus damage or effects (say, consume a Burning effect to inflict 150% damage)
