@@ -36,6 +36,7 @@ Fate | ???
 Find Familiar | Summon a familiar. Channel: 5s. Cost: 100 MP
 Fire Mist | Cast an area fire effect on a target (3x3). Allows directional targeting. Cost: 35 MP
 Firethorns | Physical attackers take fire damage. Cost: 100 MP
+Fleet Of Foot | Take less damage from falls and be immune to prone. Cost: 25 MP
 Frostspikes | Physical attackers take ice damage. Cost: 100 MP
 Glacier Stance | Become more defensive, increasing your physical defensive capabilities, ice resistance, and doing ice damage on physical hit.
 Hail | Inflict ice damage on a single target. Cost: 20 MP
@@ -195,6 +196,6 @@ Riposte | Warrior | Increase the chance of counter-attacking enemies by *3/9*%.
 Shieldbearer | Warrior | You can hold shields and gain their full effect while they are in your right hand.
 Sterling Armor | Warrior | Increase your chance of ignoring incoming glancing blows by *10/30*%.
 Stunning Fist | Warrior | Increase your chance of stunning an opponent with a martial attack.
-Swashbuckler | Warrior | Reduce your chance of getting a glancing blow by *12.5/37.5*%.
+Swashbuckler | Warrior | Reduce your chance of an outgoing glancing blow by *12.5/37.5*%.
 Sword Tricks | Warrior | Learn some new sword tricks, increasing your offense by *1/3*.
 Unarmored Savant | Warrior | You will have 40 base mitigation if you are using a fur, robe, or cloak in your main armor slot.

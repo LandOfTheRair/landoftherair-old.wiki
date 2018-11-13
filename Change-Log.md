@@ -1,5 +1,31 @@
 # Changelog
 
+## v0.2.60 (13/11/2018)
+
+#### Enhancements
+
+- [#1306](https://github.com/LandOfTheRair/landoftherair/issues/1306) books should have checkboxes to indicate missing pages, if any are missing
+- [#1303](https://github.com/LandOfTheRair/landoftherair/issues/1303) add fleetoffoot to some mage creatures to cast
+- [#1302](https://github.com/LandOfTheRair/landoftherair/issues/1302) add level 50 hp/mp doc
+- [#1267](https://github.com/LandOfTheRair/landoftherair/issues/1267) add actual falling
+- [#1196](https://github.com/LandOfTheRair/landoftherair/issues/1196) default mobs to unsorted and position pinning
+
+#### Balance Adjustments
+
+- [#1307](https://github.com/LandOfTheRair/landoftherair/issues/1307) Lower cata respawn rates
+
+#### New Content
+
+- [#1305](https://github.com/LandOfTheRair/landoftherair/issues/1305) book quest
+- [#1304](https://github.com/LandOfTheRair/landoftherair/issues/1304) "club house"
+- [#1259](https://github.com/LandOfTheRair/landoftherair/issues/1259) book items/quests
+
+#### Bug Fixes
+
+- [#1297](https://github.com/LandOfTheRair/landoftherair/issues/1297) page display incorrect on market
+
+---
+
 ## v0.2.59 (10/11/2018)
 
 #### Enhancements
