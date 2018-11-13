@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.2.61 (13/11/2018)
+
+#### Enhancements
+
+- [#1308](https://github.com/LandOfTheRair/landoftherair/issues/1308) stop gaining xp/skill from things 10 levels below you
+
+#### Bug Fixes
+
+- [#1309](https://github.com/LandOfTheRair/landoftherair/issues/1309) effects shouldnt tick if player is not $ready
+
+---
+
 ## v0.2.60 (13/11/2018)
 
 #### Enhancements
