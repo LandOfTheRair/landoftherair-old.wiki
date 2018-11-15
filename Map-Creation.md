@@ -1,6 +1,6 @@
 # Getting Started
 
-1. Download the [Tiled Map Editor](https://www.mapeditor.org/download.html) (SPECIFICALLY VERSION 1.1.4), the [source code for the game](https://github.com/LandOfTheRair/landoftherair/archive/master.zip) and the [sprite sheets for the game](https://github.com/LandOfTheRair/assets-built/archive/master.zip). 
+1. Download the [Tiled Map Editor](https://www.mapeditor.org/download.html) (**SPECIFICALLY VERSION 1.1.4**), the [source code for the game](https://github.com/LandOfTheRair/landoftherair/archive/master.zip) and the [sprite sheets for the game](https://github.com/LandOfTheRair/assets-built/archive/master.zip). 
 
 2. Unzip the game and spritesheets. 
 
@@ -144,3 +144,30 @@ In addition to an actual map, I would prefer to have a document submitted that l
 * What monsters you would like in the map (and their abilities, general toughness, etc)
 
 I may not copy them verbatim but I'll do my best to implement them.
+
+# Making a Map More Easily
+
+* Use the terrain brush to place water, carpets, tiles, floors, etc. It will automatically place edges for you. Hold CTRL to make it place a 2x2 instead of 3x3. To place a 1-wide, you'll have to do that manually.
+* To place trees, use the random (dice) button. Ctrl-select multiple trees, then place them using the brush. This will help avoid an unnatural-feeling forested area.
+
+# Map Guidelines
+
+These are in no particular order, but in order to make it easier on both of us. When in doubt, ask, or check an existing map to see how it is done there.
+
+* Maps need 4 buffer tiles on each of the edges. The first tile you can place is at 4,4.
+* Do not make maps greater than 200x200. You do not have the patience nor the time to fill it properly with the details, especially if it is your first map. Start small, expand if you need to. Also, large maps do not work well within the game engine - 250x250 (Frostlands) is the largest map currently, and while I would like to push the boundaries, it requires testing.
+* When placing walls, do not transition directly from one wall into another (ie, gray cave to gold cave).
+* Do not use too many terrain/wall tiles in an area. If you have more than 3 unique walls in your zone, you probably are using too many. Consistency is key.
+* Use decor. If you don't have any decoration, your map will feel empty.
+* Remember, the player viewport is a 7x7 field of view. Do not make areas too large or plain, or they'll be unremarkable.
+* When making cave areas, or areas in caves, try to make the cave look more natural (do not make a giant flat wall the whole way).
+* Do not use "shiny" rugs. Maybe some day, but not today.
+* Do not put anything on the spawner or NPC layer. I will have to remove them and edit them to make them work.
+* Make all of your teleports work correctly.
+* Do not "hide" things in general. Players should not be blindsided by things in an unpredictable manner.
+* Only put counters on DenseDecor.
+* Only put secret walls on OpaqueDecor.
+* Do not place interactables that are not valid. See above for valid interactables. Most of them will be doors or teleports.
+* Please put RegionDescriptions on your map, and spell check them. I will do a final review of them. If you're curious how to do that, pull one from another map via copy/paste.
+* You can put BGM if you want to. Copy and past from another map if you're unsure how it works.
+* The Succorport layer is only necessary if you want to restrict succor/teleport in a particular zone. Usually, this is used for lairs or progression areas to prevent skipping.
