@@ -1,6 +1,6 @@
 # Getting Started
 
-1. Download the [Tiled Map Editor](https://www.mapeditor.org/download.html) (**SPECIFICALLY VERSION 1.1.4**), the [source code for the game](https://github.com/LandOfTheRair/landoftherair/archive/master.zip) and the [sprite sheets for the game](https://github.com/LandOfTheRair/assets-built/archive/master.zip). 
+1. Download the [Tiled Map Editor](https://www.mapeditor.org/download.html) ([**SPECIFICALLY VERSION 1.1.4**](https://github.com/bjorn/tiled/releases/tag/v1.1.4)), the [source code for the game](https://github.com/LandOfTheRair/landoftherair/archive/master.zip) and the [sprite sheets for the game](https://github.com/LandOfTheRair/assets-built/archive/master.zip). 
 
 2. Unzip the game and spritesheets. 
 
