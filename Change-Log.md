@@ -1,5 +1,53 @@
 # Changelog
 
+## v0.2.62 (25/11/2018)
+
+#### Enhancements
+
+- [#1350](https://github.com/LandOfTheRair/landoftherair/issues/1350) make sure all npcs check if an item can be used by the player before taking/modifying it
+- [#1341](https://github.com/LandOfTheRair/landoftherair/issues/1341) Top 3 in agro table should always be able to tan
+- [#1336](https://github.com/LandOfTheRair/landoftherair/issues/1336) bonus hp regen for every con over 15
+- [#1333](https://github.com/LandOfTheRair/landoftherair/issues/1333) axp should require level 50 to turn on
+- [#1332](https://github.com/LandOfTheRair/landoftherair/issues/1332) axp multiplier variable/festival
+- [#1326](https://github.com/LandOfTheRair/landoftherair/issues/1326) unarmored savant should go up to 60 miti
+- [#1324](https://github.com/LandOfTheRair/landoftherair/issues/1324) Survival should be able to repair items
+- [#1323](https://github.com/LandOfTheRair/landoftherair/issues/1323) Debug command to see bonuses in current map
+- [#1322](https://github.com/LandOfTheRair/landoftherair/issues/1322) Should be able to see thieves in party
+- [#1321](https://github.com/LandOfTheRair/landoftherair/issues/1321) sweep/ms should hit a deterministic set of targets
+- [#1318](https://github.com/LandOfTheRair/landoftherair/issues/1318) make xp scale based on level difference
+- [#1317](https://github.com/LandOfTheRair/landoftherair/issues/1317) party xp should be cut based on distance from the average party level
+- [#1311](https://github.com/LandOfTheRair/landoftherair/issues/1311) Add level restriction to ch (25)
+
+#### Balance Adjustments
+
+- [#1344](https://github.com/LandOfTheRair/landoftherair/issues/1344) Add skill multipliers for skill 26, 31
+- [#1343](https://github.com/LandOfTheRair/landoftherair/issues/1343) Wands should add skill instead of tiers
+- [#1340](https://github.com/LandOfTheRair/landoftherair/issues/1340) blood should no longer be drinkable
+- [#1335](https://github.com/LandOfTheRair/landoftherair/issues/1335) monsters should not pick up untied items
+- [#1334](https://github.com/LandOfTheRair/landoftherair/issues/1334) monsters should pick up shields less
+
+#### New Content
+
+- [#1345](https://github.com/LandOfTheRair/landoftherair/issues/1345) Add more good fur on par with abom
+- [#1339](https://github.com/LandOfTheRair/landoftherair/issues/1339) add npc that lets players pad their own gear for free
+
+#### Bug Fixes
+
+- [#1349](https://github.com/LandOfTheRair/landoftherair/issues/1349) TypeError: checkItem.effect.name.toLowerCase is not a function
+- [#1347](https://github.com/LandOfTheRair/landoftherair/issues/1347) RangeError: Maximum call stack size exceeded
+- [#1320](https://github.com/LandOfTheRair/landoftherair/issues/1320) Error: Invalid skill value for Assitance: mace, gained: Infinity, cur: 0
+- [#1319](https://github.com/LandOfTheRair/landoftherair/issues/1319) corpses don't rot?
+- [#1316](https://github.com/LandOfTheRair/landoftherair/issues/1316) identifying items with effects is broken (object object EFFECT)
+- [#1315](https://github.com/LandOfTheRair/landoftherair/issues/1315) RangeError: Maximum call stack size exceeded
+- [#1314](https://github.com/LandOfTheRair/landoftherair/issues/1314) distraction traps should not move
+- [#1312](https://github.com/LandOfTheRair/landoftherair/issues/1312) restarting server while in an instance has unpredictable results
+- [#1310](https://github.com/LandOfTheRair/landoftherair/issues/1310) survival: extract should only give skill if the creature has spells
+- [#1097](https://github.com/LandOfTheRair/landoftherair/issues/1097) shadow clones does not work correctly
+- [#1095](https://github.com/LandOfTheRair/landoftherair/issues/1095) "somebody was killed by somebody" even if the viewer isn't blind
+- [#855](https://github.com/LandOfTheRair/landoftherair/issues/855) sometimes, a corpse wont register its killers
+
+---
+
 ## v0.2.61 (13/11/2018)
 
 #### Enhancements
@@ -498,7 +546,6 @@
 #### Bug Fixes
 
 - [#1098](https://github.com/LandOfTheRair/landoftherair/issues/1098) npc special attacks that say their name should use %0 and %1
-- [#1097](https://github.com/LandOfTheRair/landoftherair/issues/1097) shadow clones does not work correctly
 - [#1093](https://github.com/LandOfTheRair/landoftherair/issues/1093) Instance lag
 - [#1092](https://github.com/LandOfTheRair/landoftherair/issues/1092) friendlyfire aoe spells do not hit plain red tagged creatures unless they agro to you (forest creatures)
 - [#1091](https://github.com/LandOfTheRair/landoftherair/issues/1091) parties do not always transfer between maps correctly
@@ -800,10 +847,6 @@
 - [#894](https://github.com/LandOfTheRair/landoftherair/issues/894) cosmetic scroll search
 - [#893](https://github.com/LandOfTheRair/landoftherair/issues/893) market board prev/next/pages
 - [#892](https://github.com/LandOfTheRair/landoftherair/issues/892) unsearched corpses should glow
-
-#### Bug Fixes
-
-- [#855](https://github.com/LandOfTheRair/landoftherair/issues/855) sometimes, a corpse wont register its killers
 
 ---
 

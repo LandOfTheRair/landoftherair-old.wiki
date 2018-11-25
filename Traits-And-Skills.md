@@ -198,4 +198,4 @@ Sterling Armor | Warrior | Increase your chance of ignoring incoming glancing bl
 Stunning Fist | Warrior | Increase your chance of stunning an opponent with a martial attack.
 Swashbuckler | Warrior | Reduce your chance of an outgoing glancing blow by *12.5/37.5*%.
 Sword Tricks | Warrior | Learn some new sword tricks, increasing your offense by *1/3*.
-Unarmored Savant | Warrior | You will have 40 base mitigation if you are using a fur, robe, or cloak in your main armor slot.
+Unarmored Savant | Warrior | You will have 60 base mitigation if you are using a fur, robe, or cloak in your main armor slot.
