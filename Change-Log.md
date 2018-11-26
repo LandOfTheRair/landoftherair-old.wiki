@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.2.63 (25/11/2018)
+
+#### Enhancements
+
+- [#1331](https://github.com/LandOfTheRair/landoftherair/issues/1331) new trait: more thruststrike attacks
+- [#1329](https://github.com/LandOfTheRair/landoftherair/issues/1329) more boosted boost boosts
+- [#1328](https://github.com/LandOfTheRair/landoftherair/issues/1328) more punchkick boosts
+- [#1327](https://github.com/LandOfTheRair/landoftherair/issues/1327) traits to remove def penalty from rp/sweep/ms
+
+#### New Content
+
+- [#1338](https://github.com/LandOfTheRair/landoftherair/issues/1338) add a physical version of "holy protection"
+
+---
+
 ## v0.2.62 (25/11/2018)
 
 #### Enhancements

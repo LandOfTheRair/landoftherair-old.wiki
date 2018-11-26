@@ -184,6 +184,10 @@ Eagle Eye | Warrior | Sharpen your vision, increasing your accuracy by *1/3*.
 Forceful Strike | Warrior | Strike more forcefully, dealing *10/30*% additional damage if your health is above 50%.
 Funky Moves | Warrior | Learn to dance better, increasing your defense by *1/3*.
 Holy Protection | Warrior | Decrease the amount of magical damage you take by *10/30*.
+Improved Boosted Boost | Warrior | Boost adds +*3/9* more to each stat boosted. WIL/HPREGEN is also boosted. There is no longer any penalty for using Boost.
+Improved Multifocus | Warrior | Remove the defensive penalty for using Multistrike.
+Improved Rapidpunch | Warrior | Remove the defensive and accuracy penalty for using Rapidpunch and increase the damage by 20%.
+Improved Sweep | Warrior | Remove the defensive penalty for using Sweep and increase the damage by 100%.
 Martial Acuity | Warrior | Gain a +*1/3* to-hit bonus when trying to physically hit another creature.
 Martial Agility | Warrior | Gain a *20/60*% bonus to dodging melee attacks if you have open hands. If both of your hands are open, the bonus is higher.
 Mirrored Enchantments | Warrior | The potency of gems and runes in your boots and gloves are doubled while your right hand is empty.    You cannot exceed an encrusted gem max limit or trait cap in this fashion.
@@ -194,8 +198,10 @@ Party Defense | - | Increase the defensive capabilities of your party.
 Punchkick | Warrior | Your jumpkick ability includes an additional punch.
 Riposte | Warrior | Increase the chance of counter-attacking enemies by *3/9*%.
 Shieldbearer | Warrior | You can hold shields and gain their full effect while they are in your right hand.
+Silver Skin | Warrior | Decrease the amount of physical damage you take by *10/30*.
 Sterling Armor | Warrior | Increase your chance of ignoring incoming glancing blows by *10/30*%.
 Stunning Fist | Warrior | Increase your chance of stunning an opponent with a martial attack.
 Swashbuckler | Warrior | Reduce your chance of an outgoing glancing blow by *12.5/37.5*%.
 Sword Tricks | Warrior | Learn some new sword tricks, increasing your offense by *1/3*.
+Triple Thrust | Warrior | Thruststrike now attacks with a slightly-weaker third swing.
 Unarmored Savant | Warrior | You will have 60 base mitigation if you are using a fur, robe, or cloak in your main armor slot.
