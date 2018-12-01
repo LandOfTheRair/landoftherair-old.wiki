@@ -1,5 +1,37 @@
 # Changelog
 
+## v0.2.64 (01/12/2018)
+
+#### Enhancements
+
+- [#1358](https://github.com/LandOfTheRair/landoftherair/issues/1358) Add alchemy recipe for mp pot
+
+#### Balance Adjustments
+
+- [#1376](https://github.com/LandOfTheRair/landoftherair/issues/1376) remove level from defensive calculations
+- [#1370](https://github.com/LandOfTheRair/landoftherair/issues/1370) maze defense/offense quest should work at item 0/0
+
+#### New Content
+
+- [#1365](https://github.com/LandOfTheRair/landoftherair/issues/1365) new trait: physical shield bonus
+- [#1351](https://github.com/LandOfTheRair/landoftherair/issues/1351) add AA nodes to skill tree
+
+#### Bug Fixes
+
+- [#1375](https://github.com/LandOfTheRair/landoftherair/issues/1375) donner doesn't take nuts
+- [#1373](https://github.com/LandOfTheRair/landoftherair/issues/1373) TypeError: Cannot read property 'type' of null
+- [#1369](https://github.com/LandOfTheRair/landoftherair/issues/1369) TypeError: Cannot read property 'itemClass' of undefined
+- [#1367](https://github.com/LandOfTheRair/landoftherair/issues/1367) TypeError: Cannot read property 'isOwnedBy' of null
+- [#1363](https://github.com/LandOfTheRair/landoftherair/issues/1363) brigand weapons should not tie
+- [#1362](https://github.com/LandOfTheRair/landoftherair/issues/1362) shadows are fumbling brigands dagger and other things when throwing
+- [#1360](https://github.com/LandOfTheRair/landoftherair/issues/1360) make skill tree pan more to the right
+- [#1359](https://github.com/LandOfTheRair/landoftherair/issues/1359) Fix description for mp cut traits
+- [#1356](https://github.com/LandOfTheRair/landoftherair/issues/1356) TypeError: Cannot convert undefined or null to object
+- [#1354](https://github.com/LandOfTheRair/landoftherair/issues/1354) TypeError: Cannot convert undefined or null to object
+- [#1352](https://github.com/LandOfTheRair/landoftherair/issues/1352) TypeError: Cannot read property 'effectHelper' of undefined
+
+---
+
 ## v0.2.63 (25/11/2018)
 
 #### Enhancements

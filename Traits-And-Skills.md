@@ -92,6 +92,21 @@ Wellspring | Create a bottle of holy water. Cost: 25 MP
 # Traits
 Trait Name | Trait Class | Description
 ---------- | ----------- | -----------
+Ancient Armor | - | Increase your armor class by *3/9*.
+Ancient Aura | - | Increase your magical resistance by *50/150*.
+Ancient Blizzard | - | Increase your ice resistance by *50/150*.
+Ancient Defense | - | Increase your defense by *3/9*.
+Ancient Energy | - | Increase your energy resistance by *50/150*.
+Ancient Force | - | Increase your damage by *5/15*%.
+Ancient Forge | - | Increase your fire resistance by *50/150*.
+Ancient Mitigation | - | Increase your mitigation by *1/3*.
+Ancient Necrosis | - | Increase your necrotic resistance by *50/150*.
+Ancient Offense | - | Increase your offense by *3/9*.
+Ancient Plague | - | Increase your disease resistance by *50/150*.
+Ancient Poison | - | Increase your poison resistance by *50/150*.
+Ancient Potions | - | Increase the healing from all potions by *500/1500*.
+Ancient Regeneration | - | Increase your HP/MP regeneration by *3/9*.
+Ancient Skin | - | Increase your physical resistance by *50/150*.
 Careful Touch | - | Decrease the damage your items take by *10/30*%.
 Death Grip | - | Decrease your chance of dropping items on death by *5/15*%.
 Natural Armor | - | Harden your skin, increasing your natural armor class by *2/6*.
@@ -125,7 +140,7 @@ Party Health Regeneration | - | Increase the health regeneration of your party b
 Regenerative Refrain | Healer | Your Regen spell will have a bonus heal when it fades.
 Searing Purification | Healer | Your HolyFire spell will cause the target to lose 2% MP and take fire damage for 5 seconds.
 Stronger Snare | Healer | Your Snare spell more effectively slows down the target.
-Totem Specialty | Healer | Spells cost *2/6*% less to cast while holding a totem in your right hand.
+Totem Specialty | Healer | Spells cost *5/15*% less to cast while holding a totem in your right hand.
 Bladed Wands | Mage | You treat wands as longswords at tier + 3 for the purposes of combat calculations.
 Calm Mind | Mage | Gain +*2/6* to your mana regeneration.
 Concussive Bolt | Mage | Your Magic Bolt spell will have a *5/15*% chance to stun the enemy.
@@ -153,7 +168,7 @@ Party Mana Regeneration | - | Increase the mana regeneration of your party by +*
 Strong Mind | Mage | Add *100/100*% of your INT to your STR in melee combat.
 Thermal Barrier | Mage | Your fire and ice protection spells are enhanced by +*20/60*%.
 Volcano Stance Improved | Mage | Do *10/30*% more fire damage per physical hit (while resisting that much more fire damage) while in Volcano stance.
-Wand Specialty | Mage | Spells cost *2/6*% less to cast while holding a wand in your right hand.
+Wand Specialty | Mage | Spells cost *5/15*% less to cast while holding a wand in your right hand.
 Advanced Traps | Thief | You can buy advanced traps from the thief vendors.
 Better Backstab | Thief | Increase your backstab damage multiplier by *1/3*.
 Corrosive Poison | Thief | Your Poison spell will also lower the mitigation of the afflicted target.
@@ -195,6 +210,7 @@ Multifocus | Warrior | Lower the defensive penalty for using Multistrike by 50%.
 Multitarget | Warrior | Increase the number of enemies you can strike with Multistrike by *3/9*.
 Offhand Finesse | Warrior | Increase your offhand attack damage by *10/30*%.
 Party Defense | - | Increase the defensive capabilities of your party.
+Physical Shielding | Warrior | Increase your physical resistance by *20/60*% of your shield armor class.
 Punchkick | Warrior | Your jumpkick ability includes an additional punch.
 Riposte | Warrior | Increase the chance of counter-attacking enemies by *3/9*%.
 Shieldbearer | Warrior | You can hold shields and gain their full effect while they are in your right hand.
