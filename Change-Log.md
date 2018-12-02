@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.2.65 (02/12/2018)
+
+#### Enhancements
+
+- [#1378](https://github.com/LandOfTheRair/landoftherair/issues/1378) frosty should upgrade pipe
+- [#1372](https://github.com/LandOfTheRair/landoftherair/issues/1372) Vertical status bar
+
+#### Balance Adjustments
+
+- [#1377](https://github.com/LandOfTheRair/landoftherair/issues/1377) Condense warrior duelist tree
+
+---
+
 ## v0.2.64 (01/12/2018)
 
 #### Enhancements
