@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.2.66 (04/12/2018)
+
+#### Enhancements
+
+- [#1379](https://github.com/LandOfTheRair/landoftherair/issues/1379) slightly increase gold gain in cata
+- [#1368](https://github.com/LandOfTheRair/landoftherair/issues/1368) healer runewriting: imbue
+
+#### Bug Fixes
+
+- [#1381](https://github.com/LandOfTheRair/landoftherair/issues/1381) Shadow clones should continuously copy weapon
+- [#1380](https://github.com/LandOfTheRair/landoftherair/issues/1380) World room selection needs to grab most populated room like lobby does
+
+---
+
 ## v0.2.65 (02/12/2018)
 
 #### Enhancements
