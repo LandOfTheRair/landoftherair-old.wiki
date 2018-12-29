@@ -51,7 +51,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - diminishing returns for instanced dungeons
 - monsters gain XP on player kills and can level up with enough XP
 - character loadout manager for quick swapping equipment sets
-- jumping onto air to teleport somewhere else. like, onto the air from the top of the tower, down to the bottom. would need to do significant damage/possibly death in some cases
 - allow green npcs to die, and town raids to kill green npcs
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
 - add your own music (similar to debug spritesheets)
@@ -59,7 +58,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - buy and store recipes in a nice interface
 - recipes auto generated or something for players to find
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
-- ambient sounds (grab draks noises), more sfx (drinking potions)
 - move creature spawners out to data files that aren't code (or are simplified)
 - move quests out to data files that aren't code (or are simplified)
 - buy orders for the market board (probably only potions, scrolls, ingots/bricks, and food)
@@ -74,7 +72,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - buy a compass which allows you to see your current x,y and the last x,y(s) you died at
 - trinket slot - the last equipment slot. can't be encrusted, enhanced, enchanted, etc. trinkets will be time consuming to get - something like finding a deck of cards throughout a whole region ("Ace of Antania" etc). this will also be where the "sanctified gems" will be equipped. some sample ideas: thief trinket that makes spells cost no hp (or half, 1/4, etc hp), hearthstone (can't be used in combat [getting attacked cancels it], 10 sec cast, can take you to a single "recall" place - modified by healers)
 - guild halls - Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one. Guilds have a bank that can hold gold, and they can spend gold to recruit merchants of varying types and qualities (for example, a basic potion vendor might cost 5000 gold + 100 / wk, but a better potion vendor would cost 50000 and 5000 / wk). Perhaps that can also pay to "excavate" more space in a guild hall, unlocking more space to place more merchants or trainers. Perhaps merchants just cost a lot to recruit, and you can buy upgrades for them? There could also be a tavern keep or some such that sells an undispellable 24h guild buff (one can only be active at a time, but there would be many, such as +10% XP, +10% AXP, +10% skill gain, etc). there should also be a guild manager npc here
-- carrying corpses between maps (doable: will require tanners having a max skin level, npc corpses detaching immediately and not rotting in hand [and just decaying like normal], and players will be force-teleported between maps. will require some kerjiggery to not respawn the player when changing maps)
 
 ## Future Holiday Ideas
 
