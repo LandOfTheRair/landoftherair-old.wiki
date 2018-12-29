@@ -1,27 +1,5 @@
 Some SFX are taken from Kingdom of Drakkar, and should eventually be replaced. The filenames are as follows:
 
-- env-door-close
-- env-door-open
-- env-stairs
-- combat-special-blunderbuss
-- spell-special-revive
-- spell-special-teleport
-- spell-aoe-fire
-- spell-aoe-frost
-- spell-buff-magical
-- spell-buff-physical
-- spell-buff-protection
-- spell-conjure
-- spell-debuff-give
-- spell-debuff-receive
-- spell-heal
-- spell-sight-effect
-- monster-bear
-- monster-bird
-- monster-dragon
 - monster-ghost
-- monster-goblin
-- monster-rocks
 - monster-skeleton
 - monster-turkey
-- monster-wolf
