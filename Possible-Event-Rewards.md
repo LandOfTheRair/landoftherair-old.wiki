@@ -11,3 +11,4 @@ Whenever we host an event, of course we want to give away prizes. So, this page 
 * Silver. Silver will come in increments of, probably, 500.
 * Permanent skill use items. Infinite identify, for example.
 * Enchantments or enchanting bricks.
+* Item with more enchantment slots.
