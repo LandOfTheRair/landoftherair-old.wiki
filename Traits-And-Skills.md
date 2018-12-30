@@ -68,6 +68,7 @@ Push | Push an enemy around. Cost: 25 MP
 Rage Stance | Become more offensive, but lose defensive power. Requires weapon skill 10.
 Rapidpunch | Punch a single target many times in succession.
 Regen | Cast a restorative aura on the target. Cost: 30 MP
+Reincarnage | Bring a strong foe back to life.
 Revive | Revive a single player on your tile. Cost: 50 MP
 Rift Slash | Warp through the rift and physically attack your enemy. Cost: 10 MP
 Secondwind | Prevent losing gear on death. Cost: 250 MP

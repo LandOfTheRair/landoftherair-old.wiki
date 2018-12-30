@@ -1,5 +1,40 @@
 # Changelog
 
+## v0.2.67 (30/12/2018)
+
+#### Enhancements
+
+- [#1423](https://github.com/LandOfTheRair/landoftherair/issues/1423) replace old sound effects with new ones
+- [#1405](https://github.com/LandOfTheRair/landoftherair/issues/1405) Add regen rocks
+- [#1404](https://github.com/LandOfTheRair/landoftherair/issues/1404) Using an item should default to left hand if it has to go somewhere
+- [#1403](https://github.com/LandOfTheRair/landoftherair/issues/1403) Allow NPC corpses across zones
+- [#1392](https://github.com/LandOfTheRair/landoftherair/issues/1392) tool that plots gear progression
+- [#1371](https://github.com/LandOfTheRair/landoftherair/issues/1371) Personal note journal
+- [#1357](https://github.com/LandOfTheRair/landoftherair/issues/1357) Option to show command line when pressing enter
+- [#1355](https://github.com/LandOfTheRair/landoftherair/issues/1355) rearrangeable item upgrades
+
+#### New Content
+
+- [#1416](https://github.com/LandOfTheRair/landoftherair/issues/1416) warrior/thief stat gain based on weapon skill
+
+#### Bug Fixes
+
+- [#1421](https://github.com/LandOfTheRair/landoftherair/issues/1421) logout should automatically hide lobby and char select immediately (delete the local account ref)
+- [#1399](https://github.com/LandOfTheRair/landoftherair/issues/1399) Error: Uncaught (in promise): timeout
+- [#1398](https://github.com/LandOfTheRair/landoftherair/issues/1398) add teleport pad out of santa area
+- [#1397](https://github.com/LandOfTheRair/landoftherair/issues/1397) RangeError: Invalid array length
+- [#1393](https://github.com/LandOfTheRair/landoftherair/issues/1393) RangeError: Maximum call stack size exceeded
+- [#1390](https://github.com/LandOfTheRair/landoftherair/issues/1390) TypeError: Cannot read property 'x' of undefined
+- [#1389](https://github.com/LandOfTheRair/landoftherair/issues/1389) TypeError: Cannot read property 'potency' of undefined
+- [#1388](https://github.com/LandOfTheRair/landoftherair/issues/1388) Error: No effect "Assassinate" exists.
+- [#1387](https://github.com/LandOfTheRair/landoftherair/issues/1387) TypeError: Cannot read property 'uuid' of undefined
+- [#1386](https://github.com/LandOfTheRair/landoftherair/issues/1386) TypeError: Cannot read property 'potency' of undefined
+- [#1385](https://github.com/LandOfTheRair/landoftherair/issues/1385) TypeError: Cannot read property 'uuid' of undefined
+- [#1384](https://github.com/LandOfTheRair/landoftherair/issues/1384) TypeError: Cannot read property 'uuid' of undefined
+- [#1366](https://github.com/LandOfTheRair/landoftherair/issues/1366) stripe doesn't work in desktop
+
+---
+
 ## v0.2.66 (04/12/2018)
 
 #### Enhancements
