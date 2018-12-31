@@ -93,7 +93,7 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 The game will eventually have to scale across multiple servers. When that point has come, some questions will have to be answered:
 
 - how does the party arbiter/manager with the GAME_INSTANCE id work?
-- how do we deploy to multiple servers at once w/ dokku?
+- how do we deploy to multiple servers at once w/ dokku? (move to pm2: http://pm2.keymetrics.io/docs/usage/deployment/)
 
 ## Chopping Block
 
