@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.2.68 (31/12/2018)
+
+#### Enhancements
+
+- [#1422](https://github.com/LandOfTheRair/landoftherair/issues/1422) statistics/leaderboard
+
+#### Bug Fixes
+
+- [#1426](https://github.com/LandOfTheRair/landoftherair/issues/1426) $playersHeardDeath and $isPlayerCorpse need to be normal variables instead of temp
+- [#1425](https://github.com/LandOfTheRair/landoftherair/issues/1425) Add ownership check to resetti
+
+---
+
 ## v0.2.67 (30/12/2018)
 
 #### Enhancements
