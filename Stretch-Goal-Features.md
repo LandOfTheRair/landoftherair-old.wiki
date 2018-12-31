@@ -15,8 +15,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
    - fourth of july (sei): confetti?
 - Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc. Should be customizable in similar ways to guild halls.
 - weapons that upgrade by killing with them in hand. They gain xp and it can be spent on upgrades with a corresponding item to unlock. The Titan weapon sprites are going to be used for this.
-- leaderboards. May need a rudimentary analytics service or some such to go along with it. Score could be total experience gained. Total kills, total deaths. Could also track lair kills, and other cool stuff. Should be tracked per character.
-   - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
+- Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
 
 ## Idea Pool
 
@@ -24,7 +23,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 
 - runewriting interface where you can stockpile scrolls and ink and supply blood to get scrolls (and also, weapon/scroll -> imbue)
 - more bag space in the form of "tabs" (the current silver implementation would change to a new tab). there would be pages of sack space instead of the one page. pages would still be 25. there would be quests to unlock or upgrade bag space.
-- dummy lockers that open up a region but do not have an id of their own
 - a tablet interface
 - loot boxes that require keys
 - disintegrate, passwall, door. possible implementation: have a specific "passable" region, where you can interact with certain walls. if a wall is passable, it: can be made into a door (which is removed when the door is closed), can be walked through with passwall, and can be disintegrated or blasted (which changes the sprite for a while, makes it walkable, and makes it visible)
@@ -55,8 +53,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - weather, allow weather changes. in certain areas, weather constantly casts spells on its tile. convert maze darkness to this!
 - add your own music (similar to debug spritesheets)
 - make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
-- buy and store recipes in a nice interface
-- recipes auto generated or something for players to find
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
 - move creature spawners out to data files that aren't code (or are simplified)
 - move quests out to data files that aren't code (or are simplified)
