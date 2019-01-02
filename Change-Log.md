@@ -1,5 +1,32 @@
 # Changelog
 
+## v0.2.69 (02/01/2019)
+
+#### Enhancements
+
+- [#1439](https://github.com/LandOfTheRair/landoftherair/issues/1439) Gui input/buttons to create and join party
+- [#1432](https://github.com/LandOfTheRair/landoftherair/issues/1432) aa: extend base traits
+- [#1431](https://github.com/LandOfTheRair/landoftherair/issues/1431) newbie help book
+- [#1430](https://github.com/LandOfTheRair/landoftherair/issues/1430) add new annotated items view
+- [#1427](https://github.com/LandOfTheRair/landoftherair/issues/1427) new stats: distance traveled, lairs killed, npcs greeted, env damage times taken, # times stripped
+- [#1408](https://github.com/LandOfTheRair/landoftherair/issues/1408) improved fate rewards
+
+#### Balance Adjustments
+
+- [#1438](https://github.com/LandOfTheRair/landoftherair/issues/1438) mage: magic bolt buff
+
+#### New Content
+
+- [#1436](https://github.com/LandOfTheRair/landoftherair/issues/1436) new command to print statistics: `show stats leader`
+
+#### Bug Fixes
+
+- [#1437](https://github.com/LandOfTheRair/landoftherair/issues/1437) adding fur should not be permanent (through padili or otherwise)
+- [#1435](https://github.com/LandOfTheRair/landoftherair/issues/1435) TypeError: Cannot read property 'length' of undefined
+- [#1428](https://github.com/LandOfTheRair/landoftherair/issues/1428) MongoError: The dollar ($) prefixed field '$heldBy' in 'rightHand.$heldBy' is not valid for storage.
+
+---
+
 ## v0.2.68 (31/12/2018)
 
 #### Enhancements

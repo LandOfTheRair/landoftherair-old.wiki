@@ -50,7 +50,7 @@ Imbue Flame | Augment physical attacks to do bonus fire damage. Cost: 100 MP
 Imbue Frost | Augment physical attacks to do bonus ice damage. Cost: 100 MP
 Invisibility | Become invisible to the average vision. Cost: 100 MP
 Light | Clear darkness near the target (3x3). Allows directional targeting. Cost: 25 MP
-Magic Bolt | Inflict energy damage on a single target. Cost: 10 MP
+Magic Bolt | Inflict energy damage on a single target. Cost: 20 MP
 Magic Missile | Inflict energy damage on a single target. Cost: 5 MP
 Magic Shield | Negate some physical damage. Cost: 100 MP
 Mass Teleport | Teleport those on your tile to a previously-memorized location. Cost: 100% MP
@@ -100,6 +100,7 @@ Ancient Defense | - | Increase your defense by *3/9*.
 Ancient Energy | - | Increase your energy resistance by *50/150*.
 Ancient Force | - | Increase your damage by *5/15*%.
 Ancient Forge | - | Increase your fire resistance by *50/150*.
+Ancient Grip | - | Increase your chance to hold onto your items by *15/45*.
 Ancient Mitigation | - | Increase your mitigation by *1/3*.
 Ancient Necrosis | - | Increase your necrotic resistance by *50/150*.
 Ancient Offense | - | Increase your offense by *3/9*.
@@ -147,6 +148,7 @@ Calm Mind | Mage | Gain +*2/6* to your mana regeneration.
 Concussive Bolt | Mage | Your Magic Bolt spell will have a *5/15*% chance to stun the enemy.
 Darkness Widen | Mage | Your Darkness spell range is widened by *1/1* tile.
 Drain Slash | Mage | You have a *5/15*% chance of casting Drain on your melee target when using Rift Slash.
+Energetic Bolts | Mage | Your Magic Bolt spell will successively cost 3 more MP (up to +30) per cast and increase the damage by 5% (up to +50%) for seconds.
 Energy Wave Widen | Mage | Your Energy Wave spell range is widened by *1/1* tile.
 Expanded Memory | Mage | Gain +*10/30* maximum teleport locations.
 Find Familiar Bear | Mage | You can now summon a bear, which has a lot of HP and can taunt your enemies.
