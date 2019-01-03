@@ -109,6 +109,7 @@ Ancient Poison | - | Increase your poison resistance by *50/150*.
 Ancient Potions | - | Increase the healing from all potions by *500/1500*.
 Ancient Regeneration | - | Increase your HP/MP regeneration by *3/9*.
 Ancient Skin | - | Increase your physical resistance by *50/150*.
+Ancient Technique | - | Decrease your aggro generation by *10/30*%.
 Careful Touch | - | Decrease the damage your items take by *10/30*%.
 Death Grip | - | Decrease your chance of dropping items on death by *5/15*%.
 Natural Armor | - | Harden your skin, increasing your natural armor class by *2/6*.
@@ -146,6 +147,7 @@ Totem Specialty | Healer | Spells cost *5/15*% less to cast while holding a tote
 Bladed Wands | Mage | You treat wands as longswords at tier + 3 for the purposes of combat calculations.
 Calm Mind | Mage | Gain +*2/6* to your mana regeneration.
 Concussive Bolt | Mage | Your Magic Bolt spell will have a *5/15*% chance to stun the enemy.
+Crossover Knowledge | Mage | Half of your weapon skill will apply to your magical skills as well.
 Darkness Widen | Mage | Your Darkness spell range is widened by *1/1* tile.
 Drain Slash | Mage | You have a *5/15*% chance of casting Drain on your melee target when using Rift Slash.
 Energetic Bolts | Mage | Your Magic Bolt spell will successively cost 3 more MP (up to +30) per cast and increase the damage by 5% (up to +50%) for seconds.
@@ -165,6 +167,7 @@ Lighten Armor | Mage | Your armor no longer hinders your spellcasting.
 Lingering Asper | Mage | Your Asper spell also leaves a *3/9* round EoT that continues to drain the target MP.
 Lingering Drain | Mage | Your Drain spell also leaves a *3/9* round EoT that continues to drain the target HP.
 Magic Focus | Mage | Deal *10/30*% more energy damage.
+Magical Reinforcement | Mage | Gain +1 defense per weapon skill.
 Mana Pool | Mage | Gain +*10/30* additional mana.
 Mitigating Magic | Mage | Your Magic Shield spell will increase your mitigation by *5/15*.
 Party Mana Regeneration | - | Increase the mana regeneration of your party by +*2/6*.

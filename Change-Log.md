@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.2.70 (03/01/2019)
+
+#### Enhancements
+
+- [#1443](https://github.com/LandOfTheRair/landoftherair/issues/1443) make the none faction not lose allegiance reputation ever (meaning they will always be grey tagged)
+- [#1441](https://github.com/LandOfTheRair/landoftherair/issues/1441) custom CSS option
+- [#1440](https://github.com/LandOfTheRair/landoftherair/issues/1440) trait: crossover knowledge
+- [#1433](https://github.com/LandOfTheRair/landoftherair/issues/1433) aa: agro reduction
+
+#### New Content
+
+- [#1442](https://github.com/LandOfTheRair/landoftherair/issues/1442) battlemage trait: magical reinforcement
+
+#### Bug Fixes
+
+- [#1446](https://github.com/LandOfTheRair/landoftherair/issues/1446) hungerticks should be saved, instead of not, so it persists between sessions
+- [#1445](https://github.com/LandOfTheRair/landoftherair/issues/1445) dots can kill you after death
+- [#1444](https://github.com/LandOfTheRair/landoftherair/issues/1444) pet spawners should always be active with inf range since they only ever have one pet
+
+---
+
 ## v0.2.69 (02/01/2019)
 
 #### Enhancements
