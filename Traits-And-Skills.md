@@ -98,6 +98,7 @@ Ancient Aura | - | Increase your magical resistance by *50/150*.
 Ancient Blizzard | - | Increase your ice resistance by *50/150*.
 Ancient Defense | - | Increase your defense by *3/9*.
 Ancient Energy | - | Increase your energy resistance by *50/150*.
+Ancient Energy | - | Your over-time spells last *10/30*% longer.
 Ancient Force | - | Increase your damage by *5/15*%.
 Ancient Forge | - | Increase your fire resistance by *50/150*.
 Ancient Grip | - | Increase your chance to hold onto your items by *15/45*.
@@ -110,6 +111,8 @@ Ancient Potions | - | Increase the healing from all potions by *500/1500*.
 Ancient Regeneration | - | Increase your HP/MP regeneration by *3/9*.
 Ancient Skin | - | Increase your physical resistance by *50/150*.
 Ancient Technique | - | Decrease your aggro generation by *10/30*%.
+Clearcasting | - | Increase the chance of not consuming resources when casting a spell by *3/9*%.
+Sustained Immunity | - | Increase the duration of bad "Recently" effects by *20/60*%.
 Careful Touch | - | Decrease the damage your items take by *10/30*%.
 Death Grip | - | Decrease your chance of dropping items on death by *5/15*%.
 Natural Armor | - | Harden your skin, increasing your natural armor class by *2/6*.

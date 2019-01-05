@@ -1,5 +1,28 @@
 # Changelog
 
+## v0.2.71 (05/01/2019)
+
+#### Enhancements
+
+- [#1452](https://github.com/LandOfTheRair/landoftherair/issues/1452) hand to belt, belt to hand right click
+- [#1451](https://github.com/LandOfTheRair/landoftherair/issues/1451) deposit all materials button
+- [#1450](https://github.com/LandOfTheRair/landoftherair/issues/1450) update material storage
+- [#1449](https://github.com/LandOfTheRair/landoftherair/issues/1449) disenchant all [x] option
+- [#1447](https://github.com/LandOfTheRair/landoftherair/issues/1447) Slider volumes
+
+#### New Content
+
+- [#1448](https://github.com/LandOfTheRair/landoftherair/issues/1448) aa: enhanced "recently"
+- [#1415](https://github.com/LandOfTheRair/landoftherair/issues/1415) healer/mage aa: chance of not using mp on cast
+- [#1411](https://github.com/LandOfTheRair/landoftherair/issues/1411) aa: extended buff/dot duration
+
+#### Bug Fixes
+
+- [#1455](https://github.com/LandOfTheRair/landoftherair/issues/1455) TypeError: item.isOwnedBy is not a function
+- [#1454](https://github.com/LandOfTheRair/landoftherair/issues/1454) TypeError: item.setOwner is not a function
+
+---
+
 ## v0.2.70 (03/01/2019)
 
 #### Enhancements
