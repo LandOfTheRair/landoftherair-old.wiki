@@ -112,6 +112,10 @@ Ancient Regeneration | - | Increase your HP/MP regeneration by *3/9*.
 Ancient Skin | - | Increase your physical resistance by *50/150*.
 Ancient Technique | - | Decrease your aggro generation by *10/30*%.
 Clearcasting | - | Increase the chance of not consuming resources when casting a spell by *3/9*%.
+Darkness Clones | - | Allow your shadow clones to Hide, Shadow Meld, and Backstab.
+Potent Applications | - | Your applications last *600/1800* seconds longer.
+Superstrike | - | Multistrike can now hit an additional tile away.
+Supersweep | - | Sweep can now hit an additional tile away.
 Sustained Immunity | - | Increase the duration of bad "Recently" effects by *20/60*%.
 Careful Touch | - | Decrease the damage your items take by *10/30*%.
 Death Grip | - | Decrease your chance of dropping items on death by *5/15*%.
@@ -166,6 +170,7 @@ Friendly Fire | Mage | Your fire and ice spells have a +*10/30*% chance of not h
 Frosted Touch | Mage | Your ice spells freeze the opponent more quickly.
 Glacier Stance Improved | Mage | Do *10/30*% more ice damage per physical hit (while resisting that much more ice damage) while in Glacier stance.
 Ice Mist Widen | Mage | Your Ice Mist spell range is widened by *1/1* tile.
+Learned Strikes | Mage | Gain weapon skill with each strike.
 Lighten Armor | Mage | Your armor no longer hinders your spellcasting.
 Lingering Asper | Mage | Your Asper spell also leaves a *3/9* round EoT that continues to drain the target MP.
 Lingering Drain | Mage | Your Drain spell also leaves a *3/9* round EoT that continues to drain the target HP.

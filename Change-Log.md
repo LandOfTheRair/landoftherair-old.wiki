@@ -1,5 +1,28 @@
 # Changelog
 
+## v0.2.72 (07/01/2019)
+
+#### Enhancements
+
+- [#1463](https://github.com/LandOfTheRair/landoftherair/issues/1463) add warning in window if either ingredient has oz > 1
+- [#1462](https://github.com/LandOfTheRair/landoftherair/issues/1462) alchemy recipes: convert small ore to large ore
+- [#1460](https://github.com/LandOfTheRair/landoftherair/issues/1460) don't put a target on things that wont fight back
+
+#### New Content
+
+- [#1468](https://github.com/LandOfTheRair/landoftherair/issues/1468) thief aa: super improved apply duration
+- [#1467](https://github.com/LandOfTheRair/landoftherair/issues/1467) new battlemage trait: learning strikes
+- [#1417](https://github.com/LandOfTheRair/landoftherair/issues/1417) warrior aa: increase multistrike/sweep range by 1 tile
+- [#1413](https://github.com/LandOfTheRair/landoftherair/issues/1413) thief aa: enhanced shadows
+
+#### Bug Fixes
+
+- [#1464](https://github.com/LandOfTheRair/landoftherair/issues/1464) sometimes enemies don't have you in agro table by the time you would auto-target them
+- [#1461](https://github.com/LandOfTheRair/landoftherair/issues/1461) attacking a non-agro creature should not give skill
+- [#1457](https://github.com/LandOfTheRair/landoftherair/issues/1457) jigan does not go hostile
+
+---
+
 ## v0.2.71 (05/01/2019)
 
 #### Enhancements
