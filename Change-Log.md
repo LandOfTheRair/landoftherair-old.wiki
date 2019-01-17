@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.2.73 (17/01/2019)
+
+#### Enhancements
+
+- [#1473](https://github.com/LandOfTheRair/landoftherair/issues/1473) Add fate for unlearning spells
+- [#1472](https://github.com/LandOfTheRair/landoftherair/issues/1472) add variable xp penalties to fate
+- [#1469](https://github.com/LandOfTheRair/landoftherair/issues/1469) "need target" should focus the command line
+
+#### Bug Fixes
+
+- [#1476](https://github.com/LandOfTheRair/landoftherair/issues/1476) TypeError: Cannot read property 'macro' of undefined
+- [#1474](https://github.com/LandOfTheRair/landoftherair/issues/1474) validate recently effects aren't Inf
+- [#1471](https://github.com/LandOfTheRair/landoftherair/issues/1471) if you know succor (-1) and fate it, it should teach it to you correctly (-2)
+- [#1470](https://github.com/LandOfTheRair/landoftherair/issues/1470) TypeError: Cannot read property 'addStrip' of undefined
+
+---
+
 ## v0.2.72 (07/01/2019)
 
 #### Enhancements
