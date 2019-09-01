@@ -1,5 +1,19 @@
 This page lists some ideas that might be fun or interesting, but are backburnered until sufficient interest comes along for one of them.
 
+## Cool New Ideas
+
+Multi-Server / Host Tools
+
+There should be a way for multiple servers to co-exist, and connect to each other. Probably a GM command to create a portal to a particular IP address. This would allow individual players to create content, host it, and test it on their own. It would also be possible to let a GM link their world up so other players could test it more easily.
+
+The idea is that each set of servers would link to a particular database, and that's where they would pull characters from. If there is a character that does not exist that is requesting to join, it would be created bare at level 1 and be a "new character" in that pool (so joining an unfamiliar server would put you at the baseline). This is to prevent you from bringing back OP items or moving OP items into a "data center" that doesn't support them.
+
+There would need to be a central discovery node that can route characters between server pools.
+
+The lobby would not create characters on a server, but for a particular data center/shard. Then any world in the shard can load that particular character.
+
+It is a simple form of sharding (neverwinter nights does this).
+
 ## Confirmed and Upcoming
 
 These ideas are 100% happening, but haven't been fully formulated yet:
