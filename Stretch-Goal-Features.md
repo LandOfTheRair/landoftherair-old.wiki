@@ -18,7 +18,7 @@ It is a simple form of sharding (neverwinter nights does this).
 
 These ideas are 100% happening, but haven't been fully formulated yet:
 
-- modal npc chat for all npcs. ability to learn keywords and ask npcs about keywords (a la ff2). ability to present items to npcs (?)
+- modal npc chat for all npcs. ability to present items to npcs. there will have to be support for hidden dialog options based on whether you have an item in sack, hands, etc.
 - overlay while hidden that shows what enemies can see you and which ones cannot. maybe a little eye symbol rendered on the map?
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
    - each event could have a specific map that opens up during the season
