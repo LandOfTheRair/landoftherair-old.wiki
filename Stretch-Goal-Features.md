@@ -50,7 +50,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - scalable items (scale their stats with you)
 - items that can absorb damage as durability (in part or in whole) which cease working when broken
 - Some form of offline progress, crafting, etc.
-- better browser support for edge
 - Achievements (like getting level X in a class, killing X boss, etc). Possibly, an account option to announce to discord.
 - A global player viewer (and also leaderboards, see below) (and also instanced dungeon leaderboards) that would let you view lockers, loadout (belt, pouch, sack, equipment) as well as vital stats about the character. Logging in could let you do things like move gear around lockers, etc? Possibly incorporate dungeon leaderboards in here. You should also be able to see the trade skill containers and their values for each char (ore, dust, etc). Could show market board items, offer market board search too.
 - Birthday gifts for characters on their birthdays.
@@ -61,7 +60,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - Dungeon Tiers (dungeons get scaled up based on the "tier" you want it to be - double, triple, etc the difficulty, more mechanics, etc)
 - npcs grabbing items from the ground to dual-wield or throw from their offhand
 - Set Bonuses - items that work well in a set give a further bonus
-- Conversational dialog boxes for NPC chat
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - LFG to get people in parties easier
 - diminishing returns for instanced dungeons
@@ -72,8 +70,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
 - add your own music (similar to debug spritesheets)
 - make sure lair npcs spawn with the same config every time (persist the config to the db when saving their spawner)
 - configurable training dummy (copy lairs, set stats individually, globally, apply buffs/debuffs)
-- move creature spawners out to data files that aren't code (or are simplified)
-- move quests out to data files that aren't code (or are simplified)
 - buy orders for the market board (probably only potions, scrolls, ingots/bricks, and food)
 - improved leaderboard functionality: check where a particular character/account is sitting in the grand scheme. needs better leaderboard support.
 - Premium perks (silver shop): 
@@ -125,7 +121,3 @@ These ideas are on the chopping block, and will probably not be happening (but a
 - Key ring (pouch just for keys - possibly, instead, keys do not take up any space physically) **will be using keys sparingly where possible**
 - mail system **value add is too low**
 - key combining - store an array of all key ids a key represents, mash desc together? - maybe forge a set of keys for a zone **will be using keys sparingly where possible**
-
-# Unexplored Optimization Techniques
-
-Only send monsters to players that are visible to them and a radius around them, instead of sending them all, always.
