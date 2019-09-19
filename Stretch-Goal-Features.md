@@ -104,13 +104,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
    - pilgrim rep grind? 
    - cosmetic involving turkey 🦃
 
-## Supporting Multiple Servers
-
-The game will eventually have to scale across multiple servers. When that point has come, some questions will have to be answered:
-
-- how does the party arbiter/manager with the GAME_INSTANCE id work?
-- how do we deploy to multiple servers at once w/ dokku? (move to pm2: http://pm2.keymetrics.io/docs/usage/deployment/)
-
 ## Chopping Block
 
 These ideas are on the chopping block, and will probably not be happening (but are kept here until a firm decision is made):
