@@ -30,7 +30,7 @@ These ideas are 100% happening, but haven't been fully formulated yet:
    - back to school (sei): gain int/wis bonuses based on event, something about a school.
    - fourth of july (sei): confetti?
 - Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc. Should be customizable in similar ways to guild halls.
-- weapons that upgrade by killing with them in hand. They gain xp and it can be spent on upgrades with a corresponding item to unlock. The Titan weapon sprites are going to be used for this.
+- weapons that upgrade by killing with them in hand. They gain xp and it can be spent on upgrades with a corresponding item to unlock. The Titan weapon sprites are going to be used for this. OR - a new trinket slot. that way, if you have a trinket equipped, it always gains XP. start out with each class having a trinket drop that gives a neutral, but useful bonus for each class.
 - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
 
 ## Idea Pool
