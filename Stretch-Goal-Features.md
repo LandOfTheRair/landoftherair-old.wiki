@@ -17,7 +17,8 @@ It is a simple form of sharding (neverwinter nights does this).
 ## Confirmed and Upcoming
 
 These ideas are 100% happening, but haven't been fully formulated yet:
-
+- Set Bonuses - items that work well in a set give a further bonus - sets should be restricted to at most 3 pieces so they don't ruin the horizontal progression of the game - possibly a jewelry, held item (weapon/shield), and armor item. this would let you mix and match sets for a good combo. also, sets could possibly drop in multiple pieces (so, an armor could drop, a boots could drop, gloves could drop - but only one of them would be needed for the set). set bonuses would be any 3 items, but more might exist in the set.
+- items that gain xp and have static growth. they can be raised at a trinket npc. also, this is the trinket slot, and will be unique to trinkets.
 - modal npc chat for all npcs. ability to present items to npcs. there will have to be support for hidden dialog options based on whether you have an item in sack, hands, etc.
 - overlay while hidden that shows what enemies can see you and which ones cannot. maybe a little eye symbol rendered on the map?
 - holiday events: Valentine's, St Patrick's, Easter, 4th of July, Halloween, Christmas, November, back to school, new years, all items should expire after 30 days, and all events should last 30 days. possible ideas:
@@ -30,7 +31,6 @@ These ideas are 100% happening, but haven't been fully formulated yet:
    - back to school (sei): gain int/wis bonuses based on event, something about a school.
    - fourth of july (sei): confetti?
 - Player Housing. Home instance would have daily gathering nodes that provide better materials. Possibly also have home NPCs. Possibly, be able to have butler npc that can be renamed + can perform tasks like listing on the market, etc. Should be customizable in similar ways to guild halls.
-- weapons that upgrade by killing with them in hand. They gain xp and it can be spent on upgrades with a corresponding item to unlock. The Titan weapon sprites are going to be used for this. OR - a new trinket slot. that way, if you have a trinket equipped, it always gains XP. start out with each class having a trinket drop that gives a neutral, but useful bonus for each class.
 - Instanced Dungeon Leaderboards (from the time your party enters to the time it opens the chest area - score is recorded and associated with the player names who did the run. would need considerations like players that are overleveled facerolling the dungeon, etc, so maybe have a "best per 10 levels" bracket system)
 
 ## Idea Pool
@@ -59,7 +59,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - Autoscaled Dungeons (when the party leader enters a dungeon, the party is locked, and the dungeon will scale in difficulty based on the number of players in the party - an average of 4 is assumed, so it scales down with 2, scales up with 6 - perhaps +- 12.5% stats per person gained or lost)
   - Dungeon Tiers (dungeons get scaled up based on the "tier" you want it to be - double, triple, etc the difficulty, more mechanics, etc)
 - npcs grabbing items from the ground to dual-wield or throw from their offhand
-- Set Bonuses - items that work well in a set give a further bonus - sets should be restricted to at most 3 pieces so they don't ruin the horizontal progression of the game - possibly a jewelry, held item (weapon/shield), and armor item. this would let you mix and match sets for a good combo. also, sets could possibly drop in multiple pieces (so, an armor could drop, a boots could drop, gloves could drop - but only one of them would be needed for the set)
 - An actual face (probably something silly like googly eyes) that shows different faces when poisoned, dead, alive, etc
 - LFG to get people in parties easier
 - diminishing returns for instanced dungeons
@@ -81,7 +80,6 @@ These ideas have neither been confirmed nor denied, but are up until there's eit
   - Regen Rock, buy for 100s or find randomly in the world
   - buy 100RP for all characters
   - buy a compass which allows you to see your current x,y and the last x,y(s) you died at
-- trinket slot - the last equipment slot. can't be encrusted, enhanced, enchanted, etc. trinkets will be time consuming to get - something like finding a deck of cards throughout a whole region ("Ace of Antania" etc). this will also be where the "sanctified gems" will be equipped. some sample ideas: thief trinket that makes spells cost no hp (or half, 1/4, etc hp), hearthstone (can't be used in combat [getting attacked cancels it], 10 sec cast, can take you to a single "recall" place - modified by healers)
 - guild halls - Guilds could get their own instanced guild hall (which would requireGuild instead of requireParty on entrance). Buildings? Building levels? Crafters? Upgradeable? Possibly, guilds are account-wide instead of character-specific. It should be planned that there be multiple guild halls and a guild can choose one. Guilds have a bank that can hold gold, and they can spend gold to recruit merchants of varying types and qualities (for example, a basic potion vendor might cost 5000 gold + 100 / wk, but a better potion vendor would cost 50000 and 5000 / wk). Perhaps that can also pay to "excavate" more space in a guild hall, unlocking more space to place more merchants or trainers. Perhaps merchants just cost a lot to recruit, and you can buy upgrades for them? There could also be a tavern keep or some such that sells an undispellable 24h guild buff (one can only be active at a time, but there would be many, such as +10% XP, +10% AXP, +10% skill gain, etc). there should also be a guild manager npc here
 - manually arrange sack, belt, pouch option (would require server intervention and autoFix to not be running)
 
