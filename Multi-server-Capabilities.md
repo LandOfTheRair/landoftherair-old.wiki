@@ -21,6 +21,12 @@ Servers have to consent and manually create a portal to another server, so they 
 
 Each server will have the following options to control data flow. Export, import, and sync options should be able to be customized on a per-server basis, with global overrides, in case you want to provide exceptions to some servers, but not to others.
 
+User ID might need to be tracked as a combination of `<origin>|<username>` to prevent collisions from above and always let transfers go through.
+
+Rerolling may just have to be disabled if your origin is not the current server. Obviously this is a bad measure because someone can just change their origin and try to come back, duping their account.
+
+There are possibly un-thought-of issues with logging into your account of a different origin on a server.
+
 ### Server options
 
 These options dictate some information about the server itself.
